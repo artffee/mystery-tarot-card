@@ -8,13 +8,14 @@ export function SiteShell({children}:{children:ReactNode}) {
 }
 export function CardArt({cardCode,compact=false}:{cardCode:string;compact?:boolean}) {
   const office=/^of(0\d|1\d|2[01])$/.test(cardCode);
-  const image = office ? `/images/office/${cardCode}.webp` : cardCode === "bk17" ? "/images/the-star.webp" : cardCode === "bk04" ? "/images/the-emperor.jpg" : cardCode === "cp17" ? "/images/cat-stellar.webp" : cardCode === "akback" ? "/images/alien-back.jpg" : null;
+  const coloring=/^cl(00|03|17)$/.test(cardCode);
+  const image = office ? `/images/office/${cardCode}.webp` : coloring ? `/images/coloring/${cardCode}.webp` : cardCode === "bk17" ? "/images/the-star.webp" : cardCode === "bk04" ? "/images/the-emperor.jpg" : cardCode === "cp17" ? "/images/cat-stellar.webp" : cardCode === "akback" ? "/images/alien-back.jpg" : null;
   const title = cardCode === "pa05" ? "DOLPHIN" : "THE NEXT STEP";
-  return <div className={`tarot-art tarot-${cardCode} ${office?"tarot-office":""} ${compact?"tarot-compact":""}`}>
-    {image ? <img src={image} alt={office ? `${getCardByCode(cardCode)?.name} from Office Tarot` : cardCode === "bk04" ? "The Emperor, a mountain elder on a stone throne" : cardCode === "bk17" ? "The Star above a Balkan mountain lake" : cardCode === "cp17" ? "The Stellar Path from The Cat Priestess" : "Alien Kukers tarot artwork"}/> : <div className="type-card"><div className="type-card-top">MYSTERY TAROT CARD</div><div className="type-card-symbol" aria-hidden="true">{cardCode === "pa05" ? "✦" : cardCode === "cf00" ? "☕" : "↗"}</div><span>{cardCode === "cf00" ? "THE FIRST SIP" : title}</span></div>}
+  return <div className={`tarot-art tarot-${cardCode} ${office?"tarot-office":""} ${coloring?"tarot-coloring":""} ${compact?"tarot-compact":""}`}>
+    {image ? <img src={image} alt={office ? `${getCardByCode(cardCode)?.name} from Office Tarot` : coloring ? `${getCardByCode(cardCode)?.name} black-and-white coloring artwork` : cardCode === "bk04" ? "The Emperor, a mountain elder on a stone throne" : cardCode === "bk17" ? "The Star above a Balkan mountain lake" : cardCode === "cp17" ? "The Stellar Path from The Cat Priestess" : "Alien Kukers tarot artwork"}/> : <div className="type-card"><div className="type-card-top">MYSTERY TAROT CARD</div><div className="type-card-symbol" aria-hidden="true">{cardCode === "pa05" ? "✦" : cardCode === "cf00" ? "☕" : "↗"}</div><span>{cardCode === "cf00" ? "THE FIRST SIP" : title}</span></div>}
   </div>;
 }
 export function DeckTile({deck}:{deck:Deck}) {
-  const sample=deck.slug==="balkan"?"bk04":deck.slug==="coffee"?"cf00":deck.slug==="power-animals"?"pa05":deck.slug==="office"?"of12":"mt17";
+  const sample=deck.slug==="balkan"?"bk04":deck.slug==="coffee"?"cf00":deck.slug==="power-animals"?"pa05":deck.slug==="office"?"of12":deck.slug==="coloring"?"cl00":"mt17";
   return <Link href={`/pages/deck/${deck.slug}`} className={`deck-tile deck-${deck.color}`}><div className="deck-tile-art"><CardArt cardCode={sample} compact/><span className="deck-index">{deck.code} / COLLECTION</span></div><div className="deck-tile-copy"><span>{deck.tone}</span><h3>{deck.name}</h3><p>{deck.line}</p><ArrowRight size={19}/></div></Link>;
 }
