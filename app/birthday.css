@@ -1,0 +1,64 @@
+.birthday-hero{overflow:hidden;background:radial-gradient(circle at 73% 50%,#fffaf3 0%,#f6e9e2 42%,#f2ebe8 100%);border-bottom:1px solid #e2d3c8}
+.birthday-hero-layout{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:center;min-height:650px;padding-block:60px}
+.birthday-hero-copy{position:relative;z-index:2}
+.birthday-hero-copy .eyebrow{margin-top:50px;color:#a36c55}
+.birthday-hero h1{font:normal clamp(50px,5.1vw,76px)/1.06 Georgia,serif;letter-spacing:-.045em;color:#26354a;margin:20px 0 24px;max-width:650px}
+.birthday-hero h1 em,.birthday-gift-section h2 em{color:#ad705e;font-weight:normal}
+.birthday-hero-copy>p{font-size:18px;line-height:1.7;color:#5e6b78;max-width:560px;margin:0}
+.birthday-hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:25px;margin-top:30px}
+.birthday-hero-actions .text-link{color:#915842}
+.birthday-hero-note{display:block;color:#907965;font-size:13px;letter-spacing:.06em;margin-top:30px}
+.birthday-hero-art{position:relative;height:565px;display:flex;align-items:center;justify-content:center;isolation:isolate}
+.birthday-orbit{position:absolute;width:480px;aspect-ratio:1;border:1px solid #cda994a8;border-radius:50%;background:radial-gradient(circle,#fffdf8 5%,#f5ded6 52%,transparent 71%);z-index:-1}
+.birthday-orbit:after{content:"";position:absolute;inset:9%;border:1px solid #d5b7a480;border-radius:50%}
+.birthday-stack{width:245px;position:absolute;filter:drop-shadow(8px 22px 24px #66525542);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.birthday-stack-left{transform:translate(-125px,18px) rotate(-13deg);z-index:1}
+.birthday-stack-right{transform:translate(125px,18px) rotate(13deg);z-index:2}
+.birthday-stack-front{transform:translateY(-20px) rotate(-1deg);z-index:3}
+.birthday-hero-art:hover .birthday-stack-left{transform:translate(-145px,10px) rotate(-16deg)}
+.birthday-hero-art:hover .birthday-stack-right{transform:translate(145px,10px) rotate(16deg)}
+.tarot-art.tarot-birthday{background:#f4e8dc;border:5px solid #cfac7f;outline:1px solid #f4dcc0;outline-offset:-10px;border-radius:5px}
+.tarot-birthday img{object-position:center}
+.deck-birthday .deck-tile-art{background:radial-gradient(circle,#fff6ef 0%,#e5c9b9 67%,#c5aaa0)}
+.birthday-cards-section{padding:85px 0 80px;background:#fffdf9;scroll-margin-top:75px}
+.birthday-cards-section .section-heading{max-width:780px}
+.birthday-cards-section h2{color:#293448}
+.birthday-card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.birthday-card-choice{display:flex;flex-direction:column;background:#faf4ee;border:1px solid #e7d7ca;padding:16px 16px 25px;transition:transform .25s,box-shadow .25s}
+.birthday-card-choice:hover{transform:translateY(-6px);box-shadow:0 18px 32px #2734471b}
+.birthday-card-image{height:410px;display:grid;place-items:center;background:radial-gradient(circle,#fffcf8,#ead7cc);overflow:hidden}
+.birthday-card-image .tarot-art{width:220px;box-shadow:10px 15px 22px #4b46523b;transform:rotate(-2deg);transition:transform .3s}
+.birthday-card-choice:nth-child(2) .tarot-art{transform:rotate(2deg)}
+.birthday-card-choice:hover .tarot-art,.birthday-card-choice:nth-child(2):hover .tarot-art{transform:rotate(0deg) scale(1.025)}
+.birthday-card-no{font-size:12px;font-weight:700;letter-spacing:.16em;color:#a26950;margin-top:25px}
+.birthday-card-choice h3{font-size:32px;color:#293448;margin:8px 0 6px}
+.birthday-card-choice p{font-size:16px;line-height:1.55;color:#66727e;margin:0 0 20px;flex:1}
+.birthday-read{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #d9c8b9;padding-top:15px;color:#915b47;font-size:13px;font-weight:700;letter-spacing:.07em;text-transform:uppercase}
+.birthday-preview-note{font-size:14px;color:#7a6b60;line-height:1.5;margin:25px 0 0}
+.birthday-gift-section{background:#f4e9e2;padding:88px 0;border-top:1px solid #e4d5c8}
+.birthday-gift-layout{display:grid;grid-template-columns:1fr .8fr;gap:10%;align-items:center}
+.birthday-gift-section h2,.birthday-includes h2{font:normal clamp(39px,4vw,58px)/1.12 Georgia,serif;letter-spacing:-.04em;color:#293448;margin:18px 0}
+.birthday-gift-section p,.birthday-includes p{color:#64717d;font-size:17px;line-height:1.7;max-width:590px}
+.birthday-gift-section .button{margin-top:18px}
+.birthday-gift-panel{background:#fffdfa;border:1px solid #decbb8;padding:35px;box-shadow:0 18px 35px #634d4517}
+.birthday-gift-panel>span{color:#9d654e;font-size:12px;font-weight:700;letter-spacing:.18em}
+.birthday-gift-panel ul{list-style:none;padding:0;margin:25px 0 14px}
+.birthday-gift-panel li{display:flex;gap:18px;border-top:1px solid #e3d5ca;padding:16px 0;color:#39485a;font-size:16px}
+.birthday-gift-panel li strong{font:22px Georgia,serif;color:#af795e}
+.birthday-gift-panel p{font-size:14px;margin:0}
+.birthday-product-art{position:relative;min-height:610px;background:radial-gradient(circle,#fffaf5,#f0dcd2 70%);border:1px solid #e5cfbd;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.birthday-product-art .tarot-art{position:absolute;width:36%;max-width:235px;box-shadow:11px 18px 30px #594c4a52}
+.birthday-product-art .tarot-art:first-child{transform:translate(-57%,20px) rotate(-13deg)}
+.birthday-product-art .tarot-art:nth-child(2){transform:translateY(-18px);z-index:2}
+.birthday-product-art .tarot-art:nth-child(3){transform:translate(57%,20px) rotate(13deg)}
+.birthday-product-art>span{position:absolute;bottom:22px;color:#775c4e;letter-spacing:.12em;font-size:11px;text-align:center;font-weight:700}
+.birthday-product-layout .product-detail .text-link{margin:4px 0}
+.birthday-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.birthday-picker .choice{min-width:112px}
+.birthday-includes{padding:70px 0;background:#f4eee8;border-top:1px solid #e3d4c5}
+.birthday-includes .wrap{max-width:950px}
+.birthday-includes h2{margin-bottom:16px}
+@media(max-width:1050px){.birthday-hero-layout{gap:1%}.birthday-stack{width:205px}.birthday-orbit{width:400px}.birthday-card-image{height:330px}.birthday-card-image .tarot-art{width:175px}}
+@media(max-width:760px){.birthday-hero-layout{display:block;min-height:0;padding-block:44px 30px}.birthday-hero-copy .eyebrow{margin-top:32px}.birthday-hero h1{font-size:clamp(46px,10vw,64px)}.birthday-hero-art{height:455px;margin-top:8px}.birthday-stack{width:190px}.birthday-orbit{width:380px;max-width:100%}.birthday-card-grid{grid-template-columns:1fr;max-width:530px;margin:auto}.birthday-card-image{height:400px}.birthday-card-image .tarot-art{width:215px}.birthday-gift-layout{grid-template-columns:1fr;gap:35px}.birthday-product-art{min-height:460px;margin-bottom:30px}.birthday-includes{padding:55px 0}}
+@media(max-width:460px){.birthday-hero-art{height:365px}.birthday-stack{width:150px}.birthday-stack-left{transform:translate(-83px,15px) rotate(-13deg)}.birthday-stack-right{transform:translate(83px,15px) rotate(13deg)}.birthday-hero-art:hover .birthday-stack-left{transform:translate(-95px,12px) rotate(-15deg)}.birthday-hero-art:hover .birthday-stack-right{transform:translate(95px,12px) rotate(15deg)}.birthday-orbit{width:310px}.birthday-cards-section{padding:60px 0}.birthday-card-image{height:350px}.birthday-card-image .tarot-art{width:185px}.birthday-product-art{min-height:360px}.birthday-product-art>span{font-size:9px;padding-inline:12px}.birthday-fields{grid-template-columns:1fr}.birthday-gift-section{padding:60px 0}.birthday-gift-panel{padding:25px}}
+@media(prefers-reduced-motion:reduce){.birthday-stack,.birthday-card-choice,.birthday-card-image .tarot-art{transition:none!important}.birthday-hero-art:hover .birthday-stack-left{transform:translate(-125px,18px) rotate(-13deg)}.birthday-hero-art:hover .birthday-stack-right{transform:translate(125px,18px) rotate(13deg)}}
