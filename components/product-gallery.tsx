@@ -16,7 +16,7 @@ export function ProductGallery({kind,cardCode}:{kind:"club"|"box"|"event";cardCo
         <img className="qr-back-seal" src="/brand-seal.svg" alt=""/>
         <img className="qr-code" src="/images/demo-qr-bk04.svg" alt="Sample QR code opening The Emperor reading in this private preview"/>
         <span className="qr-demo-label">PREVIEW QR · THE EMPEROR</span>
-        <span className="qr-card-bottom">SCAN TO HEAR YOUR CARD</span>
+        <span className="qr-card-bottom">SCAN FOR YOUR READING</span>
       </div>
     </TabsContent>
     <TabsList variant="line" aria-label="Product views" className="gallery-tabs">
@@ -24,6 +24,6 @@ export function ProductGallery({kind,cardCode}:{kind:"club"|"box"|"event";cardCo
       <TabsTrigger value="front">Card front</TabsTrigger>
       <TabsTrigger value="back">QR back</TabsTrigger>
     </TabsList>
-    <p className="gallery-caption">Packaging concept · Card size 2.75 × 4.75 in · Sample QR opens this preview</p>
+    <p className="gallery-caption">Packaging concept · NFC tag planned under the seal · Sample QR opens this preview</p>
   </Tabs>;
 }
