@@ -14,5 +14,6 @@ export function CardArt({cardCode,compact=false}:{cardCode:string;compact?:boole
   </div>;
 }
 export function DeckTile({deck}:{deck:Deck}) {
-  return <Link href={`/pages/deck/${deck.slug}`} className={`deck-tile deck-${deck.color}`}><div className="deck-tile-art"><span className="deck-glyph">{deck.symbol}</span><span className="deck-index">{deck.code} / COLLECTION</span></div><div className="deck-tile-copy"><span>{deck.tone}</span><h3>{deck.name}</h3><p>{deck.line}</p><ArrowRight size={19}/></div></Link>;
+  const sample=deck.slug==="balkan"?"bk04":deck.slug==="coffee"?"cf00":deck.slug==="power-animals"?"pa05":"mt17";
+  return <Link href={`/pages/deck/${deck.slug}`} className={`deck-tile deck-${deck.color}`}><div className="deck-tile-art"><CardArt cardCode={sample} compact/><span className="deck-index">{deck.code} / COLLECTION</span></div><div className="deck-tile-copy"><span>{deck.tone}</span><h3>{deck.name}</h3><p>{deck.line}</p><ArrowRight size={19}/></div></Link>;
 }
