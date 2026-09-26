@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
+import { RevealExperience } from "@/components/reveal-experience";
 import { decks } from "@/lib/cards";
 
 export default function Home() {
@@ -10,12 +11,13 @@ export default function Home() {
         <div className="eyebrow"><span className="eyebrow-line"/> THE ART OF THE UNEXPECTED <span className="eyebrow-line"/></div>
         <h1>A little mystery,<br/><em>delivered to your door.</em></h1>
         <p>Sealed tarot cards to collect, gift, and discover. Open the envelope, scan your card, and find the story waiting for you.</p>
-        <div className="hero-actions"><Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={16}/></Link><Link className="text-link" href="/pages/card/balkan-the-emperor">See a reading <ArrowRight size={15}/></Link></div>
+        <div className="hero-actions"><Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={16}/></Link><Link className="text-link" href="#reveal-card">Reveal a card <ArrowRight size={15}/></Link></div>
         <div className="hero-footnote"><Sparkles size={15}/> A surprise in every envelope · From $7/month</div>
       </div>
       <div className="hero-art" aria-label="Balkan Mountain Tarot card artwork"><div className="hero-orbit orbit-one"/><div className="hero-orbit orbit-two"/><div className="hero-card-back back-left"><span>✦</span></div><div className="hero-card-back back-right"><span>✧</span></div><div className="hero-card-front"><CardArt cardCode="bk04"/></div><span className="hero-art-label">THE BALKAN MOUNTAIN COLLECTION · NO. 04</span></div>
     </section>
-    <section className="offers-section" aria-labelledby="offers-heading"><div className="wrap"><div className="section-heading"><div><div className="eyebrow">CHOOSE YOUR KIND OF MAGIC</div><h2 id="offers-heading">A card for every occasion.</h2></div><span className="heading-ornament">✳</span></div><div className="offer-grid">
+    <RevealExperience/>
+    <section className="offers-section" aria-labelledby="offers-heading"><div className="wrap"><div className="section-heading"><div><div className="eyebrow">CHOOSE YOUR KIND OF MAGIC</div><h2 id="offers-heading">A card for every occasion.</h2></div><img className="heading-seal" src="/brand-seal.svg" alt=""/></div><div className="offer-grid">
       <Link href="/products/mystery-tarot-club" className="offer-card"><span className="offer-number">01 / THE RITUAL</span><span className="offer-symbol">✧</span><h3>The Mystery Club</h3><p>Fresh cards, hand picked and mailed each month. Choose one, three, or five.</p><span className="offer-bottom">From $7 / month <ArrowRight size={18}/></span></Link>
       <Link href="/products/mystery-box" className="offer-card"><span className="offer-number">02 / THE GIFT</span><span className="offer-symbol">✦</span><h3>The Mystery Box</h3><p>Five sealed surprises in one beautiful gift. A little wonder to open at once.</p><span className="offer-bottom">$29 / box <ArrowRight size={18}/></span></Link>
       <Link href="/collections/events" className="offer-card"><span className="offer-number">03 / THE GATHERING</span><span className="offer-symbol">☽</span><h3>Event Cards</h3><p>Personalized cards for birthdays, weddings, celebrations, and office coffee breaks.</p><span className="offer-bottom">From $45 / pack <ArrowRight size={18}/></span></Link>
