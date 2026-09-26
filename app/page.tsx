@@ -1,0 +1,27 @@
+import Link from "next/link";
+import { ArrowRight, Sparkles } from "lucide-react";
+import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
+import { decks } from "@/lib/cards";
+
+export default function Home() {
+  return <SiteShell>
+    <section className="home-hero wrap">
+      <div className="hero-copy">
+        <div className="eyebrow"><span className="eyebrow-line"/> THE ART OF THE UNEXPECTED <span className="eyebrow-line"/></div>
+        <h1>A little mystery,<br/><em>delivered to your door.</em></h1>
+        <p>Sealed tarot cards to collect, gift, and discover. Open the envelope, scan your card, and find the story waiting for you.</p>
+        <div className="hero-actions"><Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={16}/></Link><Link className="text-link" href="/pages/card/balkan-the-emperor">See a reading <ArrowRight size={15}/></Link></div>
+        <div className="hero-footnote"><Sparkles size={15}/> A surprise in every envelope · From $7/month</div>
+      </div>
+      <div className="hero-art" aria-label="Balkan Mountain Tarot card artwork"><div className="hero-orbit orbit-one"/><div className="hero-orbit orbit-two"/><div className="hero-card-back back-left"><span>✦</span></div><div className="hero-card-back back-right"><span>✧</span></div><div className="hero-card-front"><CardArt cardCode="bk04"/></div><span className="hero-art-label">THE BALKAN MOUNTAIN COLLECTION · NO. 04</span></div>
+    </section>
+    <section className="offers-section" aria-labelledby="offers-heading"><div className="wrap"><div className="section-heading"><div><div className="eyebrow">CHOOSE YOUR KIND OF MAGIC</div><h2 id="offers-heading">A card for every occasion.</h2></div><span className="heading-ornament">✳</span></div><div className="offer-grid">
+      <Link href="/products/mystery-tarot-club" className="offer-card"><span className="offer-number">01 / THE RITUAL</span><span className="offer-symbol">✧</span><h3>The Mystery Club</h3><p>Fresh cards, hand picked and mailed each month. Choose one, three, or five.</p><span className="offer-bottom">From $7 / month <ArrowRight size={18}/></span></Link>
+      <Link href="/products/mystery-box" className="offer-card"><span className="offer-number">02 / THE GIFT</span><span className="offer-symbol">✦</span><h3>The Mystery Box</h3><p>Five sealed surprises in one beautiful gift. A little wonder to open at once.</p><span className="offer-bottom">$29 / box <ArrowRight size={18}/></span></Link>
+      <Link href="/collections/events" className="offer-card"><span className="offer-number">03 / THE GATHERING</span><span className="offer-symbol">☽</span><h3>Event Cards</h3><p>Personalized cards for birthdays, weddings, celebrations, and office coffee breaks.</p><span className="offer-bottom">From $45 / pack <ArrowRight size={18}/></span></Link>
+    </div></div></section>
+    <section className="how-section wrap"><div className="how-intro"><div className="eyebrow">THE SIMPLE RITUAL</div><h2>Open. Scan.<br/><em>Discover.</em></h2><p>Your printed card keeps its mystery until you are ready. The QR code on its back opens a reading made for that exact card.</p></div><div className="steps"><div><span>01</span><h3>Receive your card</h3><p>Every card arrives sealed, ready to reveal or give away.</p></div><div><span>02</span><h3>Scan the back</h3><p>Meet the artwork, meaning, and story behind your card.</p></div><div><span>03</span><h3>Follow the thread</h3><p>Explore the same card through another deck’s eyes.</p></div></div></section>
+    <section className="decks-section"><div className="wrap"><div className="section-heading"><div><div className="eyebrow">FOUR WORLDS TO WANDER</div><h2>Find a deck that finds you.</h2></div><Link className="text-link" href="/pages/decks">All decks <ArrowRight size={16}/></Link></div><div className="deck-grid">{decks.map(deck => <DeckTile key={deck.slug} deck={deck}/>)}</div></div></section>
+    <section className="sister-section wrap"><div><div className="eyebrow">FROM OUR SISTER WORLDS</div><h2>Other doors to open.</h2><p>Meet the decks living in their own worlds. Their physical cards can join the collection here later.</p></div><div className="sister-cards"><a href="https://www.thecatpriestess.com/deck/17-the-stellar-path" target="_blank" rel="noopener noreferrer"><CardArt cardCode="cp17"/><span>The Cat Priestess <ArrowRight size={15}/></span></a><a href="https://alienkukers.com/" target="_blank" rel="noopener noreferrer"><CardArt cardCode="akback"/><span>Alien Kukers <ArrowRight size={15}/></span></a></div></section>
+  </SiteShell>;
+}

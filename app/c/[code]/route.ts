@@ -1,0 +1,3 @@
+import { NextRequest, NextResponse } from "next/server";
+import { getCardByCode } from "@/lib/cards";
+export function GET(request:NextRequest,{params}:{params:Promise<{code:string}>}){return params.then(({code})=>{const card=getCardByCode(code);if(!card)return NextResponse.redirect(new URL("/pages/decks",request.url));const destination=new URL("/pages/card/"+card.slug,request.url);destination.searchParams.set("utm_source","card");destination.searchParams.set("utm_medium","qr");destination.searchParams.set("utm_campaign",card.deck);const event=request.nextUrl.searchParams.get("e");if(event)destination.searchParams.set("e",event.slice(0,60));return NextResponse.redirect(destination,302)})}

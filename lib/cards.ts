@@ -1,0 +1,18 @@
+export type Deck = {slug:string; name:string; code:string; line:string; story:string; tone:string; symbol:string; color:string};
+export type Card = {slug:string; code:string; deck:string; number:string; name:string; reading:string; full:string; keywords:string[]};
+export const decks: Deck[] = [
+  {slug:"balkan",name:"Balkan Mountain Tarot",code:"BK",line:"Old mountains. New perspectives.",story:"A collection shaped by rugged peaks, folk memory, and the quiet courage it takes to begin again.",tone:"Mountain lore",symbol:"✳",color:"balkan"},
+  {slug:"coffee",name:"Coffee Tarot",code:"CF",line:"A little clarity with your first cup.",story:"Small daily rituals, familiar tables, and the possibility hiding in an ordinary morning.",tone:"Everyday magic",symbol:"☕",color:"coffee"},
+  {slug:"power-animals",name:"Power Animals",code:"PA",line:"Gentle courage for growing minds.",story:"Friendly animal companions offer simple, uplifting reflections to enjoy together.",tone:"For families",symbol:"✦",color:"animals"},
+  {slug:"motivation",name:"Motivation Tarot",code:"MT",line:"A nudge when you need one.",story:"Encouraging cards for the days when the next small step feels like a big one.",tone:"A daily spark",symbol:"↗",color:"motivation"}
+];
+export const cards: Card[] = [
+  {slug:"balkan-the-emperor",code:"bk04",deck:"balkan",number:"IV",name:"The Emperor",reading:"Stand where the mountains meet the sky. Your strength has a shape: the promises you keep, the boundaries you protect, and the ground you build beneath others.",full:"The Emperor invites you to choose what deserves your care and give it a steady place to grow. Leadership can be quiet. Today, one clear decision may bring more peace than a hundred plans.",keywords:["structure","leadership","steadiness"]},
+  {slug:"balkan-the-star",code:"bk17",deck:"balkan",number:"XVII",name:"The Star",reading:"After the climb, the sky opens. Rest beside what has carried you this far. Hope may be quieter than you expected, but it is still here.",full:"The Star asks you to pause at the edge of the lake and see how far you have come. You do not need to have every answer tonight. A small act of care can be enough to guide the next step.",keywords:["hope","renewal","perspective"]},
+  {slug:"coffee-the-first-sip",code:"cf00",deck:"coffee",number:"00",name:"The First Sip",reading:"A beginning can be as small as a warm cup in your hands. Take a breath before the day asks anything of you.",full:"The First Sip is an invitation to meet the morning without rushing to solve it. Notice one thing you can begin today, however small.",keywords:["beginning","presence","possibility"]},
+  {slug:"power-animals-dolphin",code:"pa05",deck:"power-animals",number:"05",name:"Dolphin",reading:"You can be brave and playful at the same time. Ask a friend to explore something new with you.",full:"Dolphin reminds us that connection can make a new adventure feel easier. Share a question, a game, or a kind word today.",keywords:["friendship","play","courage"]},
+  {slug:"motivation-the-next-step",code:"mt17",deck:"motivation",number:"XVII",name:"The Next Step",reading:"You do not need the whole map. Choose one honest step and let it count.",full:"Progress is often quieter than a grand announcement. Name the next action you can take, and give yourself credit for taking it.",keywords:["action","confidence","momentum"]}
+];
+export const getDeck = (slug:string) => decks.find(d=>d.slug===slug);
+export const getCard = (slug:string) => cards.find(c=>c.slug===slug);
+export const getCardByCode = (code:string) => cards.find(c=>c.code===code.toLowerCase());
