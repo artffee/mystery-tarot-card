@@ -1,0 +1,10 @@
+.deck-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.deck-office .deck-tile-art{background:radial-gradient(circle,#e6eecb,#70bab7 70%,#339ea4)}
+.deck-office .deck-tile-copy>span{color:#177f86}
+.tarot-art.tarot-office{aspect-ratio:176/248;background:#fff2d2;border:0}
+.office-action{margin:26px 0;padding:20px 23px;border-left:4px solid #32a8aa;background:#fff3dc;box-shadow:0 8px 18px #2b465011}
+.office-action span{font-size:12px;letter-spacing:.14em;font-weight:800;color:#178d93}
+.office-action p{margin:8px 0 0;font:22px/1.45 Georgia,serif;color:#31404b}
+.gallery-frame .office-cover{object-fit:contain}
+@media(max-width:1050px){.deck-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.deck-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
