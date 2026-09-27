@@ -49,6 +49,7 @@ export default function BirthdayCollection(){
         <p className="birthday-preview-note">Artwork and readings are ready to explore. Printed cards and final gift details are part of this design preview.</p>
       </div>
     </section>
+    <section className="birthday-story-link"><div className="wrap birthday-story-link-inner"><div><div className="eyebrow">NEW GIFT IDEA</div><h2>A birthday story in three sealed chapters.</h2><p>Give all three cards together. They decide when to open each one, and the final reading follows the choices they make along the way.</p></div><Link className="button button-gold" href="/products/birthday-story-gift">Try the story gift <ArrowRight size={16}/></Link></div></section>
     <section className="birthday-gift-section">
       <div className="wrap birthday-gift-layout">
         <div>
