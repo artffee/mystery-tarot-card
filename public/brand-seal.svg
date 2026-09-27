@@ -1,9 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
-  <circle cx="40" cy="40" r="35" stroke="#AD7857" stroke-width="1.7"/>
-  <circle cx="40" cy="40" r="30" stroke="#AD7857" stroke-width=".7"/>
-  <path d="M40 1v8M40 71v8M1 40h8M71 40h8M12.4 12.4l5.7 5.7M61.9 61.9l5.7 5.7M67.6 12.4l-5.7 5.7M18.1 61.9l-5.7 5.7" stroke="#AD7857" stroke-width="1.6"/>
-  <path d="M27 58V36c0-8.2 5.8-14 13-14s13 5.8 13 14v22H27Z" stroke="#AD7857" stroke-width="2"/>
-  <path d="M31 54V36c0-6 3.7-10 9-10s9 4 9 10v18H31Z" stroke="#AD7857" stroke-width=".8"/>
-  <path d="m40 32 2 6 6 2-6 2-2 6-2-6-6-2 6-2 2-6Z" fill="#AD7857"/>
-  <path d="M23 58h34" stroke="#AD7857" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none" aria-hidden="true">
+  <circle cx="40" cy="40" r="35" stroke="#B9884F" stroke-width="2"/>
+  <circle cx="40" cy="40" r="29" stroke="#B9884F" stroke-width="1"/>
+  <path d="M40 17c2.8 13.1 5.9 17.2 23 23-17.1 5.8-20.2 9.9-23 23-2.8-13.1-5.9-17.2-23-23 17.1-5.8 20.2-9.9 23-23Z" fill="#B9884F"/>
+  <circle cx="40" cy="40" r="3" fill="#FFF3D9"/>
 </svg>

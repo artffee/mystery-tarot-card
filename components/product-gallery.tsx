@@ -1,12 +1,14 @@
 "use client";
+import { useState } from "react";
 import { CardArt } from "@/components/mystery";
 import { Tabs, TabsList, TabsTrigger, TabsContent } from "@/components/ui/tabs";
 
 export function ProductGallery({kind,cardCode}:{kind:"club"|"box"|"event"|"office";cardCode:string}){
+  const [view,setView]=useState("setting");
   const first=kind==="office"?"/images/office/cover.webp":kind==="box"?"/images/mystery-box-mockup.webp":"/images/card-in-hand.webp";
   const firstLabel=kind==="office"?"Office deck":kind==="box"?"Five-card box":"In hand";
   const office=cardCode==="of12";
-  return <Tabs defaultValue="setting" className="product-gallery">
+  return <Tabs value={view} onValueChange={setView} className="product-gallery">
     <TabsContent value="setting" className="gallery-frame">
       <img className="gallery-photo" src={first} alt={kind==="office"?"Office Tarot: Coffee Break Edition deck cover":kind==="box"?"Concept mockup of an open five-card Mystery Box":"Concept mockup of The Emperor card held in a hand beside a sealed envelope"}/>
     </TabsContent>

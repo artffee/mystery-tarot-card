@@ -30,8 +30,7 @@ export function RevealExperience(){
       <div className={"reveal-stage reveal-"+stage}>
         <div className="reveal-halo" aria-hidden="true"/>
         <div className="reveal-envelope" aria-hidden={stage!=="sealed"}>
-          <img src="/images/sealed-envelope.webp" alt=""/>
-          <img className="envelope-seal-mark" src="/brand-seal.svg" alt=""/>
+          <img src="/images/sealed-envelope-logo.webp" alt=""/>
           {stage==="sealed"&&<button className="reveal-tap-seal" type="button" onClick={open} aria-label="Tap the seal to preview the card"/>}
         </div>
         {stage==="sealed"&&<div className="reveal-nfc-hint"><Radio size={17} aria-hidden="true"/> TAP THE SEAL</div>}

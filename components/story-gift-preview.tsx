@@ -28,13 +28,13 @@ export function StoryGiftPreview(){
   return <div className="story-preview">
     <div className="story-preview-top">
       <div><div className="eyebrow">TRY THE STORY</div><h2>Open one moment at a time.</h2></div>
-      <div className="story-progress" aria-label={chapter<0?"Story not started":`Chapter ${chapter+1} of 3`}>
-        {chapters.map((item,index)=><span className={chapter>=index?"active":""} key={item.code}>{String(index+1).padStart(2,"0")}</span>)}
-      </div>
+      <nav className="story-progress" aria-label="Story chapters">
+        {chapters.map((item,index)=><button type="button" className={chapter===index?"active":""} aria-current={chapter===index?"step":undefined} aria-label={`Chapter ${index+1}: ${item.title}`} onClick={()=>setChapter(index)} key={item.code}>{String(index+1).padStart(2,"0")}</button>)}
+      </nav>
     </div>
     <div className="story-preview-stage" aria-live="polite">
       <div className="story-preview-visual">
-        {current?<div className="story-preview-card" key={current.code}><CardArt cardCode={current.code}/></div>:<div className="story-preview-envelope"><img src="/images/sealed-envelope.webp" alt="A sealed navy envelope with a gold seal"/></div>}
+        {current?<div className="story-preview-card" key={current.code}><CardArt cardCode={current.code}/></div>:<div className="story-preview-envelope"><img src="/images/sealed-envelope-logo.webp" alt="A navy envelope with the new star embossed in its gold seal"/></div>}
       </div>
       <div className="story-preview-copy">
         {current?<>
@@ -46,7 +46,7 @@ export function StoryGiftPreview(){
             <div className="story-choice-buttons">
               {current.choices.map(choice=><button key={choice} type="button" className={(chapter===0?wish:ritual)===choice?"selected":""} aria-pressed={(chapter===0?wish:ritual)===choice} onClick={()=>chapter===0?setWish(choice):setRitual(choice)}>{choice}</button>)}
             </div>
-          </div>:<div className="story-finale"><span>A NOTE FOR THE YEAR AHEAD</span><p>{endings[wish]||endings.Wonder}</p><small>{ritual? `Keep it close: ${ritual.toLowerCase()}.`:""}</small></div>}
+          </div>:<div className="story-finale"><span>A NOTE FOR THE YEAR AHEAD</span><p>{endings[wish]||"May this year leave space for the unexpected things that feel like yours."}</p><small>{ritual? `Keep it close: ${ritual.toLowerCase()}.`:"Choose a moment in chapter 2 to add a keepsake thought."}</small></div>}
           {chapter<2?<button className="button button-gold" type="button" onClick={next} disabled={chapter===0?!wish:!ritual}>Open chapter {chapter+2} <ArrowRight size={16}/></button>:<button className="story-reset" type="button" onClick={reset}><RotateCcw size={16}/> Start again</button>}
           <Link className="story-full-reading" href={`/pages/card/birthday-${chapter===0?"the-wish":chapter===1?"the-celebration":"the-new-year"}`}>Read the full card meaning →</Link>
         </>:<>
@@ -58,6 +58,6 @@ export function StoryGiftPreview(){
         </>}
       </div>
     </div>
-    <p className="story-preview-footnote">Interactive design preview. Choices stay on this screen and do not change a physical card or place an order.</p>
+    <p className="story-preview-footnote">Use 01–03 to jump between chapters. Choices stay on this screen and do not change a physical card or place an order.</p>
   </div>;
 }
