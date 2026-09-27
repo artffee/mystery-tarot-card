@@ -34,3 +34,12 @@
 @media(max-width:760px){.brand-logo-clip{width:48px;height:37px}.brand-logo-clip img{width:83px}.heading-seal{width:48px;height:48px}.reveal-section{scroll-margin-top:68px}.reveal-layout{display:block;padding-block:47px 35px}.reveal-copy{padding:0}.reveal-copy h2{font-size:clamp(40px,10vw,54px)}.reveal-stage{min-height:510px;margin-top:20px}.reveal-envelope{top:92px;width:min(100%,440px)}.reveal-card{width:230px}.gallery-frame{height:470px;min-height:470px}.gallery-tabs [data-slot="tabs-trigger"]{min-height:44px}.qr-card-back{width:230px}.qr-code{width:125px;height:125px}}
 @media(max-width:460px){.reveal-stage{min-height:465px}.reveal-envelope{top:105px}.reveal-card{width:205px}.reveal-reading{bottom:0}.reveal-reading p{font-size:18px}.reveal-nfc-hint{top:365px}.gallery-frame{height:420px;min-height:420px}.gallery-art .tarot-art{width:230px}.gallery-tabs{gap:6px}.gallery-tabs [data-slot="tabs-trigger"]{font-size:12px;padding:8px 9px}}
 @media(prefers-reduced-motion:reduce){.reveal-envelope,.reveal-card{animation:none!important;transition:none!important}.reveal-opening .reveal-envelope{opacity:0}}
+.product-gallery{border:0;padding:0;margin:0}
+.gallery-tabs{margin:0 0 13px;height:auto}
+.gallery-panels .gallery-frame{display:none}
+.gallery-switch-setting:checked ~ .gallery-panels .gallery-setting,.gallery-switch-front:checked ~ .gallery-panels .gallery-front,.gallery-switch-back:checked ~ .gallery-panels .gallery-back{display:flex}
+.gallery-tabs label{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:#fffdf9;border:1px solid #dcc7b4;color:#51606c;font-size:14px;padding:8px 14px;border-radius:2px;cursor:pointer;transition:background .2s,color .2s}
+.gallery-tabs label:hover{border-color:#a56f55;color:#293448}
+.gallery-switch-setting:checked ~ .gallery-tabs .gallery-label-setting,.gallery-switch-front:checked ~ .gallery-tabs .gallery-label-front,.gallery-switch-back:checked ~ .gallery-tabs .gallery-label-back{background:#a56f55;color:white;border-color:#a56f55}
+.gallery-switch-setting:focus-visible ~ .gallery-tabs .gallery-label-setting,.gallery-switch-front:focus-visible ~ .gallery-tabs .gallery-label-front,.gallery-switch-back:focus-visible ~ .gallery-tabs .gallery-label-back{outline:3px solid #a56f55;outline-offset:3px}
+@media(max-width:460px){.gallery-tabs label{font-size:13px;padding:8px 10px}}
