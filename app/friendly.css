@@ -1,9 +1,3 @@
-:root{
-  --background:#faf8f4;--foreground:#283344;--card:#fffefa;--card-foreground:#283344;
-  --popover:#fffefa;--popover-foreground:#283344;--primary:#a56f55;--primary-foreground:#fffdf9;
-  --secondary:#f3ede5;--secondary-foreground:#293447;--muted:#eee8e1;--muted-foreground:#5b6570;
-  --accent:#f6e6dd;--accent-foreground:#283344;--border:#d9c9b7;--input:#cbbbaa;--ring:#a56f55;
-}
 body{background:#faf8f4;color:#283344}
 .site-header{height:80px;background:#fffdf9ee;border-bottom:1px solid #e6dcd0;box-shadow:0 3px 22px #2934470b;backdrop-filter:blur(14px)}
 .brand{color:#233249;letter-spacing:.09em}.brand-mark{color:#ac795b}.brand-small{color:#a56f55}
