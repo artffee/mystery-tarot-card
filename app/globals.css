@@ -3,10 +3,10 @@
 @import "../vendor/shadcn-tailwind-4.13.0.css";
 
 :root {
-  --background:#0d1422;--foreground:#f6efe1;--card:#151f30;--card-foreground:#f6efe1;--popover:#1b2639;--popover-foreground:#f6efe1;
-  --primary:#d8b57a;--primary-foreground:#152030;--secondary:#202e42;--secondary-foreground:#f6efe1;--muted:#1a273a;--muted-foreground:#b6bcc7;
-  --accent:#27364c;--accent-foreground:#f6efe1;--destructive:#d75d57;--border:#d8b57a45;--input:#d8b57a55;--ring:#d8b57a;
-  --radius:.2rem;--sidebar:#101827;--sidebar-foreground:#f6efe1;--sidebar-primary:#d8b57a;--sidebar-primary-foreground:#101827;--sidebar-accent:#243149;--sidebar-accent-foreground:#f6efe1;--sidebar-border:#d8b57a45;--sidebar-ring:#d8b57a;
+  --background:#f9f9f5;--foreground:#163751;--card:#fff;--card-foreground:#163751;--popover:#fff;--popover-foreground:#163751;
+  --primary:#174765;--primary-foreground:#fff;--secondary:#e6f0f4;--secondary-foreground:#163751;--muted:#eef2f0;--muted-foreground:#526974;
+  --accent:#f5d77d;--accent-foreground:#163751;--destructive:#be564b;--border:#c9d7d7;--input:#a9c0c7;--ring:#174765;
+  --radius:.4rem;--sidebar:#f9f9f5;--sidebar-foreground:#163751;--sidebar-primary:#174765;--sidebar-primary-foreground:#fff;--sidebar-accent:#e6f0f4;--sidebar-accent-foreground:#163751;--sidebar-border:#c9d7d7;--sidebar-ring:#174765;
 }
 @theme inline {--color-background:var(--background);--color-foreground:var(--foreground);--color-card:var(--card);--color-card-foreground:var(--card-foreground);--color-popover:var(--popover);--color-popover-foreground:var(--popover-foreground);--color-primary:var(--primary);--color-primary-foreground:var(--primary-foreground);--color-secondary:var(--secondary);--color-secondary-foreground:var(--secondary-foreground);--color-muted:var(--muted);--color-muted-foreground:var(--muted-foreground);--color-accent:var(--accent);--color-accent-foreground:var(--accent-foreground);--color-destructive:var(--destructive);--color-border:var(--border);--color-input:var(--input);--color-ring:var(--ring);--radius-sm:.15rem;--radius-md:.2rem;--radius-lg:.3rem;--radius-xl:.4rem;--font-sans:Arial,Helvetica,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0d1422;color:#f6efe1;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}img{max-width:100%;display:block}::selection{background:#d8b57a;color:#101827}

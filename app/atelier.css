@@ -1,0 +1,223 @@
+/* Editorial collection direction: ink blue, pale paper, and bright marigold. */
+body{background:#f9f9f5;color:#163751}
+::selection{background:#f3d071;color:#163751}
+.wrap{width:min(100% - 72px,1320px)}
+.eyebrow{font-size:12px;letter-spacing:.19em;color:#285c75}
+h1,h2,h3{color:#173b55}
+
+.site-header{height:88px;background:#f9f9f5;border-bottom:1px solid #bdced0;box-shadow:none;backdrop-filter:none}
+.header-inner{gap:22px}
+.brand{color:#173b55;font-size:21px;letter-spacing:.045em}
+.brand-small{color:#3e6c7e;letter-spacing:.29em}
+.brand-logo-clip{width:66px;height:49px}
+.brand-logo-clip img{width:119px}
+.main-nav{gap:clamp(17px,2.2vw,35px);font-size:12px;letter-spacing:.105em;color:#244b62}
+.main-nav a{position:relative;padding:12px 0}
+.main-nav a:after{content:"";position:absolute;bottom:6px;left:0;width:100%;height:1px;background:#174765;transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.main-nav a:hover:after,.main-nav a:focus-visible:after{transform:scaleX(1)}
+.main-nav a:hover{color:#174765}
+.header-cta{background:#174765;color:#fff;border-color:#174765;border-radius:50px;font-size:12px;padding:13px 21px}
+.header-cta:hover{background:#103950;color:#fff;border-color:#103950}
+.button{border-radius:50px;font-size:13px;letter-spacing:.08em;padding:15px 26px;box-shadow:none}
+.button-gold{background:#174765;color:#fff;box-shadow:none}
+.button-gold:hover{background:#103950}
+.button-outline{border-color:#174765;color:#174765;background:transparent}
+.button-outline:hover{background:#174765;color:#fff}
+.text-link{color:#174765;border-color:#174765;font-size:13px;letter-spacing:.06em}
+.text-link:hover{gap:17px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #1f6885;outline-offset:4px}
+
+.atelier-hero{background:#f2d47e;overflow:hidden;border-bottom:1px solid #b9a367}
+.atelier-hero-inner{padding-top:52px}
+.atelier-hero-heading{position:relative;z-index:3}
+.atelier-hero-heading .eyebrow{color:#194968;font-weight:700}
+.atelier-hero-heading h1{font:normal clamp(76px,10.1vw,160px)/.91 Georgia,"Times New Roman",serif;letter-spacing:-.068em;color:#153e5b;margin:20px 0 0;max-width:1050px}
+.atelier-hero-heading h1 em{font-weight:400;color:#fffdf2;white-space:nowrap}
+.hero-period{color:#fffdf2}
+.atelier-hero-bottom{display:grid;grid-template-columns:1.18fr .82fr;align-items:end;gap:5%;margin-top:-52px}
+.atelier-hero-display{height:490px;position:relative;isolation:isolate}
+.atelier-hero-display:before{content:"";position:absolute;width:580px;height:580px;border:1px solid #f9e8b7;top:-45px;left:50%;transform:translateX(-50%);border-radius:50%;z-index:-1}
+.atelier-hero-display:after{content:"";position:absolute;width:390px;height:390px;border:1px solid #f9e8b7a8;top:50px;left:50%;transform:translateX(-50%);border-radius:50%;z-index:-1}
+.display-card{width:237px;position:absolute;left:14%;top:42px;transform:rotate(-12deg);z-index:2;box-shadow:0 24px 42px #5d4f3a46;animation:atelier-float 7s ease-in-out infinite}
+.display-card .tarot-art{width:100%;height:auto;border-width:4px}
+.display-envelope{position:absolute;z-index:3;width:105%;max-width:none;left:24%;top:108px;filter:drop-shadow(0 24px 20px #5d4f3a43);transform:rotate(8deg)}
+.display-caption{position:absolute;color:#194968;font-size:12px;font-weight:700;letter-spacing:.12em}
+.display-caption-top{left:3%;top:94px;writing-mode:vertical-rl;transform:rotate(180deg)}
+.display-caption-bottom{left:12%;bottom:28px}
+.atelier-hero-aside{padding:0 0 92px 3%;position:relative;z-index:4}
+.aside-star{font:52px/1 Georgia,serif;color:#fffdf2}
+.atelier-hero-aside p{font:normal clamp(24px,2.4vw,35px)/1.22 Georgia,serif;max-width:440px;color:#173f58;margin:12px 0 28px;letter-spacing:-.025em}
+.atelier-hero-aside .hero-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin:0}
+.atelier-hero-aside .hero-footnote{font-size:13px;color:#315d70;margin-top:32px}
+.atelier-hero-aside .hero-footnote svg{color:#174765}
+
+.offers-section{background:#f9f9f5;padding:112px 0 122px;color:#173b55}
+.section-heading{margin-bottom:36px}
+.section-heading h2{font-size:clamp(46px,4.6vw,70px);line-height:1.03;letter-spacing:-.055em;margin-top:14px}
+.section-heading>p{font:20px/1.45 Georgia,serif;max-width:295px;margin:0 6px 7px 0;color:#476171}
+.offer-grid{gap:16px}
+.offer-card{padding:0;min-height:0;background:#fff;border:1px solid #bfd0d0;box-shadow:none;overflow:hidden}
+.offer-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px #21465d1a}
+.offer-image{height:340px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.offer-image>span{position:absolute;top:19px;left:20px;background:#fffdf3;color:#174765;border-radius:50px;padding:8px 12px;font-size:12px;letter-spacing:.1em;font-weight:700}
+.offer-image .tarot-art{width:157px;height:auto;box-shadow:11px 17px 25px #26465d55;transform:rotate(-6deg);transition:transform .35s}
+.offer-card:hover .offer-image .tarot-art{transform:rotate(-2deg) translateY(-6px)}
+.offer-image-club{background:#d9e8ee}
+.offer-image-birthday{background:#ebdfef}
+.offer-image-box{background:#f6e5b4}
+.offer-image-box img{width:90%;max-height:290px;object-fit:contain;filter:drop-shadow(0 20px 16px #6e634750);transition:transform .35s}
+.offer-card:hover .offer-image-box img{transform:translateY(-7px)}
+.offer-content{padding:28px 27px 24px;display:flex;flex-direction:column;flex:1}
+.offer-card h3{font-size:32px;line-height:1.08;margin:0;letter-spacing:-.03em}
+.offer-card p{font-size:16px;color:#526a75;margin:12px 0 30px;line-height:1.5}
+.offer-bottom{color:#174765;border-color:#cddbdc;font-size:12px;padding-top:16px}
+
+.reveal-section{background:#dce9ed;border-color:#b7cbd0}
+.reveal-layout{grid-template-columns:1fr 1fr;min-height:610px;gap:5%}
+.reveal-copy h2{font-size:clamp(49px,5vw,72px);color:#173b55}
+.reveal-copy h2 em{color:#407a96}
+.reveal-copy>p:not(.reveal-note){color:#486571}
+.reveal-note{color:#4b6571}
+.reveal-halo{background:radial-gradient(circle,#f6f6e9 0%,#e7f0f1 58%,transparent 70%);border-color:#91b3be}
+.reveal-halo:after{border-color:#a7c1c7}
+.reveal-reading{color:#173b55}.reveal-reading span{color:#326785}
+.reveal-nfc-hint{border-color:#91b3be;color:#174765;border-radius:50px}
+
+.story-home-feature{background:#174765;border-color:#174765}
+.story-home-feature-inner{grid-template-columns:.94fr 1.06fr;min-height:460px;padding-block:65px;gap:9%}
+.story-home-feature h2,.story-home-feature h2 em{color:#fffdf3}
+.story-home-feature h2{font-size:clamp(43px,4.8vw,69px);line-height:1.03}
+.story-home-feature h2 em{color:#f5d77d;font-weight:400}
+.story-home-feature .eyebrow{color:#e8cb79}
+.story-home-feature p{color:#dae7e9;font-size:18px}
+.story-home-feature .button-outline{color:#fff;border-color:#fff}
+.story-home-feature .button-outline:hover{background:#fff;color:#174765}
+.story-home-mini-cards .tarot-art{max-width:170px;box-shadow:12px 18px 30px #071f3277}
+.how-section{padding-block:120px;gap:12%;grid-template-columns:.95fr 1.05fr}
+.how-intro h2{font-size:clamp(45px,4.6vw,68px)}
+.how-intro h2 em{color:#37758c}
+.how-intro p,.steps p{color:#536e79}
+.steps>div{border-color:#c5d5d6;padding:26px 0}
+.steps span{color:#2e7792;font-size:23px}.steps h3{color:#173b55}
+
+.decks-section{background:#ecf2f0;padding:110px 0 120px}
+.deck-grid{grid-template-columns:repeat(4,1fr);gap:14px}
+.deck-tile{background:#fff;border:1px solid #c3d4d4;box-shadow:none}
+.deck-tile:hover{box-shadow:0 15px 30px #21465d1c}
+.deck-tile-art{background:#e5edf0;height:280px}
+.deck-coffee .deck-tile-art{background:#ecdfc9}
+.deck-animals .deck-tile-art{background:#d8eadc}
+.deck-motivation .deck-tile-art{background:#e7dde9}
+.deck-birthday .deck-tile-art{background:#f2e3ce}
+.deck-coloring .deck-tile-art{background:#e7e7dc}
+.deck-office .deck-tile-art{background:#d9e6eb}
+.deck-index{color:#285a70;background:#fff;border-radius:20px;font-size:11px}
+.deck-tile-copy>span,.deck-tile-copy svg{color:#2d6b84}
+.deck-tile-copy h3{color:#173b55}
+.deck-tile-copy p{color:#526a75;font-size:14px}
+.sister-section{padding-block:100px}
+.sister-section h2{font-size:clamp(42px,4.3vw,62px)}
+.sister-section p{color:#536e79}
+.sister-cards span{color:#174765}
+
+.site-footer{background:#143b55;color:#eff4f0}
+.footer-brand{color:#fff}.footer-brand .brand-small{color:#e2cf8c}
+.footer-brand .brand-logo-clip{background:none}
+.footer-top p,.footer-columns a,.footer-bottom{color:#d8e6e9}
+.footer-columns strong{color:#f2d47e}
+.footer-bottom{border-color:#ffffff38}
+
+.page-intro h1,.product-detail h1,.reading-copy h1,.story-gift-hero h1{color:#173b55}
+.page-intro p,.product-lede,.reading-full{color:#526a75}
+.page-panel,.related-section{background:#ecf2f0}
+.product-display{background:radial-gradient(circle,#f4e8c2,#dce8ed 65%,#e5eef0);border-color:#bed0d4}
+.price-line,.breadcrumb,.reading-deck{color:#286d89}
+.choice{border-color:#a8c6cb;background:#fff;color:#173b55;border-radius:7px}
+.choice[data-selected="true"]{background:#dcebef;border-color:#286d89;color:#173b55;box-shadow:inset 0 0 0 1px #286d89}
+.form-field input,.form-field select,.form-field textarea,.oracle-box textarea{background:#fff;color:#173b55;border-color:#a8c6cb;border-radius:5px}
+.oracle-box,.related-card,.event-tile,.card-list-item{background:#fff;border-color:#c2d4d5;box-shadow:none}
+.oracle-box h2,.offer-tail h2{color:#173b55}
+.oracle-box p,.offer-tail p,.info-content p{color:#526a75}
+.oracle-result{background:#e6f0f2;color:#173b55;border-color:#286d89}
+.story-gift-hero{background:#e4eef0;border-color:#bfd2d6}
+.story-gift-hero h1 em{color:#37758c}
+.story-gift-hero p{color:#526a75}
+.birthday-story-link{background:#e2edf0;border-color:#bfd2d6}
+.birthday-story-link h2{color:#173b55}
+.birthday-story-link p{color:#526a75}
+.preview-note{background:#f5efdc;color:#604e31;border-color:#d2a647}
+
+@keyframes atelier-float{0%,100%{transform:translateY(0) rotate(-12deg)}50%{transform:translateY(-9px) rotate(-10deg)}}
+@media(max-width:1050px){
+  .atelier-hero-heading h1{font-size:clamp(72px,9.6vw,115px)}
+  .atelier-hero-bottom{margin-top:0}
+  .atelier-hero-aside{padding-bottom:60px}
+  .display-card{left:14%;width:200px}
+  .display-envelope{top:120px;width:108%}
+}
+@media(max-width:760px){
+  .wrap{width:min(100% - 36px,1320px)}
+  .site-header{height:70px}
+  .brand-logo-clip{width:49px;height:38px}.brand-logo-clip img{width:89px}
+  .mobile-nav summary{color:#174765}
+  .mobile-nav nav{background:#f9f9f5;border-color:#a9c3c9;color:#173b55;box-shadow:0 18px 32px #173b552b}
+  .mobile-nav nav a{padding:11px 10px;font-size:15px}
+  .atelier-hero-inner{padding-top:45px}
+  .atelier-hero-heading h1{font-size:clamp(56px,11.6vw,90px);line-height:.96;margin-top:18px}
+  .atelier-hero-bottom{display:flex;flex-direction:column;align-items:stretch;gap:0}
+  .atelier-hero-display{height:385px;order:1;width:100%}
+  .atelier-hero-aside{order:2;padding:10px 0 48px}
+  .atelier-hero-aside p{font-size:27px;max-width:500px}
+  .atelier-hero-display:before{width:410px;height:410px;top:-20px}
+  .atelier-hero-display:after{width:300px;height:300px;top:39px}
+  .display-card{width:173px;top:18px;left:17%}
+  .display-envelope{width:105%;top:76px;left:24%}
+  .display-caption-top{left:3%;top:70px}
+  .display-caption-bottom{left:7%;bottom:8px}
+  .offers-section,.decks-section{padding-block:72px}
+  .section-heading{align-items:start}
+  .section-heading>p{display:none}
+  .offer-grid{grid-template-columns:1fr;gap:20px}
+  .offer-card{display:grid;grid-template-columns:43% 57%}
+  .offer-image{height:245px}
+  .offer-image .tarot-art{width:108px}
+  .offer-image-box img{width:94%}
+  .offer-content{padding:24px 21px}
+  .offer-card h3{font-size:27px}
+  .offer-card p{font-size:15px;margin:10px 0 20px}
+  .reveal-layout{display:block}
+  .story-home-feature-inner{display:flex;flex-direction:column;gap:16px;padding-block:60px}
+  .story-home-feature-inner>div:first-child{order:2;width:100%}
+  .story-home-feature-inner>div:last-child{order:1}
+  .story-home-mini-cards{justify-content:center;padding:0}
+  .story-home-mini-cards .tarot-art{max-width:140px}
+  .how-section{padding-block:78px}
+  .deck-grid{grid-template-columns:repeat(2,1fr)}
+  .deck-tile-art{height:225px}
+  .sister-section{padding-block:74px}
+}
+@media(max-width:480px){
+  .atelier-hero-heading h1{font-size:clamp(50px,12vw,63px)}
+  .atelier-hero-display{height:325px}
+  .atelier-hero-display:before{width:330px;height:330px}
+  .atelier-hero-display:after{width:230px;height:230px}
+  .display-card{width:143px;left:17%;top:27px}
+  .display-envelope{width:110%;left:22%;top:75px}
+  .display-caption{font-size:10px}
+  .aside-star{font-size:39px}
+  .atelier-hero-aside p{font-size:24px}
+  .atelier-hero-aside .hero-actions{gap:18px}
+  .offer-card{grid-template-columns:41% 59%}
+  .offer-image{height:235px}
+  .offer-image .tarot-art{width:88px}
+  .offer-image>span{font-size:10px;top:12px;left:10px;padding:6px 8px}
+  .offer-content{padding:19px 15px}
+  .offer-card h3{font-size:23px}
+  .offer-card p{font-size:14px;line-height:1.4}
+  .offer-bottom{font-size:11px;letter-spacing:.03em}
+  .deck-grid{gap:10px}
+  .deck-tile-art{height:180px}
+  .deck-tile-copy p{font-size:13px}
+  .section-heading h2{font-size:44px}
+}
+@media(prefers-reduced-motion:reduce){.display-card{animation:none}}
