@@ -1,0 +1,744 @@
+{
+  "style": "Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. ",
+  "tool": "built-in image_gen",
+  "cards": [
+    {
+      "code": "cf00",
+      "number": "0",
+      "title": "THE FOOL",
+      "subtitle": "THE FIRST SIP",
+      "scene": "A cheerful young traveler in a swing coat steps out of a turquoise diner into sunrise with a large steaming cup, a bindle, red shoes, and a tiny dog. An inviting open road and star-shaped steam."
+    },
+    {
+      "code": "cf01",
+      "number": "I",
+      "title": "THE MAGICIAN",
+      "subtitle": "THE MASTER BARISTA",
+      "scene": "A charismatic barista at a chrome espresso machine raises a tamper like a wand. One cup, one stirrer, one spoon and one round coffee token rest on the counter. Steam makes an infinity loop."
+    },
+    {
+      "code": "cf02",
+      "number": "II",
+      "title": "THE HIGH PRIESTESS",
+      "subtitle": "THE SECRET BLEND",
+      "scene": "A calm woman behind a translucent steam curtain between a black and an ivory coffee urn, holding a closed recipe book. A crescent moon, coffee cherries and a quiet checkered floor."
+    },
+    {
+      "code": "cf03",
+      "number": "III",
+      "title": "THE EMPRESS",
+      "subtitle": "THE CREAM OF LIFE",
+      "scene": "A radiant cafe owner in a floral 1950s dress sits in a lush coffee garden. Coffee cherries, flowers, a cream pitcher and a generous table of pastries surround her."
+    },
+    {
+      "code": "cf04",
+      "number": "IV",
+      "title": "THE EMPEROR",
+      "subtitle": "THE HOUSE RULES",
+      "scene": "A dignified diner owner in a suit sits on a red vinyl booth throne with ram-shaped armrests. An orderly chrome counter, four square floor tiles and a coffee pot held with steady authority."
+    },
+    {
+      "code": "cf05",
+      "number": "V",
+      "title": "THE HIEROPHANT",
+      "subtitle": "THE OLD RECIPE",
+      "scene": "An elder coffee roaster in a bow tie teaches two apprentices at an old roasting machine. Two crossed coffee spoons at his feet, shelves of unlabeled bean jars and a treasured open recipe book."
+    },
+    {
+      "code": "cf06",
+      "number": "VI",
+      "title": "THE LOVERS",
+      "subtitle": "TWO CUPS, ONE CHOICE",
+      "scene": "Two people share a turquoise diner booth, holding matching ivory cups. A glowing sunrise heart between them; two separate paths visible through the window, a coffee cherry plant nearby."
+    },
+    {
+      "code": "cf07",
+      "number": "VII",
+      "title": "THE CHARIOT",
+      "subtitle": "THE MORNING RUSH",
+      "scene": "A determined driver in a red convertible coffee delivery van moves forward between a black and an ivory horse-shaped hood ornament. Two contrasting roads converge into one clear route."
+    },
+    {
+      "code": "cf08",
+      "number": "VIII",
+      "title": "STRENGTH",
+      "subtitle": "THE GENTLE ROAST",
+      "scene": "A gentle woman in a yellow dress calmly befriends a lion beside a steaming copper roaster. She offers an ivory cup; an infinity-shaped curl of steam, flowers and warm light."
+    },
+    {
+      "code": "cf09",
+      "number": "IX",
+      "title": "THE HERMIT",
+      "subtitle": "THE QUIET CORNER",
+      "scene": "An older solitary reader in a long coat holds a small glowing coffee cup like a lantern outside a dark closed cafe. A distant star and a single path through blue night."
+    },
+    {
+      "code": "cf10",
+      "number": "X",
+      "title": "WHEEL OF FORTUNE",
+      "subtitle": "THE GRIND GOES ROUND",
+      "scene": "A large circular vintage coffee grinder wheel surrounded by coffee beans and four seasons, with four whimsical diner regulars at its corners. One rising cup and one descending cup show a turning cycle."
+    },
+    {
+      "code": "cf11",
+      "number": "XI",
+      "title": "JUSTICE",
+      "subtitle": "THE FAIR MEASURE",
+      "scene": "An upright cafe accountant in red sits behind a counter with balanced brass scales holding two equal coffee scoops. One straight silver spoon stands vertically; a receipt and clear square tiles."
+    },
+    {
+      "code": "cf12",
+      "number": "XII",
+      "title": "THE HANGED MAN",
+      "subtitle": "THE SLOW DRIP",
+      "scene": "A relaxed acrobat hangs safely upside down by one foot from a cafe awning, next to a suspended glass drip-coffee brewer. A halo of steam and a serene turquoise background."
+    },
+    {
+      "code": "cf13",
+      "number": "XIII",
+      "title": "DEATH",
+      "subtitle": "THE LAST DROP",
+      "scene": "A skeleton diner attendant in a neat uniform clears an empty cup from an old table. Beyond an open doorway is a bright new cafe morning, a white flower and a fresh green coffee seedling. Poetic, non-graphic."
+    },
+    {
+      "code": "cf14",
+      "number": "XIV",
+      "title": "TEMPERANCE",
+      "subtitle": "THE PERFECT BLEND",
+      "scene": "A graceful apron-wearing figure pours coffee and cream between two pitchers, one foot on the diner floor and one near a garden pool. Steam forms a balanced arch above the cup."
+    },
+    {
+      "code": "cf15",
+      "number": "XV",
+      "title": "THE DEVIL",
+      "subtitle": "THE EXTRA SHOT",
+      "scene": "A theatrical horned coffee salesman presides over a towering espresso machine while two adults wear loose chains they could remove. Oversized coffee cups, comic temptation, cherry-red glow. No words."
+    },
+    {
+      "code": "cf16",
+      "number": "XVI",
+      "title": "THE TOWER",
+      "subtitle": "THE COFFEE SPILL",
+      "scene": "A lightning bolt strikes an overbuilt tower of stacked coffee cups on a cafe counter. Cups tumble through graphic red and yellow bursts, coffee splashes dramatically, no injured people."
+    },
+    {
+      "code": "cf17",
+      "number": "XVII",
+      "title": "THE STAR",
+      "subtitle": "THE MIDNIGHT REFILL",
+      "scene": "A hopeful waitress beneath eight bright stars pours fresh water from two turquoise coffee pitchers, one into a small pool and one onto a coffee seedling. One large yellow star, serene late-night diner sky."
+    },
+    {
+      "code": "cf18",
+      "number": "XVIII",
+      "title": "THE MOON",
+      "subtitle": "THE DECAF DREAM",
+      "scene": "A huge cream moon above a mysterious night diner, with a dog and a wolf beside the entrance, a winding road, reflective coffee puddle and a small lobster emerging from it. Dreamlike turquoise and ink."
+    },
+    {
+      "code": "cf19",
+      "number": "XIX",
+      "title": "THE SUN",
+      "subtitle": "THE BRIGHT BREAKFAST",
+      "scene": "A joyful child safely rides a small white pony past a sunlit outdoor diner breakfast table. Huge smiling yellow sun, four sunflowers, cherry-red banner with no text, a bright ivory coffee cup."
+    },
+    {
+      "code": "cf20",
+      "number": "XX",
+      "title": "JUDGEMENT",
+      "subtitle": "THE WAKE-UP CALL",
+      "scene": "A radiant diner messenger blows a golden trumpet over a vintage alarm clock as cafe regulars rise from red booths and open their curtains. Sunlight and coffee steam sweep upward in a bold awakening composition."
+    },
+    {
+      "code": "cf21",
+      "number": "XXI",
+      "title": "THE WORLD",
+      "subtitle": "THE OPEN CAFE",
+      "scene": "A joyful dancer holds two coffee stirrers inside an oval wreath of coffee leaves. Four diner mascots at the corners represent eagle, lion, bull and human; completed breakfast table and balanced turquoise/red forms."
+    },
+    {
+      "code": "cf22",
+      "number": "Ace",
+      "title": "ACE OF WANDS",
+      "subtitle": "THE FRESH SPARK",
+      "scene": "A hand emerging from coffee steam offers one sprouting cinnamon stirrer above a bright cafe garden."
+    },
+    {
+      "code": "cf23",
+      "number": "Two",
+      "title": "TWO OF WANDS",
+      "subtitle": "THE WINDOW SEAT",
+      "scene": "A cafe planner at a window holds one long cinnamon stirrer beside a second mounted upright; a tiny globe and two possible roads."
+    },
+    {
+      "code": "cf24",
+      "number": "Three",
+      "title": "THREE OF WANDS",
+      "subtitle": "THE NEXT BRANCH",
+      "scene": "A roaster stands beside exactly three upright wooden stirrers, watching a delivery truck approach a distant cafe."
+    },
+    {
+      "code": "cf25",
+      "number": "Four",
+      "title": "FOUR OF WANDS",
+      "subtitle": "THE CAFE OPENING",
+      "scene": "Exactly four wooden stirrers support a garland over a diner entrance where two friends celebrate with cups."
+    },
+    {
+      "code": "cf26",
+      "number": "Five",
+      "title": "FIVE OF WANDS",
+      "subtitle": "THE BUSY COUNTER",
+      "scene": "Five energetic baristas each carry one wooden stirrer as they negotiate space around a busy espresso counter, playful competition."
+    },
+    {
+      "code": "cf27",
+      "number": "Six",
+      "title": "SIX OF WANDS",
+      "subtitle": "THE WINNING ROAST",
+      "scene": "A proud roaster in a delivery scooter parade holds a wooden stirrer with a laurel wreath; five more stirrers raised by admirers."
+    },
+    {
+      "code": "cf28",
+      "number": "Seven",
+      "title": "SEVEN OF WANDS",
+      "subtitle": "THE LAST FREE TABLE",
+      "scene": "A determined barista on a raised cafe platform holds one wooden stirrer while six others rise below the ledge."
+    },
+    {
+      "code": "cf29",
+      "number": "Eight",
+      "title": "EIGHT OF WANDS",
+      "subtitle": "THE FLYING ORDERS",
+      "scene": "Exactly eight cinnamon stirrers fly diagonally across a turquoise sky over a coffee delivery road, swift clean motion."
+    },
+    {
+      "code": "cf30",
+      "number": "Nine",
+      "title": "NINE OF WANDS",
+      "subtitle": "THE LATE SHIFT",
+      "scene": "A weary but alert barista with a bandage on the forehead holds one wooden stirrer; eight upright behind form a fence."
+    },
+    {
+      "code": "cf31",
+      "number": "Ten",
+      "title": "TEN OF WANDS",
+      "subtitle": "THE OVERLOADED TRAY",
+      "scene": "A cafe worker carries exactly ten long wooden stirrers bundled awkwardly toward a diner door, struggling with too much."
+    },
+    {
+      "code": "cf32",
+      "number": "Page",
+      "title": "PAGE OF WANDS",
+      "subtitle": "THE CURIOUS APPRENTICE",
+      "scene": "An enthusiastic young cafe apprentice studies a single sprouting wooden stirrer beside an open roasting workshop."
+    },
+    {
+      "code": "cf33",
+      "number": "Knight",
+      "title": "KNIGHT OF WANDS",
+      "subtitle": "THE ESPRESSO EXPRESS",
+      "scene": "A bold courier rides a red scooter through a desert road, holding a single tall cinnamon stirrer like a lance."
+    },
+    {
+      "code": "cf34",
+      "number": "Queen",
+      "title": "QUEEN OF WANDS",
+      "subtitle": "THE SPARK QUEEN",
+      "scene": "A confident cafe hostess on a yellow chair holds one wooden stirrer and a sunflower, with a black cat at her feet."
+    },
+    {
+      "code": "cf35",
+      "number": "King",
+      "title": "KING OF WANDS",
+      "subtitle": "THE ROAST KING",
+      "scene": "An assured roastery founder sits on a red chair with salamander motifs, holding one sprouting wooden stirrer and surveying a cafe garden."
+    },
+    {
+      "code": "cf36",
+      "number": "Ace",
+      "title": "ACE OF CUPS",
+      "subtitle": "THE OPEN HEART",
+      "scene": "One huge ivory coffee cup overflows with five graceful streams into a pool, a white dove above and coffee blossoms below."
+    },
+    {
+      "code": "cf37",
+      "number": "Two",
+      "title": "TWO OF CUPS",
+      "subtitle": "THE SHARED TABLE",
+      "scene": "Two people exchange exactly two ivory coffee cups across a small diner table beneath a winged lion emblem."
+    },
+    {
+      "code": "cf38",
+      "number": "Three",
+      "title": "THREE OF CUPS",
+      "subtitle": "THE COFFEE CLUB",
+      "scene": "Three friends in 1950s dresses raise exactly three ivory coffee cups in a circle amid flowers and pastries."
+    },
+    {
+      "code": "cf39",
+      "number": "Four",
+      "title": "FOUR OF CUPS",
+      "subtitle": "THE UNNOTICED REFILL",
+      "scene": "A thoughtful person sits under a coffee plant beside exactly three untouched cups, while a hand in steam offers a fourth."
+    },
+    {
+      "code": "cf40",
+      "number": "Five",
+      "title": "FIVE OF CUPS",
+      "subtitle": "THE SPILLED COFFEE",
+      "scene": "A figure in a dark coat looks at exactly three spilled cups; two upright cups remain behind, with a bridge to a cafe."
+    },
+    {
+      "code": "cf41",
+      "number": "Six",
+      "title": "SIX OF CUPS",
+      "subtitle": "THE FAMILIAR CUP",
+      "scene": "Two children in a safe cafe courtyard exchange flowers in one of exactly six ivory cups filled with blossoms."
+    },
+    {
+      "code": "cf42",
+      "number": "Seven",
+      "title": "SEVEN OF CUPS",
+      "subtitle": "THE MENU OF DREAMS",
+      "scene": "Exactly seven cups float in coffee steam containing a heart, jewels, a small castle, a snake, a laurel, a mask and a cloud."
+    },
+    {
+      "code": "cf43",
+      "number": "Eight",
+      "title": "EIGHT OF CUPS",
+      "subtitle": "THE TABLE YOU LEAVE",
+      "scene": "A traveler walks away from exactly eight stacked coffee cups under a crescent moon, toward a quiet mountain path."
+    },
+    {
+      "code": "cf44",
+      "number": "Nine",
+      "title": "NINE OF CUPS",
+      "subtitle": "THE SATISFIED REGULAR",
+      "scene": "A content diner regular sits with folded arms in front of exactly nine ivory cups arranged on a curved shelf."
+    },
+    {
+      "code": "cf45",
+      "number": "Ten",
+      "title": "TEN OF CUPS",
+      "subtitle": "THE HAPPY CAFE",
+      "scene": "A happy multigenerational family outside a bright cafe beneath a rainbow holding exactly ten ivory cups, two children playing."
+    },
+    {
+      "code": "cf46",
+      "number": "Page",
+      "title": "PAGE OF CUPS",
+      "subtitle": "THE SWEET SURPRISE",
+      "scene": "A young cafe server studies one coffee cup with a small friendly fish peeking out, standing beside a turquoise sea."
+    },
+    {
+      "code": "cf47",
+      "number": "Knight",
+      "title": "KNIGHT OF CUPS",
+      "subtitle": "THE COFFEE INVITATION",
+      "scene": "A romantic courier on a calm white horse carries one ivory coffee cup along a cafe-lined river path."
+    },
+    {
+      "code": "cf48",
+      "number": "Queen",
+      "title": "QUEEN OF CUPS",
+      "subtitle": "THE LISTENER",
+      "scene": "A compassionate woman by the ocean sits in a shell-shaped cafe chair, holding one ornate lidded coffee cup and listening calmly."
+    },
+    {
+      "code": "cf49",
+      "number": "King",
+      "title": "KING OF CUPS",
+      "subtitle": "THE CALM HOST",
+      "scene": "A composed cafe host in a blue suit sits on a floating red booth above calm waves, holding one cup and one spoon."
+    },
+    {
+      "code": "cf50",
+      "number": "Ace",
+      "title": "ACE OF SWORDS",
+      "subtitle": "THE CLEAR SPOON",
+      "scene": "One upright silver coffee spoon emerges from a cloud of steam, crowned with a laurel and a sharp sunburst over mountains."
+    },
+    {
+      "code": "cf51",
+      "number": "Two",
+      "title": "TWO OF SWORDS",
+      "subtitle": "THE PAUSE BEFORE CHOOSING",
+      "scene": "A blindfolded cafe patron crosses exactly two long silver spoons before a moonlit diner window and calm sea."
+    },
+    {
+      "code": "cf52",
+      "number": "Three",
+      "title": "THREE OF SWORDS",
+      "subtitle": "THE BITTER CUP",
+      "scene": "Exactly three silver coffee spoons pierce a large stylized cherry-red heart beneath a rainy turquoise cafe window. Symbolic, no gore."
+    },
+    {
+      "code": "cf53",
+      "number": "Four",
+      "title": "FOUR OF SWORDS",
+      "subtitle": "THE CLOSED SIGN",
+      "scene": "A resting figure on a cafe bench beneath a stained-glass window, three silver spoons above and one laid horizontally below. No text."
+    },
+    {
+      "code": "cf54",
+      "number": "Five",
+      "title": "FIVE OF SWORDS",
+      "subtitle": "THE EMPTY VICTORY",
+      "scene": "A smug cafe patron holds three silver spoons as two others walk away, leaving exactly two spoons on the checkered floor."
+    },
+    {
+      "code": "cf55",
+      "number": "Six",
+      "title": "SIX OF SWORDS",
+      "subtitle": "THE QUIETER CAFE",
+      "scene": "A boat carries two passengers and exactly six upright silver coffee spoons across water toward a peaceful distant diner."
+    },
+    {
+      "code": "cf56",
+      "number": "Seven",
+      "title": "SEVEN OF SWORDS",
+      "subtitle": "THE BORROWED SPOONS",
+      "scene": "A sly diner patron quietly carries five silver spoons away, leaving exactly two behind and glancing back at a cafe door."
+    },
+    {
+      "code": "cf57",
+      "number": "Eight",
+      "title": "EIGHT OF SWORDS",
+      "subtitle": "THE CROWDED MIND",
+      "scene": "A loosely bound and blindfolded person stands surrounded by exactly eight silver spoons in a shallow coffee puddle, a visible open path nearby."
+    },
+    {
+      "code": "cf58",
+      "number": "Nine",
+      "title": "NINE OF SWORDS",
+      "subtitle": "THE THREE-AM CUP",
+      "scene": "An anxious diner regular sits awake on a bed above a checkered quilt, exactly nine silver spoons lined on a deep-blue wall."
+    },
+    {
+      "code": "cf59",
+      "number": "Ten",
+      "title": "TEN OF SWORDS",
+      "subtitle": "THE LAST ARGUMENT",
+      "scene": "Exactly ten silver spoons lie across a crumpled cafe apron on the floor. A spilled dark cup and a warm new dawn through the window. No body, no gore."
+    },
+    {
+      "code": "cf60",
+      "number": "Page",
+      "title": "PAGE OF SWORDS",
+      "subtitle": "THE SHARP QUESTION",
+      "scene": "An alert young cafe journalist stands on a breezy hill beside a diner, holding one long silver coffee spoon upright, papers fluttering."
+    },
+    {
+      "code": "cf61",
+      "number": "Knight",
+      "title": "KNIGHT OF SWORDS",
+      "subtitle": "THE FAST REPLY",
+      "scene": "A determined messenger on a white horse charges past a cafe holding one silver spoon, wind and diagonal clouds."
+    },
+    {
+      "code": "cf62",
+      "number": "Queen",
+      "title": "QUEEN OF SWORDS",
+      "subtitle": "THE HONEST EDITOR",
+      "scene": "An independent woman in a crisp suit sits on a cloud-pattern cafe chair, holding one upright silver spoon and extending an open hand."
+    },
+    {
+      "code": "cf63",
+      "number": "King",
+      "title": "KING OF SWORDS",
+      "subtitle": "THE CLEAR DECISION",
+      "scene": "A thoughtful cafe judge in a blue suit sits squarely on a high-backed chair with butterflies, holding one silver spoon like a straight scepter."
+    },
+    {
+      "code": "cf64",
+      "number": "Ace",
+      "title": "ACE OF PENTACLES",
+      "subtitle": "THE FIRST COFFEE TOKEN",
+      "scene": "A hand in steam offers one large golden token engraved only with a coffee bean, above a cafe garden gate and a grounded path."
+    },
+    {
+      "code": "cf65",
+      "number": "Two",
+      "title": "TWO OF PENTACLES",
+      "subtitle": "THE BALANCED ORDER",
+      "scene": "A cheerful barista juggles exactly two golden coffee-bean tokens inside an infinity ribbon; two ships on waves beyond the cafe."
+    },
+    {
+      "code": "cf66",
+      "number": "Three",
+      "title": "THREE OF PENTACLES",
+      "subtitle": "THE CAFE BLUEPRINT",
+      "scene": "An architect, builder and barista collaborate over a cafe plan under an arch containing exactly three golden coffee-bean tokens."
+    },
+    {
+      "code": "cf67",
+      "number": "Four",
+      "title": "FOUR OF PENTACLES",
+      "subtitle": "THE SAVED TOKENS",
+      "scene": "A cafe owner clutches one golden coffee token, with one balanced on the hat and two under the feet, exactly four, stiff closed posture."
+    },
+    {
+      "code": "cf68",
+      "number": "Five",
+      "title": "FIVE OF PENTACLES",
+      "subtitle": "THE WARM WINDOW",
+      "scene": "Two tired travelers pass a warmly lit cafe window containing exactly five golden coffee tokens arranged in stained glass; one traveler uses a crutch."
+    },
+    {
+      "code": "cf69",
+      "number": "Six",
+      "title": "SIX OF PENTACLES",
+      "subtitle": "THE FAIR REFILL",
+      "scene": "A cafe owner distributes coffee tokens to two waiting guests while holding balanced scales; exactly six golden coffee-bean tokens visible."
+    },
+    {
+      "code": "cf70",
+      "number": "Seven",
+      "title": "SEVEN OF PENTACLES",
+      "subtitle": "THE GROWING BEANS",
+      "scene": "A patient gardener leans on a tool beside a coffee bush holding exactly seven golden coffee-bean tokens, considering the harvest."
+    },
+    {
+      "code": "cf71",
+      "number": "Eight",
+      "title": "EIGHT OF PENTACLES",
+      "subtitle": "THE PRACTICED POUR",
+      "scene": "A focused barista engraves a coffee-bean token at a small workbench, exactly eight golden tokens in total arranged nearby."
+    },
+    {
+      "code": "cf72",
+      "number": "Nine",
+      "title": "NINE OF PENTACLES",
+      "subtitle": "THE GARDEN CAFE",
+      "scene": "An independent woman in an elegant yellow dress stands in a lush coffee garden with a falcon on her wrist and exactly nine golden coffee tokens."
+    },
+    {
+      "code": "cf73",
+      "number": "Ten",
+      "title": "TEN OF PENTACLES",
+      "subtitle": "THE FAMILY ROASTERY",
+      "scene": "An elder, younger adults and two dogs gather beneath a cafe arch with exactly ten golden coffee-bean tokens forming a tree-like arrangement."
+    },
+    {
+      "code": "cf74",
+      "number": "Page",
+      "title": "PAGE OF PENTACLES",
+      "subtitle": "THE ROASTING STUDENT",
+      "scene": "A studious young coffee apprentice holds one golden coffee-bean token carefully, with a notebook and a newly planted garden."
+    },
+    {
+      "code": "cf75",
+      "number": "Knight",
+      "title": "KNIGHT OF PENTACLES",
+      "subtitle": "THE STEADY DELIVERY",
+      "scene": "A dependable courier on a stationary dark horse holds one golden coffee token beside carefully tended coffee fields and a cafe road."
+    },
+    {
+      "code": "cf76",
+      "number": "Queen",
+      "title": "QUEEN OF PENTACLES",
+      "subtitle": "THE GENEROUS KITCHEN",
+      "scene": "A practical cafe proprietor sits in a garden chair, holding one golden coffee token, with coffee cherries, pastries and a small rabbit."
+    },
+    {
+      "code": "cf77",
+      "number": "King",
+      "title": "KING OF PENTACLES",
+      "subtitle": "THE ESTABLISHED ROASTERY",
+      "scene": "An accomplished roastery owner sits on a bull-carved chair amid coffee vines, holding one large golden coffee token and a coffee pot."
+    }
+  ],
+  "sheets": [
+    {
+      "id": "sheet-01",
+      "codes": [
+        "cf00",
+        "cf01",
+        "cf02",
+        "cf03",
+        "cf04",
+        "cf05"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number 0; title (verbatim) \"THE FOOL\"; subtitle (verbatim) \"THE FIRST SIP\". Scene: A cheerful young traveler in a swing coat steps out of a turquoise diner into sunrise with a large steaming cup, a bindle, red shoes, and a tiny dog. An inviting open road and star-shaped steam.\nCell 2: number I; title (verbatim) \"THE MAGICIAN\"; subtitle (verbatim) \"THE MASTER BARISTA\". Scene: A charismatic barista at a chrome espresso machine raises a tamper like a wand. One cup, one stirrer, one spoon and one round coffee token rest on the counter. Steam makes an infinity loop.\nCell 3: number II; title (verbatim) \"THE HIGH PRIESTESS\"; subtitle (verbatim) \"THE SECRET BLEND\". Scene: A calm woman behind a translucent steam curtain between a black and an ivory coffee urn, holding a closed recipe book. A crescent moon, coffee cherries and a quiet checkered floor.\nCell 4: number III; title (verbatim) \"THE EMPRESS\"; subtitle (verbatim) \"THE CREAM OF LIFE\". Scene: A radiant cafe owner in a floral 1950s dress sits in a lush coffee garden. Coffee cherries, flowers, a cream pitcher and a generous table of pastries surround her.\nCell 5: number IV; title (verbatim) \"THE EMPEROR\"; subtitle (verbatim) \"THE HOUSE RULES\". Scene: A dignified diner owner in a suit sits on a red vinyl booth throne with ram-shaped armrests. An orderly chrome counter, four square floor tiles and a coffee pot held with steady authority.\nCell 6: number V; title (verbatim) \"THE HIEROPHANT\"; subtitle (verbatim) \"THE OLD RECIPE\". Scene: An elder coffee roaster in a bow tie teaches two apprentices at an old roasting machine. Two crossed coffee spoons at his feet, shelves of unlabeled bean jars and a treasured open recipe book.\n"
+    },
+    {
+      "id": "sheet-02",
+      "codes": [
+        "cf06",
+        "cf07",
+        "cf08",
+        "cf09",
+        "cf10",
+        "cf11"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number VI; title (verbatim) \"THE LOVERS\"; subtitle (verbatim) \"TWO CUPS, ONE CHOICE\". Scene: Two people share a turquoise diner booth, holding matching ivory cups. A glowing sunrise heart between them; two separate paths visible through the window, a coffee cherry plant nearby.\nCell 2: number VII; title (verbatim) \"THE CHARIOT\"; subtitle (verbatim) \"THE MORNING RUSH\". Scene: A determined driver in a red convertible coffee delivery van moves forward between a black and an ivory horse-shaped hood ornament. Two contrasting roads converge into one clear route.\nCell 3: number VIII; title (verbatim) \"STRENGTH\"; subtitle (verbatim) \"THE GENTLE ROAST\". Scene: A gentle woman in a yellow dress calmly befriends a lion beside a steaming copper roaster. She offers an ivory cup; an infinity-shaped curl of steam, flowers and warm light.\nCell 4: number IX; title (verbatim) \"THE HERMIT\"; subtitle (verbatim) \"THE QUIET CORNER\". Scene: An older solitary reader in a long coat holds a small glowing coffee cup like a lantern outside a dark closed cafe. A distant star and a single path through blue night.\nCell 5: number X; title (verbatim) \"WHEEL OF FORTUNE\"; subtitle (verbatim) \"THE GRIND GOES ROUND\". Scene: A large circular vintage coffee grinder wheel surrounded by coffee beans and four seasons, with four whimsical diner regulars at its corners. One rising cup and one descending cup show a turning cycle.\nCell 6: number XI; title (verbatim) \"JUSTICE\"; subtitle (verbatim) \"THE FAIR MEASURE\". Scene: An upright cafe accountant in red sits behind a counter with balanced brass scales holding two equal coffee scoops. One straight silver spoon stands vertically; a receipt and clear square tiles.\n"
+    },
+    {
+      "id": "sheet-03",
+      "codes": [
+        "cf12",
+        "cf13",
+        "cf14",
+        "cf15",
+        "cf16",
+        "cf17"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number XII; title (verbatim) \"THE HANGED MAN\"; subtitle (verbatim) \"THE SLOW DRIP\". Scene: A relaxed acrobat hangs safely upside down by one foot from a cafe awning, next to a suspended glass drip-coffee brewer. A halo of steam and a serene turquoise background.\nCell 2: number XIII; title (verbatim) \"DEATH\"; subtitle (verbatim) \"THE LAST DROP\". Scene: A skeleton diner attendant in a neat uniform clears an empty cup from an old table. Beyond an open doorway is a bright new cafe morning, a white flower and a fresh green coffee seedling. Poetic, non-graphic.\nCell 3: number XIV; title (verbatim) \"TEMPERANCE\"; subtitle (verbatim) \"THE PERFECT BLEND\". Scene: A graceful apron-wearing figure pours coffee and cream between two pitchers, one foot on the diner floor and one near a garden pool. Steam forms a balanced arch above the cup.\nCell 4: number XV; title (verbatim) \"THE DEVIL\"; subtitle (verbatim) \"THE EXTRA SHOT\". Scene: A theatrical horned coffee salesman presides over a towering espresso machine while two adults wear loose chains they could remove. Oversized coffee cups, comic temptation, cherry-red glow. No words.\nCell 5: number XVI; title (verbatim) \"THE TOWER\"; subtitle (verbatim) \"THE COFFEE SPILL\". Scene: A lightning bolt strikes an overbuilt tower of stacked coffee cups on a cafe counter. Cups tumble through graphic red and yellow bursts, coffee splashes dramatically, no injured people.\nCell 6: number XVII; title (verbatim) \"THE STAR\"; subtitle (verbatim) \"THE MIDNIGHT REFILL\". Scene: A hopeful waitress beneath eight bright stars pours fresh water from two turquoise coffee pitchers, one into a small pool and one onto a coffee seedling. One large yellow star, serene late-night diner sky.\n"
+    },
+    {
+      "id": "sheet-04",
+      "codes": [
+        "cf18",
+        "cf19",
+        "cf20",
+        "cf21",
+        "cf22",
+        "cf23"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number XVIII; title (verbatim) \"THE MOON\"; subtitle (verbatim) \"THE DECAF DREAM\". Scene: A huge cream moon above a mysterious night diner, with a dog and a wolf beside the entrance, a winding road, reflective coffee puddle and a small lobster emerging from it. Dreamlike turquoise and ink.\nCell 2: number XIX; title (verbatim) \"THE SUN\"; subtitle (verbatim) \"THE BRIGHT BREAKFAST\". Scene: A joyful child safely rides a small white pony past a sunlit outdoor diner breakfast table. Huge smiling yellow sun, four sunflowers, cherry-red banner with no text, a bright ivory coffee cup.\nCell 3: number XX; title (verbatim) \"JUDGEMENT\"; subtitle (verbatim) \"THE WAKE-UP CALL\". Scene: A radiant diner messenger blows a golden trumpet over a vintage alarm clock as cafe regulars rise from red booths and open their curtains. Sunlight and coffee steam sweep upward in a bold awakening composition.\nCell 4: number XXI; title (verbatim) \"THE WORLD\"; subtitle (verbatim) \"THE OPEN CAFE\". Scene: A joyful dancer holds two coffee stirrers inside an oval wreath of coffee leaves. Four diner mascots at the corners represent eagle, lion, bull and human; completed breakfast table and balanced turquoise/red forms.\nCell 5: number Ace; title (verbatim) \"ACE OF WANDS\"; subtitle (verbatim) \"THE FRESH SPARK\". Scene: A hand emerging from coffee steam offers one sprouting cinnamon stirrer above a bright cafe garden.\nCell 6: number Two; title (verbatim) \"TWO OF WANDS\"; subtitle (verbatim) \"THE WINDOW SEAT\". Scene: A cafe planner at a window holds one long cinnamon stirrer beside a second mounted upright; a tiny globe and two possible roads.\n"
+    },
+    {
+      "id": "sheet-05",
+      "codes": [
+        "cf24",
+        "cf25",
+        "cf26",
+        "cf27",
+        "cf28",
+        "cf29"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Three; title (verbatim) \"THREE OF WANDS\"; subtitle (verbatim) \"THE NEXT BRANCH\". Scene: A roaster stands beside exactly three upright wooden stirrers, watching a delivery truck approach a distant cafe.\nCell 2: number Four; title (verbatim) \"FOUR OF WANDS\"; subtitle (verbatim) \"THE CAFE OPENING\". Scene: Exactly four wooden stirrers support a garland over a diner entrance where two friends celebrate with cups.\nCell 3: number Five; title (verbatim) \"FIVE OF WANDS\"; subtitle (verbatim) \"THE BUSY COUNTER\". Scene: Five energetic baristas each carry one wooden stirrer as they negotiate space around a busy espresso counter, playful competition.\nCell 4: number Six; title (verbatim) \"SIX OF WANDS\"; subtitle (verbatim) \"THE WINNING ROAST\". Scene: A proud roaster in a delivery scooter parade holds a wooden stirrer with a laurel wreath; five more stirrers raised by admirers.\nCell 5: number Seven; title (verbatim) \"SEVEN OF WANDS\"; subtitle (verbatim) \"THE LAST FREE TABLE\". Scene: A determined barista on a raised cafe platform holds one wooden stirrer while six others rise below the ledge.\nCell 6: number Eight; title (verbatim) \"EIGHT OF WANDS\"; subtitle (verbatim) \"THE FLYING ORDERS\". Scene: Exactly eight cinnamon stirrers fly diagonally across a turquoise sky over a coffee delivery road, swift clean motion.\n"
+    },
+    {
+      "id": "sheet-06",
+      "codes": [
+        "cf30",
+        "cf31",
+        "cf32",
+        "cf33",
+        "cf34",
+        "cf35"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Nine; title (verbatim) \"NINE OF WANDS\"; subtitle (verbatim) \"THE LATE SHIFT\". Scene: A weary but alert barista with a bandage on the forehead holds one wooden stirrer; eight upright behind form a fence.\nCell 2: number Ten; title (verbatim) \"TEN OF WANDS\"; subtitle (verbatim) \"THE OVERLOADED TRAY\". Scene: A cafe worker carries exactly ten long wooden stirrers bundled awkwardly toward a diner door, struggling with too much.\nCell 3: number Page; title (verbatim) \"PAGE OF WANDS\"; subtitle (verbatim) \"THE CURIOUS APPRENTICE\". Scene: An enthusiastic young cafe apprentice studies a single sprouting wooden stirrer beside an open roasting workshop.\nCell 4: number Knight; title (verbatim) \"KNIGHT OF WANDS\"; subtitle (verbatim) \"THE ESPRESSO EXPRESS\". Scene: A bold courier rides a red scooter through a desert road, holding a single tall cinnamon stirrer like a lance.\nCell 5: number Queen; title (verbatim) \"QUEEN OF WANDS\"; subtitle (verbatim) \"THE SPARK QUEEN\". Scene: A confident cafe hostess on a yellow chair holds one wooden stirrer and a sunflower, with a black cat at her feet.\nCell 6: number King; title (verbatim) \"KING OF WANDS\"; subtitle (verbatim) \"THE ROAST KING\". Scene: An assured roastery founder sits on a red chair with salamander motifs, holding one sprouting wooden stirrer and surveying a cafe garden.\n"
+    },
+    {
+      "id": "sheet-07",
+      "codes": [
+        "cf36",
+        "cf37",
+        "cf38",
+        "cf39",
+        "cf40",
+        "cf41"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Ace; title (verbatim) \"ACE OF CUPS\"; subtitle (verbatim) \"THE OPEN HEART\". Scene: One huge ivory coffee cup overflows with five graceful streams into a pool, a white dove above and coffee blossoms below.\nCell 2: number Two; title (verbatim) \"TWO OF CUPS\"; subtitle (verbatim) \"THE SHARED TABLE\". Scene: Two people exchange exactly two ivory coffee cups across a small diner table beneath a winged lion emblem.\nCell 3: number Three; title (verbatim) \"THREE OF CUPS\"; subtitle (verbatim) \"THE COFFEE CLUB\". Scene: Three friends in 1950s dresses raise exactly three ivory coffee cups in a circle amid flowers and pastries.\nCell 4: number Four; title (verbatim) \"FOUR OF CUPS\"; subtitle (verbatim) \"THE UNNOTICED REFILL\". Scene: A thoughtful person sits under a coffee plant beside exactly three untouched cups, while a hand in steam offers a fourth.\nCell 5: number Five; title (verbatim) \"FIVE OF CUPS\"; subtitle (verbatim) \"THE SPILLED COFFEE\". Scene: A figure in a dark coat looks at exactly three spilled cups; two upright cups remain behind, with a bridge to a cafe.\nCell 6: number Six; title (verbatim) \"SIX OF CUPS\"; subtitle (verbatim) \"THE FAMILIAR CUP\". Scene: Two children in a safe cafe courtyard exchange flowers in one of exactly six ivory cups filled with blossoms.\n"
+    },
+    {
+      "id": "sheet-08",
+      "codes": [
+        "cf42",
+        "cf43",
+        "cf44",
+        "cf45",
+        "cf46",
+        "cf47"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Seven; title (verbatim) \"SEVEN OF CUPS\"; subtitle (verbatim) \"THE MENU OF DREAMS\". Scene: Exactly seven cups float in coffee steam containing a heart, jewels, a small castle, a snake, a laurel, a mask and a cloud.\nCell 2: number Eight; title (verbatim) \"EIGHT OF CUPS\"; subtitle (verbatim) \"THE TABLE YOU LEAVE\". Scene: A traveler walks away from exactly eight stacked coffee cups under a crescent moon, toward a quiet mountain path.\nCell 3: number Nine; title (verbatim) \"NINE OF CUPS\"; subtitle (verbatim) \"THE SATISFIED REGULAR\". Scene: A content diner regular sits with folded arms in front of exactly nine ivory cups arranged on a curved shelf.\nCell 4: number Ten; title (verbatim) \"TEN OF CUPS\"; subtitle (verbatim) \"THE HAPPY CAFE\". Scene: A happy multigenerational family outside a bright cafe beneath a rainbow holding exactly ten ivory cups, two children playing.\nCell 5: number Page; title (verbatim) \"PAGE OF CUPS\"; subtitle (verbatim) \"THE SWEET SURPRISE\". Scene: A young cafe server studies one coffee cup with a small friendly fish peeking out, standing beside a turquoise sea.\nCell 6: number Knight; title (verbatim) \"KNIGHT OF CUPS\"; subtitle (verbatim) \"THE COFFEE INVITATION\". Scene: A romantic courier on a calm white horse carries one ivory coffee cup along a cafe-lined river path.\n"
+    },
+    {
+      "id": "sheet-09",
+      "codes": [
+        "cf48",
+        "cf49",
+        "cf50",
+        "cf51",
+        "cf52",
+        "cf53"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Queen; title (verbatim) \"QUEEN OF CUPS\"; subtitle (verbatim) \"THE LISTENER\". Scene: A compassionate woman by the ocean sits in a shell-shaped cafe chair, holding one ornate lidded coffee cup and listening calmly.\nCell 2: number King; title (verbatim) \"KING OF CUPS\"; subtitle (verbatim) \"THE CALM HOST\". Scene: A composed cafe host in a blue suit sits on a floating red booth above calm waves, holding one cup and one spoon.\nCell 3: number Ace; title (verbatim) \"ACE OF SWORDS\"; subtitle (verbatim) \"THE CLEAR SPOON\". Scene: One upright silver coffee spoon emerges from a cloud of steam, crowned with a laurel and a sharp sunburst over mountains.\nCell 4: number Two; title (verbatim) \"TWO OF SWORDS\"; subtitle (verbatim) \"THE PAUSE BEFORE CHOOSING\". Scene: A blindfolded cafe patron crosses exactly two long silver spoons before a moonlit diner window and calm sea.\nCell 5: number Three; title (verbatim) \"THREE OF SWORDS\"; subtitle (verbatim) \"THE BITTER CUP\". Scene: Exactly three silver coffee spoons pierce a large stylized cherry-red heart beneath a rainy turquoise cafe window. Symbolic, no gore.\nCell 6: number Four; title (verbatim) \"FOUR OF SWORDS\"; subtitle (verbatim) \"THE CLOSED SIGN\". Scene: A resting figure on a cafe bench beneath a stained-glass window, three silver spoons above and one laid horizontally below. No text.\n"
+    },
+    {
+      "id": "sheet-10",
+      "codes": [
+        "cf54",
+        "cf55",
+        "cf56",
+        "cf57",
+        "cf58",
+        "cf59"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Five; title (verbatim) \"FIVE OF SWORDS\"; subtitle (verbatim) \"THE EMPTY VICTORY\". Scene: A smug cafe patron holds three silver spoons as two others walk away, leaving exactly two spoons on the checkered floor.\nCell 2: number Six; title (verbatim) \"SIX OF SWORDS\"; subtitle (verbatim) \"THE QUIETER CAFE\". Scene: A boat carries two passengers and exactly six upright silver coffee spoons across water toward a peaceful distant diner.\nCell 3: number Seven; title (verbatim) \"SEVEN OF SWORDS\"; subtitle (verbatim) \"THE BORROWED SPOONS\". Scene: A sly diner patron quietly carries five silver spoons away, leaving exactly two behind and glancing back at a cafe door.\nCell 4: number Eight; title (verbatim) \"EIGHT OF SWORDS\"; subtitle (verbatim) \"THE CROWDED MIND\". Scene: A loosely bound and blindfolded person stands surrounded by exactly eight silver spoons in a shallow coffee puddle, a visible open path nearby.\nCell 5: number Nine; title (verbatim) \"NINE OF SWORDS\"; subtitle (verbatim) \"THE THREE-AM CUP\". Scene: An anxious diner regular sits awake on a bed above a checkered quilt, exactly nine silver spoons lined on a deep-blue wall.\nCell 6: number Ten; title (verbatim) \"TEN OF SWORDS\"; subtitle (verbatim) \"THE LAST ARGUMENT\". Scene: Exactly ten silver spoons lie across a crumpled cafe apron on the floor. A spilled dark cup and a warm new dawn through the window. No body, no gore.\n"
+    },
+    {
+      "id": "sheet-11",
+      "codes": [
+        "cf60",
+        "cf61",
+        "cf62",
+        "cf63",
+        "cf64",
+        "cf65"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Page; title (verbatim) \"PAGE OF SWORDS\"; subtitle (verbatim) \"THE SHARP QUESTION\". Scene: An alert young cafe journalist stands on a breezy hill beside a diner, holding one long silver coffee spoon upright, papers fluttering.\nCell 2: number Knight; title (verbatim) \"KNIGHT OF SWORDS\"; subtitle (verbatim) \"THE FAST REPLY\". Scene: A determined messenger on a white horse charges past a cafe holding one silver spoon, wind and diagonal clouds.\nCell 3: number Queen; title (verbatim) \"QUEEN OF SWORDS\"; subtitle (verbatim) \"THE HONEST EDITOR\". Scene: An independent woman in a crisp suit sits on a cloud-pattern cafe chair, holding one upright silver spoon and extending an open hand.\nCell 4: number King; title (verbatim) \"KING OF SWORDS\"; subtitle (verbatim) \"THE CLEAR DECISION\". Scene: A thoughtful cafe judge in a blue suit sits squarely on a high-backed chair with butterflies, holding one silver spoon like a straight scepter.\nCell 5: number Ace; title (verbatim) \"ACE OF PENTACLES\"; subtitle (verbatim) \"THE FIRST COFFEE TOKEN\". Scene: A hand in steam offers one large golden token engraved only with a coffee bean, above a cafe garden gate and a grounded path.\nCell 6: number Two; title (verbatim) \"TWO OF PENTACLES\"; subtitle (verbatim) \"THE BALANCED ORDER\". Scene: A cheerful barista juggles exactly two golden coffee-bean tokens inside an infinity ribbon; two ships on waves beyond the cafe.\n"
+    },
+    {
+      "id": "sheet-12",
+      "codes": [
+        "cf66",
+        "cf67",
+        "cf68",
+        "cf69",
+        "cf70",
+        "cf71"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Three; title (verbatim) \"THREE OF PENTACLES\"; subtitle (verbatim) \"THE CAFE BLUEPRINT\". Scene: An architect, builder and barista collaborate over a cafe plan under an arch containing exactly three golden coffee-bean tokens.\nCell 2: number Four; title (verbatim) \"FOUR OF PENTACLES\"; subtitle (verbatim) \"THE SAVED TOKENS\". Scene: A cafe owner clutches one golden coffee token, with one balanced on the hat and two under the feet, exactly four, stiff closed posture.\nCell 3: number Five; title (verbatim) \"FIVE OF PENTACLES\"; subtitle (verbatim) \"THE WARM WINDOW\". Scene: Two tired travelers pass a warmly lit cafe window containing exactly five golden coffee tokens arranged in stained glass; one traveler uses a crutch.\nCell 4: number Six; title (verbatim) \"SIX OF PENTACLES\"; subtitle (verbatim) \"THE FAIR REFILL\". Scene: A cafe owner distributes coffee tokens to two waiting guests while holding balanced scales; exactly six golden coffee-bean tokens visible.\nCell 5: number Seven; title (verbatim) \"SEVEN OF PENTACLES\"; subtitle (verbatim) \"THE GROWING BEANS\". Scene: A patient gardener leans on a tool beside a coffee bush holding exactly seven golden coffee-bean tokens, considering the harvest.\nCell 6: number Eight; title (verbatim) \"EIGHT OF PENTACLES\"; subtitle (verbatim) \"THE PRACTICED POUR\". Scene: A focused barista engraves a coffee-bean token at a small workbench, exactly eight golden tokens in total arranged nearby.\n"
+    },
+    {
+      "id": "sheet-13",
+      "codes": [
+        "cf72",
+        "cf73",
+        "cf74",
+        "cf75",
+        "cf76",
+        "cf77"
+      ],
+      "prompt": "Use case: illustration-story. Asset type: a print sheet of six finished Coffee Tarot cards. Create a SQUARE 2048 x 2048 or higher-resolution image with an EXACT 3-column by 2-row grid, six equally sized portrait cards, each 2:3 width-to-height. No outer margin, no gaps between the six cells, straight regular grid. Each card fills its cell from edge to edge. All SIX cards must be distinct and fully drawn, with the whole border and readable title. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. Do not add any words beyond the exact number, title and subtitle specified for each cell. Use the same border, typeface, proportions and palette across all six. No sheet title. Reading order: top-left, top-middle, top-right, bottom-left, bottom-middle, bottom-right.\nCell 1: number Nine; title (verbatim) \"NINE OF PENTACLES\"; subtitle (verbatim) \"THE GARDEN CAFE\". Scene: An independent woman in an elegant yellow dress stands in a lush coffee garden with a falcon on her wrist and exactly nine golden coffee tokens.\nCell 2: number Ten; title (verbatim) \"TEN OF PENTACLES\"; subtitle (verbatim) \"THE FAMILY ROASTERY\". Scene: An elder, younger adults and two dogs gather beneath a cafe arch with exactly ten golden coffee-bean tokens forming a tree-like arrangement.\nCell 3: number Page; title (verbatim) \"PAGE OF PENTACLES\"; subtitle (verbatim) \"THE ROASTING STUDENT\". Scene: A studious young coffee apprentice holds one golden coffee-bean token carefully, with a notebook and a newly planted garden.\nCell 4: number Knight; title (verbatim) \"KNIGHT OF PENTACLES\"; subtitle (verbatim) \"THE STEADY DELIVERY\". Scene: A dependable courier on a stationary dark horse holds one golden coffee token beside carefully tended coffee fields and a cafe road.\nCell 5: number Queen; title (verbatim) \"QUEEN OF PENTACLES\"; subtitle (verbatim) \"THE GENEROUS KITCHEN\". Scene: A practical cafe proprietor sits in a garden chair, holding one golden coffee token, with coffee cherries, pastries and a small rabbit.\nCell 6: number King; title (verbatim) \"KING OF PENTACLES\"; subtitle (verbatim) \"THE ESTABLISHED ROASTERY\". Scene: An accomplished roastery owner sits on a bull-carved chair amid coffee vines, holding one large golden coffee token and a coffee pot.\n"
+    }
+  ],
+  "cover_prompt": "Use case: illustration-story.\nAsset type: a finished portrait tarot card for Coffee Tarot, 1950s Pop Art Edition.\nCreate one beautiful original 2:3 portrait tarot card, front flat to camera, filling the image. Bold 1950s diner advertising illustration, confident black ink contours, screenprinted cherry red, turquoise, butter yellow, warm ivory, espresso brown, subtle halftone dots, off-register ink texture. Elegant and playful, not photorealistic or 3D.\nCard: THE FOOL, number 0. Coffee interpretation: THE FIRST SIP. Scene: a cheerful young traveler in a 1950s swing coat stepping out of a turquoise diner into sunrise, carrying an oversized steaming ivory coffee cup as a tiny curious dog follows; a small bindle, red shoes, inviting open road. Steam curls into a star. Original illustrative composition with bold graphic shapes and storytelling.\nLayout: warm ivory rounded rectangular card border, small number 0 centered at the top, dramatic illustration across the middle, ivory caption panel at bottom. Text (verbatim), large dark uppercase at bottom: \"THE FOOL\"; smaller below: \"THE FIRST SIP\". No other words, no watermark, no signature. Keep title panel clearly readable and inside the border. All edges and the entire card visible. Render at 1024 x 1536 or similar high resolution.",
+  "back_prompt": "Use case: illustration-story. Asset type: the matching back of Coffee Tarot, 1950s Pop Art Edition.\nCreate one finished flat portrait 2:3 tarot card back, at 1024 x 1536 or higher resolution. Use the reference card ONLY for its warm ivory border, black line weight, paper texture, halftone print and cherry red, turquoise, butter yellow and espresso palette. A beautiful two-way reversible 180-degree rotationally symmetric pattern: two large ivory diner coffee cups mirror each other around a central coffee-bean rosette. Sweeping steam curls, tiny starbursts, coffee beans and checkered details form a balanced elegant graphic pattern. Turquoise field, red accents, thin dark linework, warm ivory rounded border. No person, no letters, no text, no numbers, no brand, no signature, no watermark. All edges visible, a single card, no grid.",
+  "corrections": [
+    {
+      "code": "cf43",
+      "prompt": "Use case: precise-object-edit.\nEdit the supplied EIGHT OF CUPS tarot card. It currently shows NINE cups: five in the upper/back row and four in the lower/front row.\nRemove ONLY the FURTHEST-RIGHT coffee cup AND its saucer from the UPPER/BACK row: the upper-row cup closest to the woman and walking path. Fill that small area with the existing ivory tabletop and matching ink texture.\nAfter the edit there must be FOUR cups in the upper/back row and FOUR cups in the lower/front row, EIGHT in total.\nDo not add any cup or rearrange the remaining cups. Keep all eight remaining cups, the woman, cafe, moon, path, mountains, frame, textures, color palette, dimensions and composition unchanged.\nPreserve the exact top number \"8\" and bottom text \"EIGHT OF CUPS\" / \"THE TABLE YOU LEAVE\", letter for letter. Preserve the whole finished card with all edges visible.",
+      "output": "public/images/coffee/cf43.webp"
+    },
+    {
+      "code": "cf45",
+      "prompt": "Use case: illustration-story. Create ONE finished 2:3 portrait Coffee Tarot card, 1024 x 1536. The reference is only a STYLE reference. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. \nCard number at top: \"10\". Title at bottom, verbatim: \"TEN OF CUPS\". Subtitle, verbatim: \"THE HAPPY CAFE\".\nScene: A warm multigenerational family gathering outside a cheerful 1950s diner; grandparents, parents, two happy children playing and a friendly dog. Across the sky, a bold cherry red and turquoise rainbow supports EXACTLY TEN ivory coffee cups, arranged in TWO ROWS OF FIVE distinct cups, all clearly visible and countable. No other cups anywhere, no cups in people's hands, no cups on tables or signs. Ten cups is critical. Joyful yellow sunlight, coffee blossoms, welcoming graphic pop art.",
+      "output": "public/images/coffee/cf45.webp"
+    },
+    {
+      "code": "cf54",
+      "prompt": "Use case: illustration-story. Create ONE complete 2:3 portrait Coffee Tarot card, 1024 x 1536. Reference image is only a style reference. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. \nTop number, verbatim: \"5\". Bottom title, verbatim: \"FIVE OF SWORDS\". Smaller subtitle, verbatim: \"THE EMPTY VICTORY\". No extra words.\nScene: A smug man in a blue 1950s suit remains inside a diner while two disappointed adults walk away through the door. He holds EXACTLY THREE silver coffee spoons in his hand, with their THREE oval spoon bowls visible separately. EXACTLY TWO more silver spoons lie on the checkered floor. TOTAL FIVE spoons in the whole image: 3 in his hand + 2 on the floor. No other spoons or similar shapes on the counter, no cutlery in the background.\nThe stated count of silver spoons is essential to the tarot symbolism. Use simple, clearly separated shapes so the count is unambiguous.",
+      "output": "public/images/coffee/cf54.webp"
+    },
+    {
+      "code": "cf55",
+      "prompt": "Use case: illustration-story. Create ONE complete 2:3 portrait Coffee Tarot card, 1024 x 1536. Reference image is only a style reference. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. \nTop number, verbatim: \"6\". Bottom title, verbatim: \"SIX OF SWORDS\". Smaller subtitle, verbatim: \"THE QUIETER CAFE\". No extra words.\nScene: Two travelers, a man in a brown coat and a woman in a red swing coat, sit with backs to the viewer in a small boat on calm turquoise water. A peaceful cafe glows on the far shore. In the foreground boat bench, show EXACTLY SIX upright silver coffee spoons in ONE row, evenly spaced and with all SIX oval spoon bowls clearly visible. Only six spoons, no other cutlery anywhere. A quiet, hopeful transition.\nThe stated count of silver spoons is essential to the tarot symbolism. Use simple, clearly separated shapes so the count is unambiguous.",
+      "output": "public/images/coffee/cf55.webp"
+    },
+    {
+      "code": "cf58",
+      "prompt": "Use case: illustration-story. Create ONE complete 2:3 portrait Coffee Tarot card, 1024 x 1536. Reference image is only a style reference. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. \nTop number, verbatim: \"9\". Bottom title, verbatim: \"NINE OF SWORDS\". Smaller subtitle, verbatim: \"THE THREE-AM CUP\". No extra words.\nScene: An anxious woman with a red spotted headband sits awake on a bed under a checkered quilt at night, hand against cheek, a red bedside lamp and a plain ivory cup on the side table. On the deep turquoise wall above her, EXACTLY NINE silver coffee spoons are arranged as a clean 3 BY 3 GRID: 3 spoons in the top row, 3 in the middle row, 3 in the bottom row. All nine spoon bodies and oval bowls are fully visible, no overlap. No tenth spoon and no other cutlery anywhere. Symbolic worrying thoughts.\nThe stated count of silver spoons is essential to the tarot symbolism. Use simple, clearly separated shapes so the count is unambiguous.",
+      "output": "public/images/coffee/cf58.webp"
+    },
+    {
+      "code": "cf59",
+      "prompt": "Use case: illustration-story. Create ONE complete 2:3 portrait Coffee Tarot card, 1024 x 1536. Reference image is only a style reference. Finished flat portrait tarot artwork, original 1950s diner pop-art illustration. Confident black ink contours, cherry red, turquoise, butter yellow, warm ivory and espresso brown; subtle halftone dots, lightly misregistered screenprint texture, elegant graphic storytelling. NOT photorealistic, NOT 3D, no modern devices, no signature or watermark. Warm ivory rounded card border, small number centered at top, large illustration in middle, clear ivory title panel at bottom with bold dark uppercase title and a smaller coffee subtitle. \nTop number, verbatim: \"10\". Bottom title, verbatim: \"TEN OF SWORDS\". Smaller subtitle, verbatim: \"THE LAST ARGUMENT\". No extra words.\nScene: A crumpled red-and-cream diner apron rests on a checkered cafe counter beside one spilled ivory coffee cup. New yellow dawn through the diner window suggests recovery. On the apron are EXACTLY TEN silver coffee spoons neatly separated in TWO ROWS OF FIVE. Five spoons in the top row, five in the lower row, ALL ten full bodies and oval bowls clearly visible, no overlapping spoons. No other cutlery anywhere. Symbolic ending, no body or injury.\nThe stated count of silver spoons is essential to the tarot symbolism. Use simple, clearly separated shapes so the count is unambiguous.",
+      "output": "public/images/coffee/cf59.webp"
+    }
+  ]
+}

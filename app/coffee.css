@@ -1,0 +1,42 @@
+.coffee-feature{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;margin-block:80px;padding:54px 50px!important;border:2px solid #302118;border-radius:34px;background:#f7eed7;box-shadow:7px 7px 0 #177f85;overflow:hidden;color:#302118}
+.coffee-edition{display:inline-block;font-size:11px;font-weight:750;letter-spacing:.17em;color:#ae3829;line-height:1.6}
+.colani-theme .coffee-feature h2{margin:20px 0;font-family:Georgia,serif;font-size:clamp(33px,4vw,54px);line-height:1.08;letter-spacing:-.045em;color:#302118}
+.coffee-feature h2 em{font-weight:400;color:#177f85}
+.coffee-feature-copy p{max-width:415px;font-size:16px;line-height:1.75;color:#655248}
+.coffee-feature-stats{display:flex;flex-wrap:wrap;gap:9px;margin:22px 0 26px;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.coffee-feature-stats span{padding:8px 12px;border:1px solid #cebaa0;border-radius:20px}
+.colani-theme .coffee-button{background:#bc3b2e;color:#fff8e9;border:1px solid #302118;box-shadow:3px 3px 0 #302118;border-radius:999px}
+.colani-theme .coffee-button:hover{background:#a82f24;transform:translateY(-2px)}
+.coffee-feature-art{height:370px;position:relative;isolation:isolate;border-radius:50%;background:radial-gradient(circle,#ecd995 0 56%,transparent 57%)}
+.coffee-feature-card{position:absolute;width:44%;top:30px;filter:drop-shadow(0 15px 14px #30211835)}
+.coffee-feature-card .tarot-art{width:100%!important;aspect-ratio:2/3!important;max-height:none!important;border-radius:10px!important}
+.coffee-feature-card .tarot-art img{width:100%;height:100%;object-fit:contain}
+.coffee-card-left{left:1%;top:55px;transform:rotate(-14deg);z-index:1}
+.coffee-card-right{right:0;top:56px;transform:rotate(14deg);z-index:2}
+.coffee-card-center{left:29%;transform:rotate(-2deg);z-index:3}
+.coffee-star{position:absolute;color:#b83d2e;z-index:4;font-size:52px;line-height:1}
+.coffee-star-one{left:3%;top:8px;transform:rotate(-10deg)}
+.coffee-star-two{right:0;bottom:13px;color:#177f85;font-size:36px}
+.coffee-fresh-stamp{position:absolute;bottom:6px;left:2%;z-index:5;width:100px;height:100px;display:grid;place-content:center;text-align:center;border:2px solid #302118;border-radius:50%;background:#c53a2f;color:#fff9e9;font-size:11px;line-height:1.5;letter-spacing:.07em;font-weight:750;transform:rotate(-12deg)}
+.tarot-art.tarot-coffee{aspect-ratio:2/3}
+.deck-coffee .deck-tile-art .tarot-art{width:auto;aspect-ratio:2/3}
+.colani-theme .deck-coffee .deck-tile-art{background:#d9e9df}
+.colani-theme .deck-coffee .deck-tile-copy>span{color:#a63627}
+.colani-theme .deck-coffee .deck-index{color:#fff8e9;background:#a63627;border-color:#a63627;max-width:calc(100% - 22px);font-size:9px;letter-spacing:.12em}
+.coffee-world .page-intro{padding-block:55px}
+.colani-theme .coffee-world .deck-detail-head h1{color:#302118;font-family:Georgia,serif}
+.coffee-world .cosmic-deck-cover{background:radial-gradient(ellipse,#f2deb1 0 55%,transparent 56%)}
+.coffee-world .cosmic-deck-stats span{background:#e1efe7;color:#236a68}
+.coffee-world .page-panel{background:#f5eddd}
+.coffee-world .gallery-card{border-color:#ddcdb5}
+.coffee-suit-guide{padding-block:0 48px}
+.colani-theme .coffee-suit-guide h2{font-family:Georgia,serif;color:#302118;margin:12px 0;font-size:clamp(27px,3vw,38px)}
+.coffee-suit-guide>p{color:#6b594c;margin:0 0 24px;font-size:15px;line-height:1.7}
+.coffee-suit-guide dl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0}
+.coffee-suit-guide dl>div{padding:22px;background:#fffaf0;border:1px solid #d8c5ab;border-radius:18px;box-shadow:3px 3px 0 #177f8522}
+.coffee-suit-guide dt{font-family:Georgia,serif;font-size:24px;color:#302118}
+.coffee-suit-guide dt span{display:block;margin-top:8px;color:#a63627;font-family:Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.coffee-suit-guide dd{margin:13px 0 0;font-size:13px;line-height:1.7;color:#6b594c}
+@media(max-width:800px){.coffee-feature{grid-template-columns:1fr;padding:32px 27px!important;gap:16px;margin-block:50px;box-shadow:4px 4px 0 #177f85}.coffee-feature-copy{max-width:520px}.coffee-feature-art{width:100%;max-width:440px;height:365px;justify-self:center}.coffee-suit-guide dl{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.coffee-feature{width:calc(100% - 40px);padding:27px 20px!important;border-radius:26px}.colani-theme .coffee-feature h2{font-size:35px}.coffee-feature-copy p{font-size:14px}.coffee-feature-art{height:290px}.coffee-feature-card{top:23px}.coffee-card-left,.coffee-card-right{top:49px}.coffee-fresh-stamp{width:80px;height:80px;font-size:9px;bottom:0}.coffee-feature-stats{gap:6px}.coffee-feature-stats span{font-size:9px;padding:7px 9px}.coffee-suit-guide dl{gap:9px}.coffee-suit-guide dl>div{padding:17px 13px}.coffee-suit-guide dt{font-size:22px}.coffee-suit-guide dd{font-size:12px}.coffee-suit-guide dt span{font-size:9px}.colani-theme .deck-coffee .deck-index{font-size:8px;letter-spacing:.06em;padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){.colani-theme .coffee-button:hover{transform:none}}

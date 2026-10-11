@@ -12,5 +12,6 @@ import "./cosmic.css";
 import "./offers.css";
 import "./colani.css";
 import "./power-animal.css";
+import "./coffee.css";
 export const metadata: Metadata = {title:{default:"Mystery Tarot Card | A story in every sealed card",template:"%s | Mystery Tarot Card"},description:"Collect a card, send a wish, and open a story. Explore the Mystery Club, imaginative tarot decks, and birthday gifts.",icons:{icon:"/favicon.svg",shortcut:"/favicon.svg"}};
 export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body className="colani-theme">{children}</body></html>}

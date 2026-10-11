@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
 import { readFileSync, existsSync, statSync } from "node:fs";
 import { resolve } from "node:path";
+import { createHash } from "node:crypto";
 import ts from "typescript";
 
 const root = resolve(import.meta.dirname, "..");
 const data = JSON.parse(readFileSync(resolve(root, "lib/cosmic-card-data.json"), "utf8"));
+const coffeeData = JSON.parse(readFileSync(resolve(root, "lib/coffee-card-data.json"), "utf8"));
 const moduleUrl = source => `data:text/javascript;base64,${Buffer.from(source).toString("base64")}`;
 const tsModuleUrl = path => {
   const source = ts.transpileModule(readFileSync(resolve(root, path), "utf8"), {
@@ -58,6 +60,7 @@ for (const [specifier, path] of [["@/lib/office-cards", "lib/office-cards.ts"], 
   catalogSource = catalogSource.replaceAll(JSON.stringify(specifier), JSON.stringify(tsModuleUrl(path)));
 }
 catalogSource = catalogSource.replaceAll(JSON.stringify("@/lib/cosmic-card-data.json"), JSON.stringify(moduleUrl(`export default ${JSON.stringify(data)};`)));
+catalogSource = catalogSource.replaceAll(JSON.stringify("@/lib/coffee-card-data.json"), JSON.stringify(moduleUrl(`export default ${JSON.stringify(coffeeData)};`)));
 const catalog = await import(moduleUrl(catalogSource));
 const powerAnimal = catalog.getDeck("power-animal-divine");
 assert.equal(catalog.everydayDecks[2], powerAnimal);
@@ -68,4 +71,45 @@ assert.equal(catalog.decks.some(deck => deck.slug === "power-animals"), false);
 assert.equal(catalog.cards.some(card => card.deck === "power-animals"), false);
 assert.equal(catalog.getCardByCode("pa05"), catalog.getCard("power-animals-dolphin"));
 assert.ok(catalog.getCardByCode("pa05"), "Original sample QR codes still resolve");
-console.log("Passed: 312 cards, 4 complete decks, 7 PDFs, gallery filters, and illustrated Power Animal catalogue entries with 78 cards. Original sample QR codes still resolve.");
+
+// Coffee's existing catalogue position, link and QR code now resolve to a complete illustrated deck.
+const coffee = catalog.getDeck("coffee");
+assert.equal(catalog.everydayDecks[1], coffee);
+assert.equal(coffee.complete, true);
+assert.equal(coffee.coverCard, "cf00");
+assert.equal(catalog.decks.filter(deck => deck.complete).length, 5);
+assert.equal(coffeeData.length, 78);
+assert.equal(catalog.cards.filter(card => card.deck === "coffee").length, 78);
+assert.deepEqual(coffeeData.map(card => card.index), Array.from({ length: 78 }, (_, n) => n));
+for (const suit of ["Major Arcana", "Wands", "Cups", "Swords", "Pentacles"]) {
+  assert.equal(coffeeData.filter(card => card.suit === suit).length, suit === "Major Arcana" ? 22 : 14, `Coffee: ${suit}`);
+}
+assert.equal(catalog.getCardByCode("cf00"), catalog.getCard("coffee-the-first-sip"));
+assert.equal(catalog.getCard("coffee-the-first-sip").name, "The Fool");
+assert.equal(new Set(catalog.cards.map(card => card.code)).size, catalog.cards.length);
+assert.equal(new Set(catalog.cards.map(card => card.slug)).size, catalog.cards.length);
+const hashes = new Set();
+for (const card of coffeeData) {
+  assert.ok(card.name && card.subtitle && card.reading && card.shadow && card.action && card.keywords.length >= 3, card.code);
+  for (const image of [card.image, card.thumbnail]) {
+    const path = resolve(root, "public" + image);
+    assert.ok(existsSync(path), image);
+    assert.ok(statSync(path).size > 2000 && statSync(path).size < 500 * 1024, image);
+  }
+  hashes.add(createHash("sha256").update(readFileSync(resolve(root, "public" + card.image))).digest("hex"));
+}
+assert.equal(hashes.size, 78, "Each Coffee card must have unique artwork");
+assert.ok(existsSync(resolve(root, "public" + coffee.back)));
+assert.equal(coffee.downloads.length, 4);
+for (const item of coffee.downloads) {
+  const path = resolve(root, "public/downloads", item.file);
+  assert.ok(existsSync(path), item.file);
+  assert.ok(statSync(path).size > 10 * 1024 && statSync(path).size < 25 * 1024 * 1024, item.file);
+}
+const completeGallery = [...gallery, ...coffeeData.map(card => ({ ...card, deckName: coffee.name }))];
+assert.equal(filterGalleryCards(completeGallery, "", "all", "all").length, 390);
+assert.equal(filterGalleryCards(completeGallery, "", "coffee", "Major Arcana").length, 22);
+assert.equal(filterGalleryCards(completeGallery, "", "coffee", "Cups").length, 14);
+assert.equal(filterGalleryCards(completeGallery, "first sip", "coffee", "all")[0].code, "cf00");
+assert.equal(filterGalleryCards(completeGallery, "three of cups", "coffee", "Cups")[0].code, "cf38");
+console.log("Passed: 390 cards in 5 complete decks, 11 PDFs, gallery filters, unique Coffee artwork, updated catalogue covers and original sample QR codes.");

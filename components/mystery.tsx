@@ -12,9 +12,10 @@ export function CardArt({cardCode,compact=false}:{cardCode:string;compact?:boole
   const office=/^of(0\d|1\d|2[01])$/.test(cardCode);
   const coloring=/^cl(00|03|17)$/.test(cardCode);
   const birthday=/^bd0[123]$/.test(cardCode);
+  const coffee = card?.deck === "coffee";
   const image = cardImage(cardCode, card?.image);
   const title = cardCode === "pa05" ? "DOLPHIN" : "THE NEXT STEP";
-  return <div className={`tarot-art tarot-${cardCode} ${card?.image?"tarot-cosmic":""} ${office?"tarot-office":""} ${coloring?"tarot-coloring":""} ${birthday?"tarot-birthday":""} ${compact?"tarot-compact":""}`}>
+  return <div className={`tarot-art tarot-${cardCode} ${card?.image?"tarot-cosmic":""} ${coffee?"tarot-coffee":""} ${office?"tarot-office":""} ${coloring?"tarot-coloring":""} ${birthday?"tarot-birthday":""} ${compact?"tarot-compact":""}`}>
     {image ? <img src={image} loading={compact?"lazy":undefined} decoding="async" alt={card?.image ? `${card.name} — ${card.subtitle}` : office ? `${card?.name} from Office Tarot` : coloring ? `${card?.name} black-and-white coloring artwork` : birthday ? `${card?.name} from Birthday Tarot` : cardCode === "bk04" ? "The Emperor, a mountain elder on a stone throne" : cardCode === "bk17" ? "The Star above a Balkan mountain lake" : cardCode === "cp17" ? "The Stellar Path from The Cat Priestess" : "Alien Kukers tarot artwork"}/> : <div className="type-card"><div className="type-card-top">MYSTERY TAROT CARD</div><div className="type-card-symbol" aria-hidden="true">{cardCode === "pa05" ? "✦" : cardCode === "cf00" ? "☕" : "↗"}</div><span>{cardCode === "cf00" ? "THE FIRST SIP" : title}</span></div>}
   </div>;
 }
