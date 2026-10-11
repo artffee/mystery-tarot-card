@@ -1,0 +1,529 @@
+[
+  {
+    "slug": "abundance-begin-before-ready",
+    "code": "ab01",
+    "deck": "motivation",
+    "number": "01",
+    "name": "Begin Before Ready",
+    "reading": "Your next chapter begins with a step, not certainty.",
+    "action": "Spend ten minutes on something you have delayed.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab01.webp"
+  },
+  {
+    "slug": "abundance-make-room",
+    "code": "ab02",
+    "deck": "motivation",
+    "number": "02",
+    "name": "Make Room",
+    "reading": "Space is a resource. You may choose what deserves yours.",
+    "action": "Clear one surface and name what you want to welcome.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab02.webp"
+  },
+  {
+    "slug": "abundance-value-your-work",
+    "code": "ab03",
+    "deck": "motivation",
+    "number": "03",
+    "name": "Value Your Work",
+    "reading": "Care, skill and time are worth recognizing.",
+    "action": "Write down one skill you bring and one fair boundary.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab03.webp"
+  },
+  {
+    "slug": "abundance-follow-the-spark",
+    "code": "ab04",
+    "deck": "motivation",
+    "number": "04",
+    "name": "Follow the Spark",
+    "reading": "Curiosity can show you a direction before a plan exists.",
+    "action": "Capture one idea and make its smallest possible version.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab04.webp"
+  },
+  {
+    "slug": "abundance-let-enough-be-enough",
+    "code": "ab05",
+    "deck": "motivation",
+    "number": "05",
+    "name": "Let Enough Be Enough",
+    "reading": "Abundance includes knowing when to stop reaching.",
+    "action": "Name three things that already support your life.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab05.webp"
+  },
+  {
+    "slug": "abundance-open-a-door",
+    "code": "ab06",
+    "deck": "motivation",
+    "number": "06",
+    "name": "Open a Door",
+    "reading": "Opportunity often begins with a modest invitation.",
+    "action": "Send one thoughtful inquiry or introduce yourself.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab06.webp"
+  },
+  {
+    "slug": "abundance-build-slowly",
+    "code": "ab07",
+    "deck": "motivation",
+    "number": "07",
+    "name": "Build Slowly",
+    "reading": "Small efforts become something solid when you return to them.",
+    "action": "Choose one useful habit you can repeat tomorrow.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab07.webp"
+  },
+  {
+    "slug": "abundance-receive-with-grace",
+    "code": "ab08",
+    "deck": "motivation",
+    "number": "08",
+    "name": "Receive with Grace",
+    "reading": "You do not have to minimize kindness to deserve it.",
+    "action": "Accept a compliment with a simple thank you.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab08.webp"
+  },
+  {
+    "slug": "abundance-choose-your-current",
+    "code": "ab09",
+    "deck": "motivation",
+    "number": "09",
+    "name": "Choose Your Current",
+    "reading": "Attention gives your day a direction.",
+    "action": "Put your phone away for one focused block of time.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab09.webp"
+  },
+  {
+    "slug": "abundance-create-before-comparing",
+    "code": "ab10",
+    "deck": "motivation",
+    "number": "10",
+    "name": "Create Before Comparing",
+    "reading": "Your voice grows through use. Give it a chance to speak.",
+    "action": "Make something without checking what others have made.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab10.webp"
+  },
+  {
+    "slug": "abundance-protect-your-energy",
+    "code": "ab11",
+    "deck": "motivation",
+    "number": "11",
+    "name": "Protect Your Energy",
+    "reading": "A clear boundary makes room for better work and deeper rest.",
+    "action": "Decline one request you cannot comfortably carry.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab11.webp"
+  },
+  {
+    "slug": "abundance-find-the-useful-thing",
+    "code": "ab12",
+    "deck": "motivation",
+    "number": "12",
+    "name": "Find the Useful Thing",
+    "reading": "A difficult day may still contain one workable choice.",
+    "action": "Identify one problem you can make slightly easier.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab12.webp"
+  },
+  {
+    "slug": "abundance-ask-clearly",
+    "code": "ab13",
+    "deck": "motivation",
+    "number": "13",
+    "name": "Ask Clearly",
+    "reading": "Being specific helps others understand how to support you.",
+    "action": "Ask for one concrete thing you need.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab13.webp"
+  },
+  {
+    "slug": "abundance-leave-the-old-script",
+    "code": "ab14",
+    "deck": "motivation",
+    "number": "14",
+    "name": "Leave the Old Script",
+    "reading": "A familiar story is not an instruction for your future.",
+    "action": "Rewrite one limiting sentence as a question you can explore.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab14.webp"
+  },
+  {
+    "slug": "abundance-rest-is-part-of-growth",
+    "code": "ab15",
+    "deck": "motivation",
+    "number": "15",
+    "name": "Rest Is Part of Growth",
+    "reading": "Your capacity needs care, not constant proof.",
+    "action": "Take a quiet break before you reach exhaustion.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab15.webp"
+  },
+  {
+    "slug": "abundance-notice-the-exchange",
+    "code": "ab16",
+    "deck": "motivation",
+    "number": "16",
+    "name": "Notice the Exchange",
+    "reading": "Healthy generosity leaves space for both people.",
+    "action": "Review one commitment: what do you give, and receive?",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab16.webp"
+  },
+  {
+    "slug": "abundance-keep-your-promise",
+    "code": "ab17",
+    "deck": "motivation",
+    "number": "17",
+    "name": "Keep Your Promise",
+    "reading": "Trust in yourself grows through promises you can actually keep.",
+    "action": "Choose one small task and finish it today.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab17.webp"
+  },
+  {
+    "slug": "abundance-change-the-method",
+    "code": "ab18",
+    "deck": "motivation",
+    "number": "18",
+    "name": "Change the Method",
+    "reading": "A blocked path can be a reason to experiment.",
+    "action": "Try a simpler approach to one unfinished task.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab18.webp"
+  },
+  {
+    "slug": "abundance-celebrate-the-small-win",
+    "code": "ab19",
+    "deck": "motivation",
+    "number": "19",
+    "name": "Celebrate the Small Win",
+    "reading": "Progress deserves attention before it becomes impressive.",
+    "action": "Record one thing you handled better this week.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab19.webp"
+  },
+  {
+    "slug": "abundance-share-the-good",
+    "code": "ab20",
+    "deck": "motivation",
+    "number": "20",
+    "name": "Share the Good",
+    "reading": "Abundance can be knowledge, connection, time or kindness.",
+    "action": "Share one useful idea without expecting anything back.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab20.webp"
+  },
+  {
+    "slug": "abundance-learn-what-you-need",
+    "code": "ab21",
+    "deck": "motivation",
+    "number": "21",
+    "name": "Learn What You Need",
+    "reading": "A new skill can widen the choices available to you.",
+    "action": "Practice one skill for fifteen focused minutes.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab21.webp"
+  },
+  {
+    "slug": "abundance-let-yourself-be-seen",
+    "code": "ab22",
+    "deck": "motivation",
+    "number": "22",
+    "name": "Let Yourself Be Seen",
+    "reading": "Your work cannot connect while it stays hidden forever.",
+    "action": "Show one finished piece to someone you trust.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab22.webp"
+  },
+  {
+    "slug": "abundance-use-what-you-have",
+    "code": "ab23",
+    "deck": "motivation",
+    "number": "23",
+    "name": "Use What You Have",
+    "reading": "Existing tools and skills can be enough for a beginning.",
+    "action": "Start one project using only resources already available.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab23.webp"
+  },
+  {
+    "slug": "abundance-choose-the-fair-price",
+    "code": "ab24",
+    "deck": "motivation",
+    "number": "24",
+    "name": "Choose the Fair Price",
+    "reading": "Your effort deserves an honest, thoughtful exchange.",
+    "action": "List the time, materials and skill behind your work.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab24.webp"
+  },
+  {
+    "slug": "abundance-release-one-weight",
+    "code": "ab25",
+    "deck": "motivation",
+    "number": "25",
+    "name": "Release One Weight",
+    "reading": "You are allowed to outgrow a commitment.",
+    "action": "Remove one unnecessary task from your list.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab25.webp"
+  },
+  {
+    "slug": "abundance-welcome-the-unexpected",
+    "code": "ab26",
+    "deck": "motivation",
+    "number": "26",
+    "name": "Welcome the Unexpected",
+    "reading": "A useful possibility may arrive in an unfamiliar form.",
+    "action": "Listen to a different perspective before deciding.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab26.webp"
+  },
+  {
+    "slug": "abundance-return-to-your-body",
+    "code": "ab27",
+    "deck": "motivation",
+    "number": "27",
+    "name": "Return to Your Body",
+    "reading": "You live your life here, not only in your thoughts.",
+    "action": "Stretch gently and notice five things around you.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab27.webp"
+  },
+  {
+    "slug": "abundance-think-beyond-today",
+    "code": "ab28",
+    "deck": "motivation",
+    "number": "28",
+    "name": "Think Beyond Today",
+    "reading": "A little preparation is a gift to your future self.",
+    "action": "Prepare one useful thing for tomorrow.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab28.webp"
+  },
+  {
+    "slug": "abundance-stay-open-stay-grounded",
+    "code": "ab29",
+    "deck": "motivation",
+    "number": "29",
+    "name": "Stay Open, Stay Grounded",
+    "reading": "Hope and clear judgment can share the same room.",
+    "action": "Name what you hope for and one fact to check.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab29.webp"
+  },
+  {
+    "slug": "abundance-make-your-own-meaning",
+    "code": "ab30",
+    "deck": "motivation",
+    "number": "30",
+    "name": "Make Your Own Meaning",
+    "reading": "Success can reflect your values instead of someone else\u2019s applause.",
+    "action": "Write your own definition of a good day.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab30.webp"
+  },
+  {
+    "slug": "abundance-begin-again",
+    "code": "ab31",
+    "deck": "motivation",
+    "number": "31",
+    "name": "Begin Again",
+    "reading": "A pause or mistake does not cancel your direction.",
+    "action": "Choose one small restart and do it without self-punishment.",
+    "keywords": [
+      "motivation",
+      "abundance",
+      "fairy tale"
+    ],
+    "suit": "Abundance Cards",
+    "subtitle": "Luxury Fairy-Tale Edition",
+    "image": "/images/abundance/ab31.webp"
+  }
+]

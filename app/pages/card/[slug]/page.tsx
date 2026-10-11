@@ -37,7 +37,7 @@ export default async function CardPage({ params, searchParams }: Props) {
         {card.ritualSteps ? <section className="ritual-instructions" aria-labelledby="ritual-heading"><h2 id="ritual-heading">Your ritual</h2><p><strong>You’ll need:</strong> {card.materials}</p><ol>{card.ritualSteps.map((step, i) => <li key={i}>{step}</li>)}</ol></section> : null}
         <div className="keyword-row">{card.keywords.map(k => <span key={k}>{k}</span>)}</div>
         {card.shadow ? <div className="cosmic-shadow"><span className="cosmic-reading-label">Shadow / Reversed</span><p>{card.shadow}</p></div> : null}
-        {card.action ? <div className={deck.complete ? "cosmic-reflect" : "office-action"}><span className={deck.complete ? "cosmic-reading-label" : ""}>{deck.complete ? "Reflect" : "COFFEE BREAK"}</span><p>{card.action}</p></div> : null}
+        {card.action ? <div className={deck.complete ? "cosmic-reflect" : "office-action"}><span className={deck.complete ? "cosmic-reading-label" : ""}>{card.deck === "motivation" ? "Your small action" : deck.complete ? "Reflect" : "COFFEE BREAK"}</span><p>{card.action}</p></div> : null}
         {!deck.complete && card.deck !== "office" ? <OraclePreview cardName={card.name} reading={card.reading}/> : null}
         {deck.complete ? <nav className="cosmic-card-navigation" aria-label="Cards in this deck">
           {previous ? <Link href={`/pages/card/${previous.slug}`}>← {previous.name}</Link> : <span/>}
