@@ -1,0 +1,7 @@
+.brand{gap:9px;background:#fdfaf3;padding:4px 9px 4px 3px;border-radius:4px;flex-shrink:0}
+.silver-moon-symbol{position:relative;display:block;width:59px;height:62px;overflow:hidden;flex:none}
+.silver-moon-symbol img{position:absolute;width:125px;max-width:none;height:125px;left:-33px;top:-15px}
+.silver-moon-wordmark{position:relative;display:block;width:148px;height:28px;overflow:hidden}
+.silver-moon-wordmark img{position:absolute;width:205px;max-width:none;height:205px;left:-29px;top:-136px}
+.brand img{mix-blend-mode:multiply}
+@media(max-width:760px){.brand{gap:5px;padding:3px 6px 3px 2px}.silver-moon-symbol{width:43px;height:46px}.silver-moon-symbol img{width:93px;height:93px;left:-25px;top:-11px}.silver-moon-wordmark{width:122px;height:23px}.silver-moon-wordmark img{width:169px;height:169px;left:-24px;top:-112px}}
