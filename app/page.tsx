@@ -32,21 +32,35 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="offers-section" aria-labelledby="offers-heading">
+    <section className="offers-section ritual-offers" aria-labelledby="offers-heading">
       <div className="wrap">
         <div className="section-heading"><div><span className="eyebrow">THE COLLECTION</span><h2 id="offers-heading">Find your kind of magic.</h2></div><p>For an ordinary Tuesday, a birthday, or a new chapter.</p></div>
         <div className="offer-grid">
           <Link href="/products/mystery-tarot-club" className="offer-card">
-            <div className="offer-image offer-image-club"><CardArt cardCode="bk17" compact/><span>01 / THE RITUAL</span></div>
-            <div className="offer-content"><h3>The Mystery Club</h3><p>A fresh little surprise in your mailbox each month.</p><span className="offer-bottom">From $7 / month <ArrowRight size={19}/></span></div>
+            <div className="offer-visual offer-visual-club" aria-hidden="true">
+              <div className="offer-art-pair"><div className="offer-art-back"><CardArt cardCode="bk17" compact/></div><div className="offer-art-front"><CardArt cardCode="pd17" compact/></div></div>
+            </div>
+            <div className="offer-content">
+              <span className="offer-kicker"><span>01</span> The ritual</span>
+              <h3>The Mystery Club</h3><p>A fresh little surprise in your mailbox each month.</p>
+              <div className="offer-bottom"><span className="offer-price"><span className="offer-price-prefix">From</span><strong>$7</strong><span>/ month</span></span><span className="offer-action" aria-hidden="true"><ArrowRight size={20}/></span></div>
+            </div>
           </Link>
           <Link href="/products/mystery-box" className="offer-card">
-            <div className="offer-image offer-image-box"><img src="/images/mystery-box-mockup.webp" alt="Mystery Box gift packaging"/><span>02 / THE GIFT</span></div>
-            <div className="offer-content"><h3>The Mystery Box</h3><p>Five sealed cards, ready for someone you love.</p><span className="offer-bottom">$29 / box <ArrowRight size={19}/></span></div>
+            <div className="offer-visual offer-visual-box"><img src="/images/mystery-box-mockup.webp" alt="Navy and gold gift box with five tarot cards" loading="lazy" decoding="async"/></div>
+            <div className="offer-content">
+              <span className="offer-kicker"><span>02</span> The gift</span>
+              <h3>The Mystery Box</h3><p>Five sealed cards, ready for someone you love.</p>
+              <div className="offer-bottom"><span className="offer-price"><strong>$29</strong><span>/ box</span></span><span className="offer-action" aria-hidden="true"><ArrowRight size={20}/></span></div>
+            </div>
           </Link>
           <Link href="/collections/birthday" className="offer-card">
-            <div className="offer-image offer-image-birthday"><CardArt cardCode="bd01" compact/><span>03 / THE CELEBRATION</span></div>
-            <div className="offer-content"><h3>Birthday Tarot</h3><p>A wish and a keepsake for the year ahead.</p><span className="offer-bottom">Explore birthdays <ArrowRight size={19}/></span></div>
+            <div className="offer-visual offer-visual-birthday" aria-hidden="true"><div className="offer-birthday-art"><CardArt cardCode="bd01" compact/></div></div>
+            <div className="offer-content">
+              <span className="offer-kicker"><span>03</span> The celebration</span>
+              <h3>Birthday Tarot</h3><p>A wish and a keepsake for the year ahead.</p>
+              <div className="offer-bottom"><span className="offer-price offer-price-text">Explore birthdays</span><span className="offer-action" aria-hidden="true"><ArrowRight size={20}/></span></div>
+            </div>
           </Link>
         </div>
       </div>
