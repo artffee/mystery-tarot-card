@@ -5,7 +5,36 @@ import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { OfficeDetails } from "@/components/office-details";
 import { ColoringDetails } from "@/components/coloring-details";
+import { CardGallery } from "@/components/card-gallery";
+import { DeckDownloads } from "@/components/deck-downloads";
 import { cards, getDeck } from "@/lib/cards";
-type Props={params:Promise<{slug:string}>};
-export async function generateMetadata({params}:Props):Promise<Metadata>{const d=getDeck((await params).slug);return {title:d?.name||"Deck"}}
-export default async function DeckPage({params}:Props){const deck=getDeck((await params).slug);if(!deck)notFound();const items=cards.filter(c=>c.deck===deck.slug);const office=deck.slug==="office",coloring=deck.slug==="coloring",birthday=deck.slug==="birthday";return <SiteShell><section className="page-intro wrap deck-detail-head"><div><div className="breadcrumb"><Link href="/pages/decks">The decks</Link> / {deck.name}</div><h1>{deck.name}</h1><p>{deck.story}</p><Link className="text-link" href={office?"/products/event-coffee-office":coloring?"/products/coloring-tarot":birthday?"/collections/birthday":"/products/mystery-tarot-club"}>{office?"Explore Coffee Office cards":coloring?"Explore Coloring Tarot":birthday?"Explore the birthday collection":"Get cards in the club"} <ArrowRight size={16}/></Link></div><div className="deck-symbol-big" aria-hidden="true">{deck.symbol}</div></section>{office&&<OfficeDetails/>}{coloring&&<ColoringDetails/>}<section className="page-panel"><div className="wrap"><div className="section-heading"><div><div className="eyebrow">{office?"ALL 22 OFFICE LEGENDS":coloring?"THREE CARDS TO COLOR":birthday?"THREE BIRTHDAY WISHES":"A LOOK INSIDE"}</div><h2>Cards from this deck</h2></div></div><div className="card-list">{items.map(c=><article className="card-list-item" key={c.code}><Link href={"/pages/card/"+c.slug}><CardArt cardCode={c.code}/></Link><h3>{c.name}</h3><p>No. {c.number} · {c.arcana||c.keywords.join(" / ")}</p><Link href={"/pages/card/"+c.slug}>Read this card →</Link>{coloring&&<a className="coloring-download" href={`/images/coloring/${c.code}.webp`} download={`${c.slug}.webp`}>Download line art</a>}</article>)}</div><p className="preview-note">{office?"The 22 illustrated cards from your Office Tarot PDF are shown here. The five write-your-own cards remain part of the print concept; ordering will follow the Shopify connection.":coloring?"Three original line-art cards begin the Coloring Tarot design preview. Download a sample to color; the full printed deck will be developed before launch.":birthday?"These three birthday cards are design previews. Printed cards, personalization, and ordering will be finalized before Shopify checkout opens.":"Sample cards for the design preview. More artwork and readings will be added before launch."}</p></div></section></SiteShell>}
+import { galleryCards } from "@/lib/gallery";
+
+type Props = { params: Promise<{ slug: string }> };
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const deck = getDeck((await params).slug);
+  return { title: deck?.name || "Deck", description: deck?.story };
+}
+
+export default async function DeckPage({ params }: Props) {
+  const deck = getDeck((await params).slug);
+  if (!deck) notFound();
+  const items = cards.filter(c => c.deck === deck.slug);
+  const office = deck.slug === "office", coloring = deck.slug === "coloring", birthday = deck.slug === "birthday";
+  return <SiteShell>
+    <section className="page-intro wrap deck-detail-head">
+      <div><div className="breadcrumb"><Link href="/pages/decks">The decks</Link> / {deck.name}</div><h1>{deck.name}</h1><p>{deck.story}</p>
+        {deck.complete ? <><div className="cosmic-deck-stats"><span>78 illustrated cards</span><span>22 Major Arcana</span><span>56 Minor Arcana</span></div><a className="text-link" href="#deck-cards">Explore every card <ArrowRight size={16}/></a></> :
+          <Link className="text-link" href={office ? "/products/event-coffee-office" : coloring ? "/products/coloring-tarot" : birthday ? "/collections/birthday" : "/products/mystery-tarot-club"}>{office ? "Explore Coffee Office cards" : coloring ? "Explore Coloring Tarot" : birthday ? "Explore the birthday collection" : "Get cards in the club"} <ArrowRight size={16}/></Link>}
+      </div>
+      {deck.complete && deck.coverCard ? <div className="cosmic-deck-cover"><CardArt cardCode={deck.coverCard}/></div> : <div className="deck-symbol-big" aria-hidden="true">{deck.symbol}</div>}
+    </section>
+    {office ? <OfficeDetails/> : null}{coloring ? <ColoringDetails/> : null}
+    <section className="page-panel" id="deck-cards"><div className="wrap">
+      <div className="section-heading"><div><div className="eyebrow">{deck.complete ? "THE COMPLETE 78-CARD JOURNEY" : office ? "ALL 22 OFFICE LEGENDS" : coloring ? "THREE CARDS TO COLOR" : birthday ? "THREE BIRTHDAY WISHES" : "A LOOK INSIDE"}</div><h2>{deck.complete ? "Find the card that calls." : "Cards from this deck"}</h2></div></div>
+      <CardGallery items={galleryCards(items)}/>
+      {!deck.complete ? <p className="preview-note">{office ? "The 22 illustrated cards from your Office Tarot PDF are shown here. Five write-your-own cards remain part of the print concept." : coloring ? "Three original line-art cards begin the Coloring Tarot collection. Download a sample to color." : birthday ? "These three birthday cards are design previews. Printed cards and personalization will be finalized before ordering opens." : "Sample cards for the design preview. More artwork and readings will be added as the collection grows."}</p> : null}
+    </div></section>
+    <DeckDownloads deck={deck}/>
+  </SiteShell>;
+}

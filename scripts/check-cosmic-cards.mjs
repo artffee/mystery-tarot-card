@@ -1,0 +1,50 @@
+import assert from "node:assert/strict";
+import { readFileSync, existsSync, statSync } from "node:fs";
+import { resolve } from "node:path";
+import ts from "typescript";
+
+const root = resolve(import.meta.dirname, "..");
+const data = JSON.parse(readFileSync(resolve(root, "lib/cosmic-card-data.json"), "utf8"));
+const importTs = async path => {
+  const source = ts.transpileModule(readFileSync(resolve(root, path), "utf8"), {
+    compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 },
+  }).outputText;
+  return import(`data:text/javascript;base64,${Buffer.from(source).toString("base64")}`);
+};
+const { cosmicDecks } = await importTs("lib/cosmic-decks.ts");
+const { filterGalleryCards } = await importTs("lib/gallery-filters.ts");
+
+assert.equal(data.length, 312);
+assert.equal(new Set(data.map(c => c.slug)).size, 312);
+assert.equal(new Set(data.map(c => c.code)).size, 312);
+assert.equal(cosmicDecks.length, 4);
+for (const deck of cosmicDecks) {
+  const cards = data.filter(c => c.deck === deck.slug);
+  assert.equal(cards.length, 78, deck.slug);
+  assert.deepEqual(cards.map(c => c.index), Array.from({ length: 78 }, (_, n) => n));
+  for (const suit of ["Major Arcana", "Wands", "Cups", "Swords", "Pentacles"]) {
+    assert.equal(cards.filter(c => c.suit === suit).length, suit === "Major Arcana" ? 22 : 14, `${deck.slug}: ${suit}`);
+  }
+  assert.ok(cards.some(c => c.code === deck.coverCard));
+  assert.ok(existsSync(resolve(root, "public" + deck.back)));
+  for (const item of deck.downloads) {
+    const path = resolve(root, "public/downloads", item.file);
+    assert.ok(existsSync(path), item.file);
+    assert.ok(statSync(path).size < 25 * 1024 * 1024, item.file);
+  }
+}
+for (const card of data) {
+  assert.ok(card.name && card.reading && card.subtitle && card.keywords.length, card.code);
+  for (const image of [card.image, card.thumbnail]) assert.ok(existsSync(resolve(root, "public" + image)), image);
+  assert.ok(card.slug.startsWith(card.deck + "-"));
+}
+const gallery = data.map(c => ({ ...c, deckName: cosmicDecks.find(d => d.slug === c.deck).name }));
+assert.equal(filterGalleryCards(gallery, "", "all", "all").length, 312);
+assert.equal(filterGalleryCards(gallery, "", "all", "Major Arcana").length, 88);
+assert.equal(filterGalleryCards(gallery, "", "angels-of-the-aether", "Cups").length, 14);
+assert.equal(filterGalleryCards(gallery, "the star", "all", "Major Arcana").length, 4);
+assert.equal(filterGalleryCards(gallery, "flamingo", "power-animal-divine", "all")[0].code, "pd17");
+assert.equal(filterGalleryCards(gallery, "  FLAMINGO  HOPE ", "all", "all")[0].code, "pd17");
+assert.equal(filterGalleryCards(gallery, "zzzz-no-such-card", "all", "all").length, 0);
+assert.equal(filterGalleryCards(gallery, "flamingo", "angels-of-the-aether", "all").length, 0);
+console.log("Passed: 312 cards, 4 complete decks with matching backs, 7 PDFs, unique routes, and combined search/suit/deck filters.");

@@ -124,3 +124,33 @@ The portable build runs Vinext directly without a host `timeout` command. The ma
 
 - [vinext Documentation](https://github.com/cloudflare/vinext)
 - [Drizzle D1 Guide](https://orm.drizzle.team/docs/get-started/d1-new)
+# Cosmic tarot collections
+
+The published collection includes the complete 78-card Power Animal Divine Tarot,
+Kukeri Cosmic Guardians, Angels of the Aether, and Hawaiian Goddess Cosmic Tarot
+decks (312 new cards). Existing collection and QR/NFC reading URLs remain available.
+
+- `/pages/decks` lists the new decks and original collections.
+- `/pages/deck/<slug>` has search, suit filters, all 78 readings, the matching back,
+  and downloadable deck/guide PDFs.
+- `/collections/singles` searches every collection and filters by deck and suit.
+- `/pages/card/<slug>` displays full artwork, the source reading and any
+  reversed meaning/reflection. New cards link to their neighbors and equivalent
+  cards in the other decks; `/c/<code>` continues to redirect to the reading.
+
+`lib/cosmic-card-data.json` contains card text extracted from the original PDFs.
+`lib/cosmic-decks.ts` supplies collection metadata and download links. Web artwork
+and small gallery thumbnails are in `public/images/cosmic/`; PDF copies are in
+`public/downloads/`. Originals are preserved. The larger print files are optimized
+for website delivery without changing page dimensions or card placement.
+
+To re-import after receiving revised source PDFs, run:
+
+```bash
+python3 scripts/import-cosmic-tarot.py /absolute/path/to/pdf-sources
+```
+
+This requires PyMuPDF and Pillow. Run `node scripts/check-cosmic-cards.mjs`,
+`node node_modules/typescript/bin/tsc --noEmit`, and the Sites production build
+after changes. The data check covers card counts, suit structure, unique URLs,
+image/download paths, and search/filter combinations.

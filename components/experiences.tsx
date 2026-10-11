@@ -6,6 +6,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { decks } from "@/lib/cards";
+const availableDeckCodes = decks.map(deck => deck.code);
 
 export function ClubPicker() {
   const [count,setCount]=useState("1"),[mode,setMode]=useState("mix"),[chosen,setChosen]=useState<string[]>([]);
@@ -17,11 +18,11 @@ export function ClubPicker() {
     try{void Promise.resolve(context.registerTool({
       name:"configure_club_preview",title:"Configure Mystery Club preview",
       description:"Stage a card count and deck preference in the visible club selector. This is a design preview and does not place an order.",
-      inputSchema:{type:"object",properties:{cards:{type:"integer",enum:[1,3,5]},deckMode:{type:"string",enum:["mix","pick"]},deckCodes:{type:"array",items:{type:"string",enum:["BK","CF","PA","MT"]},uniqueItems:true}},required:["cards","deckMode"],additionalProperties:false},
+      inputSchema:{type:"object",properties:{cards:{type:"integer",enum:[1,3,5]},deckMode:{type:"string",enum:["mix","pick"]},deckCodes:{type:"array",items:{type:"string",enum:availableDeckCodes},uniqueItems:true}},required:["cards","deckMode"],additionalProperties:false},
       annotations:{readOnlyHint:false,untrustedContentHint:false},
       async execute(input:unknown){
         const value=input as {cards?:number;deckMode?:string;deckCodes?:string[]};
-        if(![1,3,5].includes(value?.cards||0)||!["mix","pick"].includes(value?.deckMode||"")||value.deckCodes?.some(c=>!["BK","CF","PA","MT"].includes(c)))throw new Error("Choose 1, 3, or 5 cards and a valid deck mode.");
+        if(![1,3,5].includes(value?.cards||0)||!["mix","pick"].includes(value?.deckMode||"")||value.deckCodes?.some(c=>!availableDeckCodes.includes(c)))throw new Error("Choose 1, 3, or 5 cards and a valid deck mode.");
         const codes=value.deckMode==="pick"?(value.deckCodes||[]):[];
         if(value.deckMode==="pick"&&!codes.length)throw new Error("Pick at least one deck.");
         setCount(String(value.cards));setMode(value.deckMode||"mix");setChosen(codes);

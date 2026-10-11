@@ -1,0 +1,5874 @@
+[
+  {
+    "slug": "power-animal-divine-the-fool",
+    "code": "pd00",
+    "deck": "power-animal-divine",
+    "number": "0",
+    "name": "The Fool",
+    "subtitle": "Fox / Begin",
+    "reading": "Curiosity opens the door. Take a small first step without needing the whole map.",
+    "keywords": [
+      "Fox",
+      "begin"
+    ],
+    "suit": "Major Arcana",
+    "index": 0,
+    "image": "/images/cosmic/pd00.webp",
+    "thumbnail": "/images/cosmic/pd00-thumb.webp",
+    "shadow": "Check your footing. A pause can turn a reckless leap into a chosen beginning."
+  },
+  {
+    "slug": "power-animal-divine-the-magician",
+    "code": "pd01",
+    "deck": "power-animal-divine",
+    "number": "I",
+    "name": "The Magician",
+    "subtitle": "Serpent / Create",
+    "reading": "Bring your skills together and make one clear intention tangible.",
+    "keywords": [
+      "Serpent",
+      "create"
+    ],
+    "suit": "Major Arcana",
+    "index": 1,
+    "image": "/images/cosmic/pd01.webp",
+    "thumbnail": "/images/cosmic/pd01-thumb.webp",
+    "shadow": "Notice scattered effort or clever promises. Match your words with one honest action."
+  },
+  {
+    "slug": "power-animal-divine-the-high-priestess",
+    "code": "pd02",
+    "deck": "power-animal-divine",
+    "number": "II",
+    "name": "The High Priestess",
+    "subtitle": "Owl / Listen",
+    "reading": "Let quiet attention reveal what noise conceals. Trust the observation that keeps returning.",
+    "keywords": [
+      "Owl",
+      "listen"
+    ],
+    "suit": "Major Arcana",
+    "index": 2,
+    "image": "/images/cosmic/pd02.webp",
+    "thumbnail": "/images/cosmic/pd02-thumb.webp",
+    "shadow": "Separate intuition from anxiety. Give yourself enough silence to hear the difference."
+  },
+  {
+    "slug": "power-animal-divine-the-empress",
+    "code": "pd03",
+    "deck": "power-animal-divine",
+    "number": "III",
+    "name": "The Empress",
+    "subtitle": "Elephant / Nurture",
+    "reading": "Care makes things grow. Feed your body, your work and the people you love.",
+    "keywords": [
+      "Elephant",
+      "nurture"
+    ],
+    "suit": "Major Arcana",
+    "index": 3,
+    "image": "/images/cosmic/pd03.webp",
+    "thumbnail": "/images/cosmic/pd03-thumb.webp",
+    "shadow": "Restore your own resources before giving more. Care works best with boundaries."
+  },
+  {
+    "slug": "power-animal-divine-the-emperor",
+    "code": "pd04",
+    "deck": "power-animal-divine",
+    "number": "IV",
+    "name": "The Emperor",
+    "subtitle": "Stag / Structure",
+    "reading": "Choose a structure that protects your purpose. Lead with steadiness and responsibility.",
+    "keywords": [
+      "Stag",
+      "structure"
+    ],
+    "suit": "Major Arcana",
+    "index": 4,
+    "image": "/images/cosmic/pd04.webp",
+    "thumbnail": "/images/cosmic/pd04-thumb.webp",
+    "shadow": "Rigid control can crowd out life. Keep the useful structure and soften its edges."
+  },
+  {
+    "slug": "power-animal-divine-the-hierophant",
+    "code": "pd05",
+    "deck": "power-animal-divine",
+    "number": "V",
+    "name": "The Hierophant",
+    "subtitle": "Turtle / Learn",
+    "reading": "Receive useful wisdom, then test it in your own life. Find a practice worth returning to.",
+    "keywords": [
+      "Turtle",
+      "learn"
+    ],
+    "suit": "Major Arcana",
+    "index": 5,
+    "image": "/images/cosmic/pd05.webp",
+    "thumbnail": "/images/cosmic/pd05-thumb.webp",
+    "shadow": "Question a rule that has outlived its purpose. Learning can include leaving a tradition."
+  },
+  {
+    "slug": "power-animal-divine-the-lovers",
+    "code": "pd06",
+    "deck": "power-animal-divine",
+    "number": "VI",
+    "name": "The Lovers",
+    "subtitle": "Swans / Align",
+    "reading": "Choose the bond or direction that agrees with your values. Connection asks for honesty.",
+    "keywords": [
+      "Swans",
+      "align"
+    ],
+    "suit": "Major Arcana",
+    "index": 6,
+    "image": "/images/cosmic/pd06.webp",
+    "thumbnail": "/images/cosmic/pd06-thumb.webp",
+    "shadow": "Name the mismatch without blame. A clear choice can restore self-respect."
+  },
+  {
+    "slug": "power-animal-divine-the-chariot",
+    "code": "pd07",
+    "deck": "power-animal-divine",
+    "number": "VII",
+    "name": "The Chariot",
+    "subtitle": "Horses / Direct",
+    "reading": "Hold your energy in one direction. Progress comes from coordinating competing impulses.",
+    "keywords": [
+      "Horses",
+      "direct"
+    ],
+    "suit": "Major Arcana",
+    "index": 7,
+    "image": "/images/cosmic/pd07.webp",
+    "thumbnail": "/images/cosmic/pd07-thumb.webp",
+    "shadow": "If you are pulling in two directions, choose a destination before pushing harder."
+  },
+  {
+    "slug": "power-animal-divine-strength",
+    "code": "pd08",
+    "deck": "power-animal-divine",
+    "number": "VIII",
+    "name": "Strength",
+    "subtitle": "Lion / Courage",
+    "reading": "Use patient courage. Gentleness can hold more power than force.",
+    "keywords": [
+      "Lion",
+      "courage"
+    ],
+    "suit": "Major Arcana",
+    "index": 8,
+    "image": "/images/cosmic/pd08.webp",
+    "thumbnail": "/images/cosmic/pd08-thumb.webp",
+    "shadow": "Meet the vulnerable part of yourself kindly. Confidence grows through practice, not punishment."
+  },
+  {
+    "slug": "power-animal-divine-the-hermit",
+    "code": "pd09",
+    "deck": "power-animal-divine",
+    "number": "IX",
+    "name": "The Hermit",
+    "subtitle": "Wolf / Seek",
+    "reading": "Make space for your own answer. Solitude can sharpen a question into insight.",
+    "keywords": [
+      "Wolf",
+      "seek"
+    ],
+    "suit": "Major Arcana",
+    "index": 9,
+    "image": "/images/cosmic/pd09.webp",
+    "thumbnail": "/images/cosmic/pd09-thumb.webp",
+    "shadow": "Return from isolation when reflection stops helping. Share one honest thought with someone safe."
+  },
+  {
+    "slug": "power-animal-divine-wheel-of-fortune",
+    "code": "pd10",
+    "deck": "power-animal-divine",
+    "number": "X",
+    "name": "Wheel of Fortune",
+    "subtitle": "Nautilus / Cycle",
+    "reading": "Work with the turning season. Respond to change with curiosity and practical flexibility.",
+    "keywords": [
+      "Nautilus",
+      "cycle"
+    ],
+    "suit": "Major Arcana",
+    "index": 10,
+    "image": "/images/cosmic/pd10.webp",
+    "thumbnail": "/images/cosmic/pd10-thumb.webp",
+    "shadow": "Release the need to control every turn. Find the part of the situation you can influence."
+  },
+  {
+    "slug": "power-animal-divine-justice",
+    "code": "pd11",
+    "deck": "power-animal-divine",
+    "number": "XI",
+    "name": "Justice",
+    "subtitle": "Ibis / Balance",
+    "reading": "Look at the evidence and your responsibility. Fairness begins with a clear-eyed choice.",
+    "keywords": [
+      "Ibis",
+      "balance"
+    ],
+    "suit": "Major Arcana",
+    "index": 11,
+    "image": "/images/cosmic/pd11.webp",
+    "thumbnail": "/images/cosmic/pd11-thumb.webp",
+    "shadow": "Review an assumption or uneven agreement. Accountability can repair what defensiveness cannot."
+  },
+  {
+    "slug": "power-animal-divine-the-hanged-man",
+    "code": "pd12",
+    "deck": "power-animal-divine",
+    "number": "XII",
+    "name": "The Hanged Man",
+    "subtitle": "Sloth / Pause",
+    "reading": "Stop forcing the next move. A different angle may reveal a useful way forward.",
+    "keywords": [
+      "Sloth",
+      "pause"
+    ],
+    "suit": "Major Arcana",
+    "index": 12,
+    "image": "/images/cosmic/pd12.webp",
+    "thumbnail": "/images/cosmic/pd12-thumb.webp",
+    "shadow": "Distinguish a meaningful pause from avoidance. Decide what would make waiting worthwhile."
+  },
+  {
+    "slug": "power-animal-divine-death",
+    "code": "pd13",
+    "deck": "power-animal-divine",
+    "number": "XIII",
+    "name": "Death",
+    "subtitle": "Moth / Transform",
+    "reading": "Let an ended chapter end. Clear space for the life that can grow after it.",
+    "keywords": [
+      "Moth",
+      "transform"
+    ],
+    "suit": "Major Arcana",
+    "index": 13,
+    "image": "/images/cosmic/pd13.webp",
+    "thumbnail": "/images/cosmic/pd13-thumb.webp",
+    "shadow": "Holding the old shape may prolong the transition. Release one thing that is already finished."
+  },
+  {
+    "slug": "power-animal-divine-temperance",
+    "code": "pd14",
+    "deck": "power-animal-divine",
+    "number": "XIV",
+    "name": "Temperance",
+    "subtitle": "Koi / Integrate",
+    "reading": "Blend what works and adjust the proportions. Sustainable balance is a living practice.",
+    "keywords": [
+      "Koi",
+      "integrate"
+    ],
+    "suit": "Major Arcana",
+    "index": 14,
+    "image": "/images/cosmic/pd14.webp",
+    "thumbnail": "/images/cosmic/pd14-thumb.webp",
+    "shadow": "Revisit your pace and extremes. A small adjustment may help more than a dramatic reset."
+  },
+  {
+    "slug": "power-animal-divine-the-devil",
+    "code": "pd15",
+    "deck": "power-animal-divine",
+    "number": "XV",
+    "name": "The Devil",
+    "subtitle": "Goat / Reclaim",
+    "reading": "Notice what has begun to own your attention. Naming the attachment makes choice possible.",
+    "keywords": [
+      "Goat",
+      "reclaim"
+    ],
+    "suit": "Major Arcana",
+    "index": 15,
+    "image": "/images/cosmic/pd15.webp",
+    "thumbnail": "/images/cosmic/pd15-thumb.webp",
+    "shadow": "An old pattern is loosening. Support that freedom with a concrete boundary."
+  },
+  {
+    "slug": "power-animal-divine-the-tower",
+    "code": "pd16",
+    "deck": "power-animal-divine",
+    "number": "XVI",
+    "name": "The Tower",
+    "subtitle": "Rhinoceros / Rebuild",
+    "reading": "A weak structure is showing itself. Face the truth and build on firmer ground.",
+    "keywords": [
+      "Rhinoceros",
+      "rebuild"
+    ],
+    "suit": "Major Arcana",
+    "index": 16,
+    "image": "/images/cosmic/pd16.webp",
+    "thumbnail": "/images/cosmic/pd16-thumb.webp",
+    "shadow": "Avoiding the crack will not repair it. Choose one honest change before pressure grows."
+  },
+  {
+    "slug": "power-animal-divine-the-star",
+    "code": "pd17",
+    "deck": "power-animal-divine",
+    "number": "XVII",
+    "name": "The Star",
+    "subtitle": "Flamingo / Hope",
+    "reading": "Let hope become a small repeatable act. Rest, openness and generosity restore direction.",
+    "keywords": [
+      "Flamingo",
+      "hope"
+    ],
+    "suit": "Major Arcana",
+    "index": 17,
+    "image": "/images/cosmic/pd17.webp",
+    "thumbnail": "/images/cosmic/pd17-thumb.webp",
+    "shadow": "When inspiration is quiet, tend the basics. Renewal can begin before you feel hopeful."
+  },
+  {
+    "slug": "power-animal-divine-the-moon",
+    "code": "pd18",
+    "deck": "power-animal-divine",
+    "number": "XVIII",
+    "name": "The Moon",
+    "subtitle": "Hare / Discern",
+    "reading": "Move gently through uncertainty. Attend to feelings while checking what you actually know.",
+    "keywords": [
+      "Hare",
+      "discern"
+    ],
+    "suit": "Major Arcana",
+    "index": 18,
+    "image": "/images/cosmic/pd18.webp",
+    "thumbnail": "/images/cosmic/pd18-thumb.webp",
+    "shadow": "A confusion is clearing, or a fear needs naming. Ask a simple question instead of guessing."
+  },
+  {
+    "slug": "power-animal-divine-the-sun",
+    "code": "pd19",
+    "deck": "power-animal-divine",
+    "number": "XIX",
+    "name": "The Sun",
+    "subtitle": "Rooster / Shine",
+    "reading": "Enjoy the clarity and share the warmth. Let your work be seen without apology.",
+    "keywords": [
+      "Rooster",
+      "shine"
+    ],
+    "suit": "Major Arcana",
+    "index": 19,
+    "image": "/images/cosmic/pd19.webp",
+    "thumbnail": "/images/cosmic/pd19-thumb.webp",
+    "shadow": "Make room for simple pleasure. Dimmed confidence does not erase what is already good."
+  },
+  {
+    "slug": "power-animal-divine-judgement",
+    "code": "pd20",
+    "deck": "power-animal-divine",
+    "number": "XX",
+    "name": "Judgement",
+    "subtitle": "Phoenix / Awaken",
+    "reading": "Answer the call to live more honestly. Review the past without staying inside it.",
+    "keywords": [
+      "Phoenix",
+      "awaken"
+    ],
+    "suit": "Major Arcana",
+    "index": 20,
+    "image": "/images/cosmic/pd20.webp",
+    "thumbnail": "/images/cosmic/pd20-thumb.webp",
+    "shadow": "Let self-judgment become useful reflection. One sincere decision matters more than a perfect verdict."
+  },
+  {
+    "slug": "power-animal-divine-the-world",
+    "code": "pd21",
+    "deck": "power-animal-divine",
+    "number": "XXI",
+    "name": "The World",
+    "subtitle": "Whale / Complete",
+    "reading": "Recognize what has come together. Celebrate completion before beginning the next cycle.",
+    "keywords": [
+      "Whale",
+      "complete"
+    ],
+    "suit": "Major Arcana",
+    "index": 21,
+    "image": "/images/cosmic/pd21.webp",
+    "thumbnail": "/images/cosmic/pd21-thumb.webp",
+    "shadow": "Close the remaining loop. Finishing one small task can make the larger achievement feel real."
+  },
+  {
+    "slug": "power-animal-divine-ace-of-wands",
+    "code": "pd22",
+    "deck": "power-animal-divine",
+    "number": "Ace",
+    "name": "Ace of Wands",
+    "subtitle": "Salamander / Spark",
+    "reading": "Protect the new spark and give it a first practical form.",
+    "keywords": [
+      "Salamander",
+      "spark"
+    ],
+    "suit": "Wands",
+    "index": 22,
+    "image": "/images/cosmic/pd22.webp",
+    "thumbnail": "/images/cosmic/pd22-thumb.webp",
+    "shadow": "Let the idea warm slowly; find the missing energy before forcing a start."
+  },
+  {
+    "slug": "power-animal-divine-two-of-wands",
+    "code": "pd23",
+    "deck": "power-animal-divine",
+    "number": "II",
+    "name": "Two of Wands",
+    "subtitle": "Falcon / Vision",
+    "reading": "Look beyond the familiar and choose the direction you want to explore.",
+    "keywords": [
+      "Falcon",
+      "vision"
+    ],
+    "suit": "Wands",
+    "index": 23,
+    "image": "/images/cosmic/pd23.webp",
+    "thumbnail": "/images/cosmic/pd23-thumb.webp",
+    "shadow": "Planning may have become shelter. Test one small part of the vision."
+  },
+  {
+    "slug": "power-animal-divine-three-of-wands",
+    "code": "pd24",
+    "deck": "power-animal-divine",
+    "number": "III",
+    "name": "Three of Wands",
+    "subtitle": "Giraffe / Expand",
+    "reading": "Your first effort can reach farther now. Look for the next useful connection.",
+    "keywords": [
+      "Giraffe",
+      "expand"
+    ],
+    "suit": "Wands",
+    "index": 24,
+    "image": "/images/cosmic/pd24.webp",
+    "thumbnail": "/images/cosmic/pd24-thumb.webp",
+    "shadow": "Adjust an expectation or route without abandoning the wider view."
+  },
+  {
+    "slug": "power-animal-divine-four-of-wands",
+    "code": "pd25",
+    "deck": "power-animal-divine",
+    "number": "IV",
+    "name": "Four of Wands",
+    "subtitle": "Honeybee / Celebrate",
+    "reading": "Mark the milestone and enjoy the people who helped make it possible.",
+    "keywords": [
+      "Honeybee",
+      "celebrate"
+    ],
+    "suit": "Wands",
+    "index": 25,
+    "image": "/images/cosmic/pd25.webp",
+    "thumbnail": "/images/cosmic/pd25-thumb.webp",
+    "shadow": "Build a sense of welcome before demanding celebration or belonging."
+  },
+  {
+    "slug": "power-animal-divine-five-of-wands",
+    "code": "pd26",
+    "deck": "power-animal-divine",
+    "number": "V",
+    "name": "Five of Wands",
+    "subtitle": "Meerkats / Friction",
+    "reading": "Let differing ideas sharpen the work. Keep competition fair and purposeful.",
+    "keywords": [
+      "Meerkats",
+      "friction"
+    ],
+    "suit": "Wands",
+    "index": 26,
+    "image": "/images/cosmic/pd26.webp",
+    "thumbnail": "/images/cosmic/pd26-thumb.webp",
+    "shadow": "Choose which disagreement deserves your energy; stop rehearsing the rest."
+  },
+  {
+    "slug": "power-animal-divine-six-of-wands",
+    "code": "pd27",
+    "deck": "power-animal-divine",
+    "number": "VI",
+    "name": "Six of Wands",
+    "subtitle": "Peacock / Recognition",
+    "reading": "Accept earned recognition and share the credit generously.",
+    "keywords": [
+      "Peacock",
+      "recognition"
+    ],
+    "suit": "Wands",
+    "index": 27,
+    "image": "/images/cosmic/pd27.webp",
+    "thumbnail": "/images/cosmic/pd27-thumb.webp",
+    "shadow": "Return to the work itself when approval starts choosing your direction."
+  },
+  {
+    "slug": "power-animal-divine-seven-of-wands",
+    "code": "pd28",
+    "deck": "power-animal-divine",
+    "number": "VII",
+    "name": "Seven of Wands",
+    "subtitle": "Porcupine / Boundary",
+    "reading": "Stand for what matters while keeping your response proportionate.",
+    "keywords": [
+      "Porcupine",
+      "boundary"
+    ],
+    "suit": "Wands",
+    "index": 28,
+    "image": "/images/cosmic/pd28.webp",
+    "thumbnail": "/images/cosmic/pd28-thumb.webp",
+    "shadow": "Review whether the boundary protects your purpose or merely keeps everyone out."
+  },
+  {
+    "slug": "power-animal-divine-eight-of-wands",
+    "code": "pd29",
+    "deck": "power-animal-divine",
+    "number": "VIII",
+    "name": "Eight of Wands",
+    "subtitle": "Swallow / Momentum",
+    "reading": "Use the opening while it is here. Communicate clearly and move with focus.",
+    "keywords": [
+      "Swallow",
+      "momentum"
+    ],
+    "suit": "Wands",
+    "index": 29,
+    "image": "/images/cosmic/pd29.webp",
+    "thumbnail": "/images/cosmic/pd29-thumb.webp",
+    "shadow": "Slow the rush enough to confirm timing, direction and the next handoff."
+  },
+  {
+    "slug": "power-animal-divine-nine-of-wands",
+    "code": "pd30",
+    "deck": "power-animal-divine",
+    "number": "IX",
+    "name": "Nine of Wands",
+    "subtitle": "Armadillo / Resilience",
+    "reading": "Rest without abandoning your position. Experience has made you more capable.",
+    "keywords": [
+      "Armadillo",
+      "resilience"
+    ],
+    "suit": "Wands",
+    "index": 30,
+    "image": "/images/cosmic/pd30.webp",
+    "thumbnail": "/images/cosmic/pd30-thumb.webp",
+    "shadow": "Exhaustion is information. Accept support before endurance becomes self-neglect."
+  },
+  {
+    "slug": "power-animal-divine-ten-of-wands",
+    "code": "pd31",
+    "deck": "power-animal-divine",
+    "number": "X",
+    "name": "Ten of Wands",
+    "subtitle": "Ox / Burden",
+    "reading": "Review the load and share what can be shared. Responsibility needs limits.",
+    "keywords": [
+      "Ox",
+      "burden"
+    ],
+    "suit": "Wands",
+    "index": 31,
+    "image": "/images/cosmic/pd31.webp",
+    "thumbnail": "/images/cosmic/pd31-thumb.webp",
+    "shadow": "Set down one obligation that no longer belongs to you."
+  },
+  {
+    "slug": "power-animal-divine-page-of-wands",
+    "code": "pd32",
+    "deck": "power-animal-divine",
+    "number": "Page",
+    "name": "Page of Wands",
+    "subtitle": "Red Panda / Discover",
+    "reading": "Follow curiosity into a small experiment. Learning can begin before expertise.",
+    "keywords": [
+      "Red Panda",
+      "discover"
+    ],
+    "suit": "Wands",
+    "index": 32,
+    "image": "/images/cosmic/pd32.webp",
+    "thumbnail": "/images/cosmic/pd32-thumb.webp",
+    "shadow": "Choose one interest to test instead of scattering yourself across every possibility."
+  },
+  {
+    "slug": "power-animal-divine-knight-of-wands",
+    "code": "pd33",
+    "deck": "power-animal-divine",
+    "number": "Knight",
+    "name": "Knight of Wands",
+    "subtitle": "Cheetah / Adventure",
+    "reading": "Bring courage and energy to the next move; keep your destination visible.",
+    "keywords": [
+      "Cheetah",
+      "adventure"
+    ],
+    "suit": "Wands",
+    "index": 33,
+    "image": "/images/cosmic/pd33.webp",
+    "thumbnail": "/images/cosmic/pd33-thumb.webp",
+    "shadow": "Check the plan before accelerating. Enthusiasm needs a way to land."
+  },
+  {
+    "slug": "power-animal-divine-queen-of-wands",
+    "code": "pd34",
+    "deck": "power-animal-divine",
+    "number": "Queen",
+    "name": "Queen of Wands",
+    "subtitle": "Tiger / Magnetism",
+    "reading": "Lead with warmth, creative confidence and room for others to shine.",
+    "keywords": [
+      "Tiger",
+      "magnetism"
+    ],
+    "suit": "Wands",
+    "index": 34,
+    "image": "/images/cosmic/pd34.webp",
+    "thumbnail": "/images/cosmic/pd34-thumb.webp",
+    "shadow": "Recover your own pleasure in the work; visibility does not have to mean performance."
+  },
+  {
+    "slug": "power-animal-divine-king-of-wands",
+    "code": "pd35",
+    "deck": "power-animal-divine",
+    "number": "King",
+    "name": "King of Wands",
+    "subtitle": "Dragon / Leadership",
+    "reading": "Turn vision into direction and invite others to contribute.",
+    "keywords": [
+      "Dragon",
+      "leadership"
+    ],
+    "suit": "Wands",
+    "index": 35,
+    "image": "/images/cosmic/pd35.webp",
+    "thumbnail": "/images/cosmic/pd35-thumb.webp",
+    "shadow": "Lead without consuming all the space. Replace impatience with a clear request."
+  },
+  {
+    "slug": "power-animal-divine-ace-of-cups",
+    "code": "pd36",
+    "deck": "power-animal-divine",
+    "number": "Ace",
+    "name": "Ace of Cups",
+    "subtitle": "Otter / Open",
+    "reading": "Allow a new feeling or connection to have room. Receive before rushing to define it.",
+    "keywords": [
+      "Otter",
+      "open"
+    ],
+    "suit": "Cups",
+    "index": 36,
+    "image": "/images/cosmic/pd36.webp",
+    "thumbnail": "/images/cosmic/pd36-thumb.webp",
+    "shadow": "Notice where feeling has been withheld; begin with one honest admission."
+  },
+  {
+    "slug": "power-animal-divine-two-of-cups",
+    "code": "pd37",
+    "deck": "power-animal-divine",
+    "number": "II",
+    "name": "Two of Cups",
+    "subtitle": "Seahorses / Connect",
+    "reading": "Meet another person with reciprocity. A healthy bond has room for two voices.",
+    "keywords": [
+      "Seahorses",
+      "connect"
+    ],
+    "suit": "Cups",
+    "index": 37,
+    "image": "/images/cosmic/pd37.webp",
+    "thumbnail": "/images/cosmic/pd37-thumb.webp",
+    "shadow": "Name the imbalance kindly and ask for what each person actually needs."
+  },
+  {
+    "slug": "power-animal-divine-three-of-cups",
+    "code": "pd38",
+    "deck": "power-animal-divine",
+    "number": "III",
+    "name": "Three of Cups",
+    "subtitle": "Dolphins / Together",
+    "reading": "Celebrate companionship and let shared joy replenish you.",
+    "keywords": [
+      "Dolphins",
+      "together"
+    ],
+    "suit": "Cups",
+    "index": 38,
+    "image": "/images/cosmic/pd38.webp",
+    "thumbnail": "/images/cosmic/pd38-thumb.webp",
+    "shadow": "Choose company that leaves you more yourself; repair a neglected friendship."
+  },
+  {
+    "slug": "power-animal-divine-four-of-cups",
+    "code": "pd39",
+    "deck": "power-animal-divine",
+    "number": "IV",
+    "name": "Four of Cups",
+    "subtitle": "Cat / Reconsider",
+    "reading": "Give discontent some attention. A quiet opportunity may deserve a second look.",
+    "keywords": [
+      "Cat",
+      "reconsider"
+    ],
+    "suit": "Cups",
+    "index": 39,
+    "image": "/images/cosmic/pd39.webp",
+    "thumbnail": "/images/cosmic/pd39-thumb.webp",
+    "shadow": "Come back to the present and notice a simple invitation you can accept."
+  },
+  {
+    "slug": "power-animal-divine-five-of-cups",
+    "code": "pd40",
+    "deck": "power-animal-divine",
+    "number": "V",
+    "name": "Five of Cups",
+    "subtitle": "Heron / Grieve",
+    "reading": "Acknowledge the loss while noticing what remains available. Both can be true.",
+    "keywords": [
+      "Heron",
+      "grieve"
+    ],
+    "suit": "Cups",
+    "index": 40,
+    "image": "/images/cosmic/pd40.webp",
+    "thumbnail": "/images/cosmic/pd40-thumb.webp",
+    "shadow": "Let support reach you; remembering the good does not erase the grief."
+  },
+  {
+    "slug": "power-animal-divine-six-of-cups",
+    "code": "pd41",
+    "deck": "power-animal-divine",
+    "number": "VI",
+    "name": "Six of Cups",
+    "subtitle": "Seal / Remember",
+    "reading": "Take comfort from a good memory and bring its kindness into today.",
+    "keywords": [
+      "Seal",
+      "remember"
+    ],
+    "suit": "Cups",
+    "index": 41,
+    "image": "/images/cosmic/pd41.webp",
+    "thumbnail": "/images/cosmic/pd41-thumb.webp",
+    "shadow": "Keep the tenderness and release the idealized past. Make one new memory."
+  },
+  {
+    "slug": "power-animal-divine-seven-of-cups",
+    "code": "pd42",
+    "deck": "power-animal-divine",
+    "number": "VII",
+    "name": "Seven of Cups",
+    "subtitle": "Octopus / Choose",
+    "reading": "Explore the options, then select the one you can actually practice.",
+    "keywords": [
+      "Octopus",
+      "choose"
+    ],
+    "suit": "Cups",
+    "index": 42,
+    "image": "/images/cosmic/pd42.webp",
+    "thumbnail": "/images/cosmic/pd42-thumb.webp",
+    "shadow": "Cut through fantasy or overload with a simple priority and a first action."
+  },
+  {
+    "slug": "power-animal-divine-eight-of-cups",
+    "code": "pd43",
+    "deck": "power-animal-divine",
+    "number": "VIII",
+    "name": "Eight of Cups",
+    "subtitle": "Salmon / Depart",
+    "reading": "Leave what no longer nourishes you with care and a clear purpose.",
+    "keywords": [
+      "Salmon",
+      "depart"
+    ],
+    "suit": "Cups",
+    "index": 43,
+    "image": "/images/cosmic/pd43.webp",
+    "thumbnail": "/images/cosmic/pd43-thumb.webp",
+    "shadow": "Review whether staying is a choice or a fear of the unknown."
+  },
+  {
+    "slug": "power-animal-divine-nine-of-cups",
+    "code": "pd44",
+    "deck": "power-animal-divine",
+    "number": "IX",
+    "name": "Nine of Cups",
+    "subtitle": "Frog / Contentment",
+    "reading": "Enjoy what is enough. Gratitude can coexist with further ambition.",
+    "keywords": [
+      "Frog",
+      "contentment"
+    ],
+    "suit": "Cups",
+    "index": 44,
+    "image": "/images/cosmic/pd44.webp",
+    "thumbnail": "/images/cosmic/pd44-thumb.webp",
+    "shadow": "Ask whether the desired reward will meet the deeper need behind it."
+  },
+  {
+    "slug": "power-animal-divine-ten-of-cups",
+    "code": "pd45",
+    "deck": "power-animal-divine",
+    "number": "X",
+    "name": "Ten of Cups",
+    "subtitle": "Penguins / Belong",
+    "reading": "Notice the everyday care that makes belonging possible and return it.",
+    "keywords": [
+      "Penguins",
+      "belong"
+    ],
+    "suit": "Cups",
+    "index": 45,
+    "image": "/images/cosmic/pd45.webp",
+    "thumbnail": "/images/cosmic/pd45-thumb.webp",
+    "shadow": "Choose honest connection over a perfect picture of happiness."
+  },
+  {
+    "slug": "power-animal-divine-page-of-cups",
+    "code": "pd46",
+    "deck": "power-animal-divine",
+    "number": "Page",
+    "name": "Page of Cups",
+    "subtitle": "Clownfish / Sensitivity",
+    "reading": "Receive the surprising feeling or idea with a beginner's openness.",
+    "keywords": [
+      "Clownfish",
+      "sensitivity"
+    ],
+    "suit": "Cups",
+    "index": 46,
+    "image": "/images/cosmic/pd46.webp",
+    "thumbnail": "/images/cosmic/pd46-thumb.webp",
+    "shadow": "Ground a tender feeling in words before interpreting every signal."
+  },
+  {
+    "slug": "power-animal-divine-knight-of-cups",
+    "code": "pd47",
+    "deck": "power-animal-divine",
+    "number": "Knight",
+    "name": "Knight of Cups",
+    "subtitle": "Sea Dragon / Invite",
+    "reading": "Make the heartfelt invitation, creative gesture or sincere offer.",
+    "keywords": [
+      "Sea Dragon",
+      "invite"
+    ],
+    "suit": "Cups",
+    "index": 47,
+    "image": "/images/cosmic/pd47.webp",
+    "thumbnail": "/images/cosmic/pd47-thumb.webp",
+    "shadow": "Check whether the promise has a practical shape as well as a beautiful mood."
+  },
+  {
+    "slug": "power-animal-divine-queen-of-cups",
+    "code": "pd48",
+    "deck": "power-animal-divine",
+    "number": "Queen",
+    "name": "Queen of Cups",
+    "subtitle": "Jellyfish / Empathy",
+    "reading": "Listen deeply while keeping your own emotional boundaries.",
+    "keywords": [
+      "Jellyfish",
+      "empathy"
+    ],
+    "suit": "Cups",
+    "index": 48,
+    "image": "/images/cosmic/pd48.webp",
+    "thumbnail": "/images/cosmic/pd48-thumb.webp",
+    "shadow": "Care does not require absorbing every feeling. Restore your quiet center."
+  },
+  {
+    "slug": "power-animal-divine-king-of-cups",
+    "code": "pd49",
+    "deck": "power-animal-divine",
+    "number": "King",
+    "name": "King of Cups",
+    "subtitle": "Orca / Composure",
+    "reading": "Hold strong feeling with steady judgment. Respond without denying emotion.",
+    "keywords": [
+      "Orca",
+      "composure"
+    ],
+    "suit": "Cups",
+    "index": 49,
+    "image": "/images/cosmic/pd49.webp",
+    "thumbnail": "/images/cosmic/pd49-thumb.webp",
+    "shadow": "Name the feeling beneath the controlled surface before it chooses your response."
+  },
+  {
+    "slug": "power-animal-divine-ace-of-swords",
+    "code": "pd50",
+    "deck": "power-animal-divine",
+    "number": "Ace",
+    "name": "Ace of Swords",
+    "subtitle": "Eagle / Clarity",
+    "reading": "Say the true thing simply. A clear idea can cut through confusion.",
+    "keywords": [
+      "Eagle",
+      "clarity"
+    ],
+    "suit": "Swords",
+    "index": 50,
+    "image": "/images/cosmic/pd50.webp",
+    "thumbnail": "/images/cosmic/pd50-thumb.webp",
+    "shadow": "Refine the question or wording before treating an impression as a conclusion."
+  },
+  {
+    "slug": "power-animal-divine-two-of-swords",
+    "code": "pd51",
+    "deck": "power-animal-divine",
+    "number": "II",
+    "name": "Two of Swords",
+    "subtitle": "Barn Owl / Decide",
+    "reading": "Give both sides a fair look, then choose with the information available.",
+    "keywords": [
+      "Barn Owl",
+      "decide"
+    ],
+    "suit": "Swords",
+    "index": 51,
+    "image": "/images/cosmic/pd51.webp",
+    "thumbnail": "/images/cosmic/pd51-thumb.webp",
+    "shadow": "Remove one avoidable uncertainty instead of waiting for perfect certainty."
+  },
+  {
+    "slug": "power-animal-divine-three-of-swords",
+    "code": "pd52",
+    "deck": "power-animal-divine",
+    "number": "III",
+    "name": "Three of Swords",
+    "subtitle": "Raven / Heartache",
+    "reading": "Tell the truth about the hurt. Clarity and kindness can share the same sentence.",
+    "keywords": [
+      "Raven",
+      "heartache"
+    ],
+    "suit": "Swords",
+    "index": 52,
+    "image": "/images/cosmic/pd52.webp",
+    "thumbnail": "/images/cosmic/pd52-thumb.webp",
+    "shadow": "Let the story soften where it can. Repair begins with naming what still hurts."
+  },
+  {
+    "slug": "power-animal-divine-four-of-swords",
+    "code": "pd53",
+    "deck": "power-animal-divine",
+    "number": "IV",
+    "name": "Four of Swords",
+    "subtitle": "Dormouse / Rest",
+    "reading": "Protect a period of rest and recovery before making the next decision.",
+    "keywords": [
+      "Dormouse",
+      "rest"
+    ],
+    "suit": "Swords",
+    "index": 53,
+    "image": "/images/cosmic/pd53.webp",
+    "thumbnail": "/images/cosmic/pd53-thumb.webp",
+    "shadow": "Return gradually when rest has restored you, or pause if you are still depleted."
+  },
+  {
+    "slug": "power-animal-divine-five-of-swords",
+    "code": "pd54",
+    "deck": "power-animal-divine",
+    "number": "V",
+    "name": "Five of Swords",
+    "subtitle": "Jackal / Consequence",
+    "reading": "Ask what winning this argument would cost. Choose a conflict worth its price.",
+    "keywords": [
+      "Jackal",
+      "consequence"
+    ],
+    "suit": "Swords",
+    "index": 54,
+    "image": "/images/cosmic/pd54.webp",
+    "thumbnail": "/images/cosmic/pd54-thumb.webp",
+    "shadow": "Acknowledge the aftermath and look for a fair way to disengage or repair."
+  },
+  {
+    "slug": "power-animal-divine-six-of-swords",
+    "code": "pd55",
+    "deck": "power-animal-divine",
+    "number": "VI",
+    "name": "Six of Swords",
+    "subtitle": "Albatross / Transition",
+    "reading": "Take the passage toward calmer conditions, even if the change feels bittersweet.",
+    "keywords": [
+      "Albatross",
+      "transition"
+    ],
+    "suit": "Swords",
+    "index": 55,
+    "image": "/images/cosmic/pd55.webp",
+    "thumbnail": "/images/cosmic/pd55-thumb.webp",
+    "shadow": "Notice what keeps returning you to the old shore and address it directly."
+  },
+  {
+    "slug": "power-animal-divine-seven-of-swords",
+    "code": "pd56",
+    "deck": "power-animal-divine",
+    "number": "VII",
+    "name": "Seven of Swords",
+    "subtitle": "Raccoon / Strategy",
+    "reading": "Use discretion and a considered plan while keeping your actions honest.",
+    "keywords": [
+      "Raccoon",
+      "strategy"
+    ],
+    "suit": "Swords",
+    "index": 56,
+    "image": "/images/cosmic/pd56.webp",
+    "thumbnail": "/images/cosmic/pd56-thumb.webp",
+    "shadow": "Review hidden motives or shortcuts. Transparency may solve what cleverness cannot."
+  },
+  {
+    "slug": "power-animal-divine-eight-of-swords",
+    "code": "pd57",
+    "deck": "power-animal-divine",
+    "number": "VIII",
+    "name": "Eight of Swords",
+    "subtitle": "Gazelle / Release",
+    "reading": "Test the belief that keeps you still. There may be more room than you can currently see.",
+    "keywords": [
+      "Gazelle",
+      "release"
+    ],
+    "suit": "Swords",
+    "index": 57,
+    "image": "/images/cosmic/pd57.webp",
+    "thumbnail": "/images/cosmic/pd57-thumb.webp",
+    "shadow": "A restriction is loosening; choose one small step that proves movement is possible."
+  },
+  {
+    "slug": "power-animal-divine-nine-of-swords",
+    "code": "pd58",
+    "deck": "power-animal-divine",
+    "number": "IX",
+    "name": "Nine of Swords",
+    "subtitle": "Bat / Soothe",
+    "reading": "Give the worry a name and seek perspective, rest or practical support.",
+    "keywords": [
+      "Bat",
+      "soothe"
+    ],
+    "suit": "Swords",
+    "index": 58,
+    "image": "/images/cosmic/pd58.webp",
+    "thumbnail": "/images/cosmic/pd58-thumb.webp",
+    "shadow": "A fear may be easing or asking to be shared. Let another perspective enter."
+  },
+  {
+    "slug": "power-animal-divine-ten-of-swords",
+    "code": "pd59",
+    "deck": "power-animal-divine",
+    "number": "X",
+    "name": "Ten of Swords",
+    "subtitle": "Cicada / Ending",
+    "reading": "Accept that this difficult chapter is finished and protect the first steps of recovery.",
+    "keywords": [
+      "Cicada",
+      "ending"
+    ],
+    "suit": "Swords",
+    "index": 59,
+    "image": "/images/cosmic/pd59.webp",
+    "thumbnail": "/images/cosmic/pd59-thumb.webp",
+    "shadow": "Do not mistake a lingering ache for a command to return. Rebuild gradually."
+  },
+  {
+    "slug": "power-animal-divine-page-of-swords",
+    "code": "pd60",
+    "deck": "power-animal-divine",
+    "number": "Page",
+    "name": "Page of Swords",
+    "subtitle": "Magpie / Question",
+    "reading": "Ask useful questions and verify what you hear. Curiosity needs attention to detail.",
+    "keywords": [
+      "Magpie",
+      "question"
+    ],
+    "suit": "Swords",
+    "index": 60,
+    "image": "/images/cosmic/pd60.webp",
+    "thumbnail": "/images/cosmic/pd60-thumb.webp",
+    "shadow": "Slow the rush to speak or conclude; check the source and the wording."
+  },
+  {
+    "slug": "power-animal-divine-knight-of-swords",
+    "code": "pd61",
+    "deck": "power-animal-divine",
+    "number": "Knight",
+    "name": "Knight of Swords",
+    "subtitle": "Kestrel / Act",
+    "reading": "Move decisively on a clear idea while watching the consequences.",
+    "keywords": [
+      "Kestrel",
+      "act"
+    ],
+    "suit": "Swords",
+    "index": 61,
+    "image": "/images/cosmic/pd61.webp",
+    "thumbnail": "/images/cosmic/pd61-thumb.webp",
+    "shadow": "Speed may be outrunning judgment. Confirm that the goal still deserves the force."
+  },
+  {
+    "slug": "power-animal-divine-queen-of-swords",
+    "code": "pd62",
+    "deck": "power-animal-divine",
+    "number": "Queen",
+    "name": "Queen of Swords",
+    "subtitle": "Snow Leopard / Truth",
+    "reading": "Speak directly with compassion. Keep the boundary that makes honesty possible.",
+    "keywords": [
+      "Snow Leopard",
+      "truth"
+    ],
+    "suit": "Swords",
+    "index": 62,
+    "image": "/images/cosmic/pd62.webp",
+    "thumbnail": "/images/cosmic/pd62-thumb.webp",
+    "shadow": "Keep discernment from hardening into contempt. Leave room for new evidence."
+  },
+  {
+    "slug": "power-animal-divine-king-of-swords",
+    "code": "pd63",
+    "deck": "power-animal-divine",
+    "number": "King",
+    "name": "King of Swords",
+    "subtitle": "Osprey / Judgment",
+    "reading": "Use evidence, clear standards and responsible judgment to guide the choice.",
+    "keywords": [
+      "Osprey",
+      "judgment"
+    ],
+    "suit": "Swords",
+    "index": 63,
+    "image": "/images/cosmic/pd63.webp",
+    "thumbnail": "/images/cosmic/pd63-thumb.webp",
+    "shadow": "Review a verdict that has become rigid. Fair authority can admit an error."
+  },
+  {
+    "slug": "power-animal-divine-ace-of-pentacles",
+    "code": "pd64",
+    "deck": "power-animal-divine",
+    "number": "Ace",
+    "name": "Ace of Pentacles",
+    "subtitle": "Hedgehog / Seed",
+    "reading": "Give a practical opportunity time, resources and a first concrete step.",
+    "keywords": [
+      "Hedgehog",
+      "seed"
+    ],
+    "suit": "Pentacles",
+    "index": 64,
+    "image": "/images/cosmic/pd64.webp",
+    "thumbnail": "/images/cosmic/pd64-thumb.webp",
+    "shadow": "Review the basics before committing: time, cost, capacity and the next task."
+  },
+  {
+    "slug": "power-animal-divine-two-of-pentacles",
+    "code": "pd65",
+    "deck": "power-animal-divine",
+    "number": "II",
+    "name": "Two of Pentacles",
+    "subtitle": "Squirrel / Adapt",
+    "reading": "Balance changing demands with a flexible routine and a realistic pace.",
+    "keywords": [
+      "Squirrel",
+      "adapt"
+    ],
+    "suit": "Pentacles",
+    "index": 65,
+    "image": "/images/cosmic/pd65.webp",
+    "thumbnail": "/images/cosmic/pd65-thumb.webp",
+    "shadow": "Simplify the load before juggling faster. Choose what can wait."
+  },
+  {
+    "slug": "power-animal-divine-three-of-pentacles",
+    "code": "pd66",
+    "deck": "power-animal-divine",
+    "number": "III",
+    "name": "Three of Pentacles",
+    "subtitle": "Beavers / Craft",
+    "reading": "Bring complementary skills together. Good work grows through collaboration and feedback.",
+    "keywords": [
+      "Beavers",
+      "craft"
+    ],
+    "suit": "Pentacles",
+    "index": 66,
+    "image": "/images/cosmic/pd66.webp",
+    "thumbnail": "/images/cosmic/pd66-thumb.webp",
+    "shadow": "Clarify the roles and standards before asking the team to work harder."
+  },
+  {
+    "slug": "power-animal-divine-four-of-pentacles",
+    "code": "pd67",
+    "deck": "power-animal-divine",
+    "number": "IV",
+    "name": "Four of Pentacles",
+    "subtitle": "Crab / Security",
+    "reading": "Protect useful resources while leaving room for life to circulate.",
+    "keywords": [
+      "Crab",
+      "security"
+    ],
+    "suit": "Pentacles",
+    "index": 67,
+    "image": "/images/cosmic/pd67.webp",
+    "thumbnail": "/images/cosmic/pd67-thumb.webp",
+    "shadow": "Ask what saving or holding is protecting, and where it has become fear."
+  },
+  {
+    "slug": "power-animal-divine-five-of-pentacles",
+    "code": "pd68",
+    "deck": "power-animal-divine",
+    "number": "V",
+    "name": "Five of Pentacles",
+    "subtitle": "Stray Dog / Support",
+    "reading": "Name the unmet need and look for available practical help. You do not have to face it alone.",
+    "keywords": [
+      "Stray Dog",
+      "support"
+    ],
+    "suit": "Pentacles",
+    "index": 68,
+    "image": "/images/cosmic/pd68.webp",
+    "thumbnail": "/images/cosmic/pd68-thumb.webp",
+    "shadow": "A route back to support is opening. Take one manageable step toward it."
+  },
+  {
+    "slug": "power-animal-divine-six-of-pentacles",
+    "code": "pd69",
+    "deck": "power-animal-divine",
+    "number": "VI",
+    "name": "Six of Pentacles",
+    "subtitle": "Pelican / Exchange",
+    "reading": "Give and receive with dignity. A fair exchange respects both people.",
+    "keywords": [
+      "Pelican",
+      "exchange"
+    ],
+    "suit": "Pentacles",
+    "index": 69,
+    "image": "/images/cosmic/pd69.webp",
+    "thumbnail": "/images/cosmic/pd69-thumb.webp",
+    "shadow": "Review power, obligation or uneven generosity; make the terms clearer."
+  },
+  {
+    "slug": "power-animal-divine-seven-of-pentacles",
+    "code": "pd70",
+    "deck": "power-animal-divine",
+    "number": "VII",
+    "name": "Seven of Pentacles",
+    "subtitle": "Snail / Patience",
+    "reading": "Review the growth and keep tending what deserves the time.",
+    "keywords": [
+      "Snail",
+      "patience"
+    ],
+    "suit": "Pentacles",
+    "index": 70,
+    "image": "/images/cosmic/pd70.webp",
+    "thumbnail": "/images/cosmic/pd70-thumb.webp",
+    "shadow": "Consider whether the effort is still serving the goal before investing more."
+  },
+  {
+    "slug": "power-animal-divine-eight-of-pentacles",
+    "code": "pd71",
+    "deck": "power-animal-divine",
+    "number": "VIII",
+    "name": "Eight of Pentacles",
+    "subtitle": "Spider / Practice",
+    "reading": "Improve through focused repetition and attention to the craft.",
+    "keywords": [
+      "Spider",
+      "practice"
+    ],
+    "suit": "Pentacles",
+    "index": 71,
+    "image": "/images/cosmic/pd71.webp",
+    "thumbnail": "/images/cosmic/pd71-thumb.webp",
+    "shadow": "Choose the skill that matters and return to purposeful practice rather than perfection."
+  },
+  {
+    "slug": "power-animal-divine-nine-of-pentacles",
+    "code": "pd72",
+    "deck": "power-animal-divine",
+    "number": "IX",
+    "name": "Nine of Pentacles",
+    "subtitle": "Butterfly / Independence",
+    "reading": "Enjoy the stability and freedom your patient work has helped create.",
+    "keywords": [
+      "Butterfly",
+      "independence"
+    ],
+    "suit": "Pentacles",
+    "index": 72,
+    "image": "/images/cosmic/pd72.webp",
+    "thumbnail": "/images/cosmic/pd72-thumb.webp",
+    "shadow": "Define enough for yourself. Worth is larger than productivity or display."
+  },
+  {
+    "slug": "power-animal-divine-ten-of-pentacles",
+    "code": "pd73",
+    "deck": "power-animal-divine",
+    "number": "X",
+    "name": "Ten of Pentacles",
+    "subtitle": "Bison / Legacy",
+    "reading": "Build something durable and share the knowledge that helps others keep it alive.",
+    "keywords": [
+      "Bison",
+      "legacy"
+    ],
+    "suit": "Pentacles",
+    "index": 73,
+    "image": "/images/cosmic/pd73.webp",
+    "thumbnail": "/images/cosmic/pd73-thumb.webp",
+    "shadow": "Review inherited expectations or long-term arrangements; keep what truly supports life."
+  },
+  {
+    "slug": "power-animal-divine-page-of-pentacles",
+    "code": "pd74",
+    "deck": "power-animal-divine",
+    "number": "Page",
+    "name": "Page of Pentacles",
+    "subtitle": "Fawn / Study",
+    "reading": "Approach the practical goal as a learner. Begin with one useful skill.",
+    "keywords": [
+      "Fawn",
+      "study"
+    ],
+    "suit": "Pentacles",
+    "index": 74,
+    "image": "/images/cosmic/pd74.webp",
+    "thumbnail": "/images/cosmic/pd74-thumb.webp",
+    "shadow": "Turn the plan into a repeatable task and let progress be modest but real."
+  },
+  {
+    "slug": "power-animal-divine-knight-of-pentacles",
+    "code": "pd75",
+    "deck": "power-animal-divine",
+    "number": "Knight",
+    "name": "Knight of Pentacles",
+    "subtitle": "Draft Horse / Steadiness",
+    "reading": "Keep the promise through consistent care, patient work and realistic planning.",
+    "keywords": [
+      "Draft Horse",
+      "steadiness"
+    ],
+    "suit": "Pentacles",
+    "index": 75,
+    "image": "/images/cosmic/pd75.webp",
+    "thumbnail": "/images/cosmic/pd75-thumb.webp",
+    "shadow": "Restore movement to a routine that has become rigid or stalled."
+  },
+  {
+    "slug": "power-animal-divine-queen-of-pentacles",
+    "code": "pd76",
+    "deck": "power-animal-divine",
+    "number": "Queen",
+    "name": "Queen of Pentacles",
+    "subtitle": "Bear / Care",
+    "reading": "Make comfort practical: food, time, shelter, attention and a workable boundary.",
+    "keywords": [
+      "Bear",
+      "care"
+    ],
+    "suit": "Pentacles",
+    "index": 76,
+    "image": "/images/cosmic/pd76.webp",
+    "thumbnail": "/images/cosmic/pd76-thumb.webp",
+    "shadow": "Include yourself in the care you offer. Sustainable generosity begins with enough."
+  },
+  {
+    "slug": "power-animal-divine-king-of-pentacles",
+    "code": "pd77",
+    "deck": "power-animal-divine",
+    "number": "King",
+    "name": "King of Pentacles",
+    "subtitle": "Gorilla / Stewardship",
+    "reading": "Use resources responsibly and build stability that can support other people.",
+    "keywords": [
+      "Gorilla",
+      "stewardship"
+    ],
+    "suit": "Pentacles",
+    "index": 77,
+    "image": "/images/cosmic/pd77.webp",
+    "thumbnail": "/images/cosmic/pd77-thumb.webp",
+    "shadow": "Ask whether possession or status is crowding out responsible care."
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-fool",
+    "code": "kg00",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "0",
+    "name": "The Fool",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Beginnings / Trust / Adventure",
+    "keywords": [
+      "beginnings",
+      "trust",
+      "adventure"
+    ],
+    "suit": "Major Arcana",
+    "index": 0,
+    "image": "/images/cosmic/kg00.webp",
+    "thumbnail": "/images/cosmic/kg00-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-magician",
+    "code": "kg01",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "I",
+    "name": "The Magician",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Will / Skill / Creation",
+    "keywords": [
+      "will",
+      "skill",
+      "creation"
+    ],
+    "suit": "Major Arcana",
+    "index": 1,
+    "image": "/images/cosmic/kg01.webp",
+    "thumbnail": "/images/cosmic/kg01-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-high-priestess",
+    "code": "kg02",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "II",
+    "name": "The High Priestess",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Intuition / Mystery / Stillness",
+    "keywords": [
+      "intuition",
+      "mystery",
+      "stillness"
+    ],
+    "suit": "Major Arcana",
+    "index": 2,
+    "image": "/images/cosmic/kg02.webp",
+    "thumbnail": "/images/cosmic/kg02-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-empress",
+    "code": "kg03",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "III",
+    "name": "The Empress",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Nurture / Beauty / Abundance",
+    "keywords": [
+      "nurture",
+      "beauty",
+      "abundance"
+    ],
+    "suit": "Major Arcana",
+    "index": 3,
+    "image": "/images/cosmic/kg03.webp",
+    "thumbnail": "/images/cosmic/kg03-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-emperor",
+    "code": "kg04",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IV",
+    "name": "The Emperor",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Structure / Authority / Protection",
+    "keywords": [
+      "structure",
+      "authority",
+      "protection"
+    ],
+    "suit": "Major Arcana",
+    "index": 4,
+    "image": "/images/cosmic/kg04.webp",
+    "thumbnail": "/images/cosmic/kg04-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-hierophant",
+    "code": "kg05",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "V",
+    "name": "The Hierophant",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Tradition / Teaching / Belonging",
+    "keywords": [
+      "tradition",
+      "teaching",
+      "belonging"
+    ],
+    "suit": "Major Arcana",
+    "index": 5,
+    "image": "/images/cosmic/kg05.webp",
+    "thumbnail": "/images/cosmic/kg05-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-lovers",
+    "code": "kg06",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VI",
+    "name": "The Lovers",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Love / Choice / Union",
+    "keywords": [
+      "love",
+      "choice",
+      "union"
+    ],
+    "suit": "Major Arcana",
+    "index": 6,
+    "image": "/images/cosmic/kg06.webp",
+    "thumbnail": "/images/cosmic/kg06-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-chariot",
+    "code": "kg07",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VII",
+    "name": "The Chariot",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Direction / Drive / Victory",
+    "keywords": [
+      "direction",
+      "drive",
+      "victory"
+    ],
+    "suit": "Major Arcana",
+    "index": 7,
+    "image": "/images/cosmic/kg07.webp",
+    "thumbnail": "/images/cosmic/kg07-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-strength",
+    "code": "kg08",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VIII",
+    "name": "Strength",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Courage / Patience / Compassion",
+    "keywords": [
+      "courage",
+      "patience",
+      "compassion"
+    ],
+    "suit": "Major Arcana",
+    "index": 8,
+    "image": "/images/cosmic/kg08.webp",
+    "thumbnail": "/images/cosmic/kg08-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-hermit",
+    "code": "kg09",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IX",
+    "name": "The Hermit",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Solitude / Wisdom / Search",
+    "keywords": [
+      "solitude",
+      "wisdom",
+      "search"
+    ],
+    "suit": "Major Arcana",
+    "index": 9,
+    "image": "/images/cosmic/kg09.webp",
+    "thumbnail": "/images/cosmic/kg09-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-wheel-of-fortune",
+    "code": "kg10",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "X",
+    "name": "Wheel of Fortune",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Cycles / Change / Fortune",
+    "keywords": [
+      "cycles",
+      "change",
+      "fortune"
+    ],
+    "suit": "Major Arcana",
+    "index": 10,
+    "image": "/images/cosmic/kg10.webp",
+    "thumbnail": "/images/cosmic/kg10-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-justice",
+    "code": "kg11",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XI",
+    "name": "Justice",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Balance / Truth / Accountability",
+    "keywords": [
+      "balance",
+      "truth",
+      "accountability"
+    ],
+    "suit": "Major Arcana",
+    "index": 11,
+    "image": "/images/cosmic/kg11.webp",
+    "thumbnail": "/images/cosmic/kg11-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-hanged-man",
+    "code": "kg12",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XII",
+    "name": "The Hanged Man",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Pause / Surrender / Perspective",
+    "keywords": [
+      "pause",
+      "surrender",
+      "perspective"
+    ],
+    "suit": "Major Arcana",
+    "index": 12,
+    "image": "/images/cosmic/kg12.webp",
+    "thumbnail": "/images/cosmic/kg12-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-death",
+    "code": "kg13",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XIII",
+    "name": "Death",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Endings / Renewal / Transformation",
+    "keywords": [
+      "endings",
+      "renewal",
+      "transformation"
+    ],
+    "suit": "Major Arcana",
+    "index": 13,
+    "image": "/images/cosmic/kg13.webp",
+    "thumbnail": "/images/cosmic/kg13-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-temperance",
+    "code": "kg14",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XIV",
+    "name": "Temperance",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Harmony / Patience / Integration",
+    "keywords": [
+      "harmony",
+      "patience",
+      "integration"
+    ],
+    "suit": "Major Arcana",
+    "index": 14,
+    "image": "/images/cosmic/kg14.webp",
+    "thumbnail": "/images/cosmic/kg14-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-devil",
+    "code": "kg15",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XV",
+    "name": "The Devil",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Attachment / Temptation / Shadow",
+    "keywords": [
+      "attachment",
+      "temptation",
+      "shadow"
+    ],
+    "suit": "Major Arcana",
+    "index": 15,
+    "image": "/images/cosmic/kg15.webp",
+    "thumbnail": "/images/cosmic/kg15-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-tower",
+    "code": "kg16",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XVI",
+    "name": "The Tower",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Disruption / Revelation / Release",
+    "keywords": [
+      "disruption",
+      "revelation",
+      "release"
+    ],
+    "suit": "Major Arcana",
+    "index": 16,
+    "image": "/images/cosmic/kg16.webp",
+    "thumbnail": "/images/cosmic/kg16-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-star",
+    "code": "kg17",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XVII",
+    "name": "The Star",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Hope / Healing / Inspiration",
+    "keywords": [
+      "hope",
+      "healing",
+      "inspiration"
+    ],
+    "suit": "Major Arcana",
+    "index": 17,
+    "image": "/images/cosmic/kg17.webp",
+    "thumbnail": "/images/cosmic/kg17-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-moon",
+    "code": "kg18",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XVIII",
+    "name": "The Moon",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Dreams / Instinct / Uncertainty",
+    "keywords": [
+      "dreams",
+      "instinct",
+      "uncertainty"
+    ],
+    "suit": "Major Arcana",
+    "index": 18,
+    "image": "/images/cosmic/kg18.webp",
+    "thumbnail": "/images/cosmic/kg18-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-sun",
+    "code": "kg19",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XIX",
+    "name": "The Sun",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Joy / Vitality / Clarity",
+    "keywords": [
+      "joy",
+      "vitality",
+      "clarity"
+    ],
+    "suit": "Major Arcana",
+    "index": 19,
+    "image": "/images/cosmic/kg19.webp",
+    "thumbnail": "/images/cosmic/kg19-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-judgement",
+    "code": "kg20",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XX",
+    "name": "Judgement",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Awakening / Calling / Renewal",
+    "keywords": [
+      "awakening",
+      "calling",
+      "renewal"
+    ],
+    "suit": "Major Arcana",
+    "index": 20,
+    "image": "/images/cosmic/kg20.webp",
+    "thumbnail": "/images/cosmic/kg20-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-the-world",
+    "code": "kg21",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "XXI",
+    "name": "The World",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Completion / Wholeness / Arrival",
+    "keywords": [
+      "completion",
+      "wholeness",
+      "arrival"
+    ],
+    "suit": "Major Arcana",
+    "index": 21,
+    "image": "/images/cosmic/kg21.webp",
+    "thumbnail": "/images/cosmic/kg21-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ace-of-wands",
+    "code": "kg22",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Ace",
+    "name": "Ace of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Inspiration / Energy / Potential",
+    "keywords": [
+      "inspiration",
+      "energy",
+      "potential"
+    ],
+    "suit": "Wands",
+    "index": 22,
+    "image": "/images/cosmic/kg22.webp",
+    "thumbnail": "/images/cosmic/kg22-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-two-of-wands",
+    "code": "kg23",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "II",
+    "name": "Two of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Vision / Planning / Possibility",
+    "keywords": [
+      "vision",
+      "planning",
+      "possibility"
+    ],
+    "suit": "Wands",
+    "index": 23,
+    "image": "/images/cosmic/kg23.webp",
+    "thumbnail": "/images/cosmic/kg23-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-three-of-wands",
+    "code": "kg24",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "III",
+    "name": "Three of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Expansion / Foresight / Progress",
+    "keywords": [
+      "expansion",
+      "foresight",
+      "progress"
+    ],
+    "suit": "Wands",
+    "index": 24,
+    "image": "/images/cosmic/kg24.webp",
+    "thumbnail": "/images/cosmic/kg24-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-four-of-wands",
+    "code": "kg25",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IV",
+    "name": "Four of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Celebration / Harmony / Home",
+    "keywords": [
+      "celebration",
+      "harmony",
+      "home"
+    ],
+    "suit": "Wands",
+    "index": 25,
+    "image": "/images/cosmic/kg25.webp",
+    "thumbnail": "/images/cosmic/kg25-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-five-of-wands",
+    "code": "kg26",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "V",
+    "name": "Five of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Friction / Competition / Challenge",
+    "keywords": [
+      "friction",
+      "competition",
+      "challenge"
+    ],
+    "suit": "Wands",
+    "index": 26,
+    "image": "/images/cosmic/kg26.webp",
+    "thumbnail": "/images/cosmic/kg26-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-six-of-wands",
+    "code": "kg27",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VI",
+    "name": "Six of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Recognition / Confidence / Victory",
+    "keywords": [
+      "recognition",
+      "confidence",
+      "victory"
+    ],
+    "suit": "Wands",
+    "index": 27,
+    "image": "/images/cosmic/kg27.webp",
+    "thumbnail": "/images/cosmic/kg27-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-seven-of-wands",
+    "code": "kg28",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VII",
+    "name": "Seven of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Resolve / Courage / Boundaries",
+    "keywords": [
+      "resolve",
+      "courage",
+      "boundaries"
+    ],
+    "suit": "Wands",
+    "index": 28,
+    "image": "/images/cosmic/kg28.webp",
+    "thumbnail": "/images/cosmic/kg28-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-eight-of-wands",
+    "code": "kg29",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VIII",
+    "name": "Eight of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Speed / News / Movement",
+    "keywords": [
+      "speed",
+      "news",
+      "movement"
+    ],
+    "suit": "Wands",
+    "index": 29,
+    "image": "/images/cosmic/kg29.webp",
+    "thumbnail": "/images/cosmic/kg29-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-nine-of-wands",
+    "code": "kg30",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IX",
+    "name": "Nine of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Resilience / Caution / Endurance",
+    "keywords": [
+      "resilience",
+      "caution",
+      "endurance"
+    ],
+    "suit": "Wands",
+    "index": 30,
+    "image": "/images/cosmic/kg30.webp",
+    "thumbnail": "/images/cosmic/kg30-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ten-of-wands",
+    "code": "kg31",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "X",
+    "name": "Ten of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Burden / Duty / Release",
+    "keywords": [
+      "burden",
+      "duty",
+      "release"
+    ],
+    "suit": "Wands",
+    "index": 31,
+    "image": "/images/cosmic/kg31.webp",
+    "thumbnail": "/images/cosmic/kg31-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-page-of-wands",
+    "code": "kg32",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Page",
+    "name": "Page of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Curiosity / Spark / Discovery",
+    "keywords": [
+      "curiosity",
+      "spark",
+      "discovery"
+    ],
+    "suit": "Wands",
+    "index": 32,
+    "image": "/images/cosmic/kg32.webp",
+    "thumbnail": "/images/cosmic/kg32-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-knight-of-wands",
+    "code": "kg33",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Knight",
+    "name": "Knight of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Passion / Action / Adventure",
+    "keywords": [
+      "passion",
+      "action",
+      "adventure"
+    ],
+    "suit": "Wands",
+    "index": 33,
+    "image": "/images/cosmic/kg33.webp",
+    "thumbnail": "/images/cosmic/kg33-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-queen-of-wands",
+    "code": "kg34",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Queen",
+    "name": "Queen of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Confidence / Warmth / Independence",
+    "keywords": [
+      "confidence",
+      "warmth",
+      "independence"
+    ],
+    "suit": "Wands",
+    "index": 34,
+    "image": "/images/cosmic/kg34.webp",
+    "thumbnail": "/images/cosmic/kg34-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-king-of-wands",
+    "code": "kg35",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "King",
+    "name": "King of Wands",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Leadership / Vision / Initiative",
+    "keywords": [
+      "leadership",
+      "vision",
+      "initiative"
+    ],
+    "suit": "Wands",
+    "index": 35,
+    "image": "/images/cosmic/kg35.webp",
+    "thumbnail": "/images/cosmic/kg35-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ace-of-cups",
+    "code": "kg36",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Ace",
+    "name": "Ace of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Love / Openness / Renewal",
+    "keywords": [
+      "love",
+      "openness",
+      "renewal"
+    ],
+    "suit": "Cups",
+    "index": 36,
+    "image": "/images/cosmic/kg36.webp",
+    "thumbnail": "/images/cosmic/kg36-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-two-of-cups",
+    "code": "kg37",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "II",
+    "name": "Two of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Union / Trust / Partnership",
+    "keywords": [
+      "union",
+      "trust",
+      "partnership"
+    ],
+    "suit": "Cups",
+    "index": 37,
+    "image": "/images/cosmic/kg37.webp",
+    "thumbnail": "/images/cosmic/kg37-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-three-of-cups",
+    "code": "kg38",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "III",
+    "name": "Three of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Friendship / Celebration / Community",
+    "keywords": [
+      "friendship",
+      "celebration",
+      "community"
+    ],
+    "suit": "Cups",
+    "index": 38,
+    "image": "/images/cosmic/kg38.webp",
+    "thumbnail": "/images/cosmic/kg38-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-four-of-cups",
+    "code": "kg39",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IV",
+    "name": "Four of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Reflection / Apathy / Reconsideration",
+    "keywords": [
+      "reflection",
+      "apathy",
+      "reconsideration"
+    ],
+    "suit": "Cups",
+    "index": 39,
+    "image": "/images/cosmic/kg39.webp",
+    "thumbnail": "/images/cosmic/kg39-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-five-of-cups",
+    "code": "kg40",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "V",
+    "name": "Five of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Loss / Grief / Perspective",
+    "keywords": [
+      "loss",
+      "grief",
+      "perspective"
+    ],
+    "suit": "Cups",
+    "index": 40,
+    "image": "/images/cosmic/kg40.webp",
+    "thumbnail": "/images/cosmic/kg40-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-six-of-cups",
+    "code": "kg41",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VI",
+    "name": "Six of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Memory / Kindness / Innocence",
+    "keywords": [
+      "memory",
+      "kindness",
+      "innocence"
+    ],
+    "suit": "Cups",
+    "index": 41,
+    "image": "/images/cosmic/kg41.webp",
+    "thumbnail": "/images/cosmic/kg41-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-seven-of-cups",
+    "code": "kg42",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VII",
+    "name": "Seven of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Choices / Fantasy / Discernment",
+    "keywords": [
+      "choices",
+      "fantasy",
+      "discernment"
+    ],
+    "suit": "Cups",
+    "index": 42,
+    "image": "/images/cosmic/kg42.webp",
+    "thumbnail": "/images/cosmic/kg42-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-eight-of-cups",
+    "code": "kg43",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VIII",
+    "name": "Eight of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Departure / Search / Growth",
+    "keywords": [
+      "departure",
+      "search",
+      "growth"
+    ],
+    "suit": "Cups",
+    "index": 43,
+    "image": "/images/cosmic/kg43.webp",
+    "thumbnail": "/images/cosmic/kg43-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-nine-of-cups",
+    "code": "kg44",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IX",
+    "name": "Nine of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Satisfaction / Gratitude / Fulfilment",
+    "keywords": [
+      "satisfaction",
+      "gratitude",
+      "fulfilment"
+    ],
+    "suit": "Cups",
+    "index": 44,
+    "image": "/images/cosmic/kg44.webp",
+    "thumbnail": "/images/cosmic/kg44-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ten-of-cups",
+    "code": "kg45",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "X",
+    "name": "Ten of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Harmony / Belonging / Joy",
+    "keywords": [
+      "harmony",
+      "belonging",
+      "joy"
+    ],
+    "suit": "Cups",
+    "index": 45,
+    "image": "/images/cosmic/kg45.webp",
+    "thumbnail": "/images/cosmic/kg45-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-page-of-cups",
+    "code": "kg46",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Page",
+    "name": "Page of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Wonder / Feeling / Imagination",
+    "keywords": [
+      "wonder",
+      "feeling",
+      "imagination"
+    ],
+    "suit": "Cups",
+    "index": 46,
+    "image": "/images/cosmic/kg46.webp",
+    "thumbnail": "/images/cosmic/kg46-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-knight-of-cups",
+    "code": "kg47",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Knight",
+    "name": "Knight of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Romance / Idealism / Offering",
+    "keywords": [
+      "romance",
+      "idealism",
+      "offering"
+    ],
+    "suit": "Cups",
+    "index": 47,
+    "image": "/images/cosmic/kg47.webp",
+    "thumbnail": "/images/cosmic/kg47-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-queen-of-cups",
+    "code": "kg48",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Queen",
+    "name": "Queen of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Empathy / Intuition / Care",
+    "keywords": [
+      "empathy",
+      "intuition",
+      "care"
+    ],
+    "suit": "Cups",
+    "index": 48,
+    "image": "/images/cosmic/kg48.webp",
+    "thumbnail": "/images/cosmic/kg48-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-king-of-cups",
+    "code": "kg49",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "King",
+    "name": "King of Cups",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Composure / Wisdom / Diplomacy",
+    "keywords": [
+      "composure",
+      "wisdom",
+      "diplomacy"
+    ],
+    "suit": "Cups",
+    "index": 49,
+    "image": "/images/cosmic/kg49.webp",
+    "thumbnail": "/images/cosmic/kg49-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ace-of-swords",
+    "code": "kg50",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Ace",
+    "name": "Ace of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Clarity / Truth / Breakthrough",
+    "keywords": [
+      "clarity",
+      "truth",
+      "breakthrough"
+    ],
+    "suit": "Swords",
+    "index": 50,
+    "image": "/images/cosmic/kg50.webp",
+    "thumbnail": "/images/cosmic/kg50-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-two-of-swords",
+    "code": "kg51",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "II",
+    "name": "Two of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Indecision / Balance / Pause",
+    "keywords": [
+      "indecision",
+      "balance",
+      "pause"
+    ],
+    "suit": "Swords",
+    "index": 51,
+    "image": "/images/cosmic/kg51.webp",
+    "thumbnail": "/images/cosmic/kg51-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-three-of-swords",
+    "code": "kg52",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "III",
+    "name": "Three of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Heartache / Truth / Healing",
+    "keywords": [
+      "heartache",
+      "truth",
+      "healing"
+    ],
+    "suit": "Swords",
+    "index": 52,
+    "image": "/images/cosmic/kg52.webp",
+    "thumbnail": "/images/cosmic/kg52-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-four-of-swords",
+    "code": "kg53",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IV",
+    "name": "Four of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Rest / Recovery / Retreat",
+    "keywords": [
+      "rest",
+      "recovery",
+      "retreat"
+    ],
+    "suit": "Swords",
+    "index": 53,
+    "image": "/images/cosmic/kg53.webp",
+    "thumbnail": "/images/cosmic/kg53-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-five-of-swords",
+    "code": "kg54",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "V",
+    "name": "Five of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Conflict / Cost / Reflection",
+    "keywords": [
+      "conflict",
+      "cost",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 54,
+    "image": "/images/cosmic/kg54.webp",
+    "thumbnail": "/images/cosmic/kg54-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-six-of-swords",
+    "code": "kg55",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VI",
+    "name": "Six of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Transition / Passage / Recovery",
+    "keywords": [
+      "transition",
+      "passage",
+      "recovery"
+    ],
+    "suit": "Swords",
+    "index": 55,
+    "image": "/images/cosmic/kg55.webp",
+    "thumbnail": "/images/cosmic/kg55-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-seven-of-swords",
+    "code": "kg56",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VII",
+    "name": "Seven of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Strategy / Secrecy / Caution",
+    "keywords": [
+      "strategy",
+      "secrecy",
+      "caution"
+    ],
+    "suit": "Swords",
+    "index": 56,
+    "image": "/images/cosmic/kg56.webp",
+    "thumbnail": "/images/cosmic/kg56-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-eight-of-swords",
+    "code": "kg57",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VIII",
+    "name": "Eight of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Restriction / Doubt / Perspective",
+    "keywords": [
+      "restriction",
+      "doubt",
+      "perspective"
+    ],
+    "suit": "Swords",
+    "index": 57,
+    "image": "/images/cosmic/kg57.webp",
+    "thumbnail": "/images/cosmic/kg57-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-nine-of-swords",
+    "code": "kg58",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IX",
+    "name": "Nine of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Anxiety / Worry / Support",
+    "keywords": [
+      "anxiety",
+      "worry",
+      "support"
+    ],
+    "suit": "Swords",
+    "index": 58,
+    "image": "/images/cosmic/kg58.webp",
+    "thumbnail": "/images/cosmic/kg58-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ten-of-swords",
+    "code": "kg59",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "X",
+    "name": "Ten of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Endings / Acceptance / Dawn",
+    "keywords": [
+      "endings",
+      "acceptance",
+      "dawn"
+    ],
+    "suit": "Swords",
+    "index": 59,
+    "image": "/images/cosmic/kg59.webp",
+    "thumbnail": "/images/cosmic/kg59-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-page-of-swords",
+    "code": "kg60",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Page",
+    "name": "Page of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Questions / Alertness / Curiosity",
+    "keywords": [
+      "questions",
+      "alertness",
+      "curiosity"
+    ],
+    "suit": "Swords",
+    "index": 60,
+    "image": "/images/cosmic/kg60.webp",
+    "thumbnail": "/images/cosmic/kg60-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-knight-of-swords",
+    "code": "kg61",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Knight",
+    "name": "Knight of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Ambition / Speed / Resolve",
+    "keywords": [
+      "ambition",
+      "speed",
+      "resolve"
+    ],
+    "suit": "Swords",
+    "index": 61,
+    "image": "/images/cosmic/kg61.webp",
+    "thumbnail": "/images/cosmic/kg61-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-queen-of-swords",
+    "code": "kg62",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Queen",
+    "name": "Queen of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Discernment / Honesty / Independence",
+    "keywords": [
+      "discernment",
+      "honesty",
+      "independence"
+    ],
+    "suit": "Swords",
+    "index": 62,
+    "image": "/images/cosmic/kg62.webp",
+    "thumbnail": "/images/cosmic/kg62-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-king-of-swords",
+    "code": "kg63",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "King",
+    "name": "King of Swords",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Logic / Ethics / Authority",
+    "keywords": [
+      "logic",
+      "ethics",
+      "authority"
+    ],
+    "suit": "Swords",
+    "index": 63,
+    "image": "/images/cosmic/kg63.webp",
+    "thumbnail": "/images/cosmic/kg63-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ace-of-pentacles",
+    "code": "kg64",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Ace",
+    "name": "Ace of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Opportunity / Grounding / Growth",
+    "keywords": [
+      "opportunity",
+      "grounding",
+      "growth"
+    ],
+    "suit": "Pentacles",
+    "index": 64,
+    "image": "/images/cosmic/kg64.webp",
+    "thumbnail": "/images/cosmic/kg64-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-two-of-pentacles",
+    "code": "kg65",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "II",
+    "name": "Two of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Balance / Adaptation / Rhythm",
+    "keywords": [
+      "balance",
+      "adaptation",
+      "rhythm"
+    ],
+    "suit": "Pentacles",
+    "index": 65,
+    "image": "/images/cosmic/kg65.webp",
+    "thumbnail": "/images/cosmic/kg65-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-three-of-pentacles",
+    "code": "kg66",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "III",
+    "name": "Three of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Craft / Teamwork / Learning",
+    "keywords": [
+      "craft",
+      "teamwork",
+      "learning"
+    ],
+    "suit": "Pentacles",
+    "index": 66,
+    "image": "/images/cosmic/kg66.webp",
+    "thumbnail": "/images/cosmic/kg66-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-four-of-pentacles",
+    "code": "kg67",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IV",
+    "name": "Four of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Security / Control / Boundaries",
+    "keywords": [
+      "security",
+      "control",
+      "boundaries"
+    ],
+    "suit": "Pentacles",
+    "index": 67,
+    "image": "/images/cosmic/kg67.webp",
+    "thumbnail": "/images/cosmic/kg67-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-five-of-pentacles",
+    "code": "kg68",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "V",
+    "name": "Five of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Hardship / Need / Assistance",
+    "keywords": [
+      "hardship",
+      "need",
+      "assistance"
+    ],
+    "suit": "Pentacles",
+    "index": 68,
+    "image": "/images/cosmic/kg68.webp",
+    "thumbnail": "/images/cosmic/kg68-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-six-of-pentacles",
+    "code": "kg69",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VI",
+    "name": "Six of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Generosity / Exchange / Balance",
+    "keywords": [
+      "generosity",
+      "exchange",
+      "balance"
+    ],
+    "suit": "Pentacles",
+    "index": 69,
+    "image": "/images/cosmic/kg69.webp",
+    "thumbnail": "/images/cosmic/kg69-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-seven-of-pentacles",
+    "code": "kg70",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VII",
+    "name": "Seven of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Patience / Investment / Assessment",
+    "keywords": [
+      "patience",
+      "investment",
+      "assessment"
+    ],
+    "suit": "Pentacles",
+    "index": 70,
+    "image": "/images/cosmic/kg70.webp",
+    "thumbnail": "/images/cosmic/kg70-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-eight-of-pentacles",
+    "code": "kg71",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "VIII",
+    "name": "Eight of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Practice / Skill / Dedication",
+    "keywords": [
+      "practice",
+      "skill",
+      "dedication"
+    ],
+    "suit": "Pentacles",
+    "index": 71,
+    "image": "/images/cosmic/kg71.webp",
+    "thumbnail": "/images/cosmic/kg71-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-nine-of-pentacles",
+    "code": "kg72",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "IX",
+    "name": "Nine of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Independence / Refinement / Reward",
+    "keywords": [
+      "independence",
+      "refinement",
+      "reward"
+    ],
+    "suit": "Pentacles",
+    "index": 72,
+    "image": "/images/cosmic/kg72.webp",
+    "thumbnail": "/images/cosmic/kg72-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-ten-of-pentacles",
+    "code": "kg73",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "X",
+    "name": "Ten of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Legacy / Family / Continuity",
+    "keywords": [
+      "legacy",
+      "family",
+      "continuity"
+    ],
+    "suit": "Pentacles",
+    "index": 73,
+    "image": "/images/cosmic/kg73.webp",
+    "thumbnail": "/images/cosmic/kg73-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-page-of-pentacles",
+    "code": "kg74",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Page",
+    "name": "Page of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Study / Opportunity / Commitment",
+    "keywords": [
+      "study",
+      "opportunity",
+      "commitment"
+    ],
+    "suit": "Pentacles",
+    "index": 74,
+    "image": "/images/cosmic/kg74.webp",
+    "thumbnail": "/images/cosmic/kg74-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-knight-of-pentacles",
+    "code": "kg75",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Knight",
+    "name": "Knight of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Reliability / Effort / Patience",
+    "keywords": [
+      "reliability",
+      "effort",
+      "patience"
+    ],
+    "suit": "Pentacles",
+    "index": 75,
+    "image": "/images/cosmic/kg75.webp",
+    "thumbnail": "/images/cosmic/kg75-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-queen-of-pentacles",
+    "code": "kg76",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "Queen",
+    "name": "Queen of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Care / Comfort / Resourcefulness",
+    "keywords": [
+      "care",
+      "comfort",
+      "resourcefulness"
+    ],
+    "suit": "Pentacles",
+    "index": 76,
+    "image": "/images/cosmic/kg76.webp",
+    "thumbnail": "/images/cosmic/kg76-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "kukeri-cosmic-guardians-king-of-pentacles",
+    "code": "kg77",
+    "deck": "kukeri-cosmic-guardians",
+    "number": "King",
+    "name": "King of Pentacles",
+    "subtitle": "Cosmic Guardians",
+    "reading": "Stability / Stewardship / Success",
+    "keywords": [
+      "stability",
+      "stewardship",
+      "success"
+    ],
+    "suit": "Pentacles",
+    "index": 77,
+    "image": "/images/cosmic/kg77.webp",
+    "thumbnail": "/images/cosmic/kg77-thumb.webp",
+    "full": "Notice what draws your eye in the guardian’s world. Which of these themes feels closest to your question today?"
+  },
+  {
+    "slug": "angels-of-the-aether-the-fool",
+    "code": "aa00",
+    "deck": "angels-of-the-aether",
+    "number": "0",
+    "name": "The Fool",
+    "subtitle": "The First Flight",
+    "reading": "Trust, freedom, beginnings.",
+    "keywords": [
+      "trust",
+      "freedom",
+      "beginnings"
+    ],
+    "suit": "Major Arcana",
+    "index": 0,
+    "image": "/images/cosmic/aa00.webp",
+    "thumbnail": "/images/cosmic/aa00-thumb.webp",
+    "shadow": "Carelessness, hesitation."
+  },
+  {
+    "slug": "angels-of-the-aether-the-magician",
+    "code": "aa01",
+    "deck": "angels-of-the-aether",
+    "number": "I",
+    "name": "The Magician",
+    "subtitle": "The Weaver of Light",
+    "reading": "Skill, intention, creation.",
+    "keywords": [
+      "skill",
+      "intention",
+      "creation"
+    ],
+    "suit": "Major Arcana",
+    "index": 1,
+    "image": "/images/cosmic/aa01.webp",
+    "thumbnail": "/images/cosmic/aa01-thumb.webp",
+    "shadow": "Scattered focus, manipulation."
+  },
+  {
+    "slug": "angels-of-the-aether-the-high-priestess",
+    "code": "aa02",
+    "deck": "angels-of-the-aether",
+    "number": "II",
+    "name": "The High Priestess",
+    "subtitle": "The Keeper of Silence",
+    "reading": "Intuition, mystery, inner knowledge.",
+    "keywords": [
+      "intuition",
+      "mystery",
+      "inner knowledge"
+    ],
+    "suit": "Major Arcana",
+    "index": 2,
+    "image": "/images/cosmic/aa02.webp",
+    "thumbnail": "/images/cosmic/aa02-thumb.webp",
+    "shadow": "Secrecy, disconnection."
+  },
+  {
+    "slug": "angels-of-the-aether-the-empress",
+    "code": "aa03",
+    "deck": "angels-of-the-aether",
+    "number": "III",
+    "name": "The Empress",
+    "subtitle": "The Garden of Becoming",
+    "reading": "Care, creativity, abundance.",
+    "keywords": [
+      "care",
+      "creativity",
+      "abundance"
+    ],
+    "suit": "Major Arcana",
+    "index": 3,
+    "image": "/images/cosmic/aa03.webp",
+    "thumbnail": "/images/cosmic/aa03-thumb.webp",
+    "shadow": "Neglect, creative drought."
+  },
+  {
+    "slug": "angels-of-the-aether-the-emperor",
+    "code": "aa04",
+    "deck": "angels-of-the-aether",
+    "number": "IV",
+    "name": "The Emperor",
+    "subtitle": "The Architect of Order",
+    "reading": "Structure, stability, leadership.",
+    "keywords": [
+      "structure",
+      "stability",
+      "leadership"
+    ],
+    "suit": "Major Arcana",
+    "index": 4,
+    "image": "/images/cosmic/aa04.webp",
+    "thumbnail": "/images/cosmic/aa04-thumb.webp",
+    "shadow": "Rigidity, control."
+  },
+  {
+    "slug": "angels-of-the-aether-the-hierophant",
+    "code": "aa05",
+    "deck": "angels-of-the-aether",
+    "number": "V",
+    "name": "The Hierophant",
+    "subtitle": "The Keeper of the Covenant",
+    "reading": "Tradition, learning, shared values.",
+    "keywords": [
+      "tradition",
+      "learning",
+      "shared values"
+    ],
+    "suit": "Major Arcana",
+    "index": 5,
+    "image": "/images/cosmic/aa05.webp",
+    "thumbnail": "/images/cosmic/aa05-thumb.webp",
+    "shadow": "Dogma, questioning convention."
+  },
+  {
+    "slug": "angels-of-the-aether-the-lovers",
+    "code": "aa06",
+    "deck": "angels-of-the-aether",
+    "number": "VI",
+    "name": "The Lovers",
+    "subtitle": "The Shared Constellation",
+    "reading": "Connection, choice, alignment.",
+    "keywords": [
+      "connection",
+      "choice",
+      "alignment"
+    ],
+    "suit": "Major Arcana",
+    "index": 6,
+    "image": "/images/cosmic/aa06.webp",
+    "thumbnail": "/images/cosmic/aa06-thumb.webp",
+    "shadow": "Discord, divided values."
+  },
+  {
+    "slug": "angels-of-the-aether-the-chariot",
+    "code": "aa07",
+    "deck": "angels-of-the-aether",
+    "number": "VII",
+    "name": "The Chariot",
+    "subtitle": "The Orbit of Will",
+    "reading": "Direction, resolve, momentum.",
+    "keywords": [
+      "direction",
+      "resolve",
+      "momentum"
+    ],
+    "suit": "Major Arcana",
+    "index": 7,
+    "image": "/images/cosmic/aa07.webp",
+    "thumbnail": "/images/cosmic/aa07-thumb.webp",
+    "shadow": "Drift, force without purpose."
+  },
+  {
+    "slug": "angels-of-the-aether-strength",
+    "code": "aa08",
+    "deck": "angels-of-the-aether",
+    "number": "VIII",
+    "name": "Strength",
+    "subtitle": "The Gentle Fire",
+    "reading": "Courage, patience, compassion.",
+    "keywords": [
+      "courage",
+      "patience",
+      "compassion"
+    ],
+    "suit": "Major Arcana",
+    "index": 8,
+    "image": "/images/cosmic/aa08.webp",
+    "thumbnail": "/images/cosmic/aa08-thumb.webp",
+    "shadow": "Self-doubt, harshness."
+  },
+  {
+    "slug": "angels-of-the-aether-the-hermit",
+    "code": "aa09",
+    "deck": "angels-of-the-aether",
+    "number": "IX",
+    "name": "The Hermit",
+    "subtitle": "The Light Within",
+    "reading": "Reflection, solitude, discernment.",
+    "keywords": [
+      "reflection",
+      "solitude",
+      "discernment"
+    ],
+    "suit": "Major Arcana",
+    "index": 9,
+    "image": "/images/cosmic/aa09.webp",
+    "thumbnail": "/images/cosmic/aa09-thumb.webp",
+    "shadow": "Isolation, avoidance."
+  },
+  {
+    "slug": "angels-of-the-aether-wheel-of-fortune",
+    "code": "aa10",
+    "deck": "angels-of-the-aether",
+    "number": "X",
+    "name": "Wheel of Fortune",
+    "subtitle": "The Turning Heavens",
+    "reading": "Cycles, change, opportunity.",
+    "keywords": [
+      "cycles",
+      "change",
+      "opportunity"
+    ],
+    "suit": "Major Arcana",
+    "index": 10,
+    "image": "/images/cosmic/aa10.webp",
+    "thumbnail": "/images/cosmic/aa10-thumb.webp",
+    "shadow": "Resistance, repeated patterns."
+  },
+  {
+    "slug": "angels-of-the-aether-justice",
+    "code": "aa11",
+    "deck": "angels-of-the-aether",
+    "number": "XI",
+    "name": "Justice",
+    "subtitle": "The Measure of Light",
+    "reading": "Fairness, truth, accountability.",
+    "keywords": [
+      "fairness",
+      "truth",
+      "accountability"
+    ],
+    "suit": "Major Arcana",
+    "index": 11,
+    "image": "/images/cosmic/aa11.webp",
+    "thumbnail": "/images/cosmic/aa11-thumb.webp",
+    "shadow": "Bias, avoided responsibility."
+  },
+  {
+    "slug": "angels-of-the-aether-the-hanged-man",
+    "code": "aa12",
+    "deck": "angels-of-the-aether",
+    "number": "XII",
+    "name": "The Hanged Man",
+    "subtitle": "The Reversed Sky",
+    "reading": "Pause, surrender, new perspective.",
+    "keywords": [
+      "pause",
+      "surrender",
+      "new perspective"
+    ],
+    "suit": "Major Arcana",
+    "index": 12,
+    "image": "/images/cosmic/aa12.webp",
+    "thumbnail": "/images/cosmic/aa12-thumb.webp",
+    "shadow": "Stagnation, needless sacrifice."
+  },
+  {
+    "slug": "angels-of-the-aether-death",
+    "code": "aa13",
+    "deck": "angels-of-the-aether",
+    "number": "XIII",
+    "name": "Death",
+    "subtitle": "The Angel of Renewal",
+    "reading": "Transformation, endings, renewal.",
+    "keywords": [
+      "transformation",
+      "endings",
+      "renewal"
+    ],
+    "suit": "Major Arcana",
+    "index": 13,
+    "image": "/images/cosmic/aa13.webp",
+    "thumbnail": "/images/cosmic/aa13-thumb.webp",
+    "shadow": "Fear of change, clinging."
+  },
+  {
+    "slug": "angels-of-the-aether-temperance",
+    "code": "aa14",
+    "deck": "angels-of-the-aether",
+    "number": "XIV",
+    "name": "Temperance",
+    "subtitle": "The Celestial Alchemist",
+    "reading": "Balance, integration, moderation.",
+    "keywords": [
+      "balance",
+      "integration",
+      "moderation"
+    ],
+    "suit": "Major Arcana",
+    "index": 14,
+    "image": "/images/cosmic/aa14.webp",
+    "thumbnail": "/images/cosmic/aa14-thumb.webp",
+    "shadow": "Imbalance, impatience."
+  },
+  {
+    "slug": "angels-of-the-aether-the-devil",
+    "code": "aa15",
+    "deck": "angels-of-the-aether",
+    "number": "XV",
+    "name": "The Devil",
+    "subtitle": "The Beautiful Cage",
+    "reading": "Attachment, temptation, shadow.",
+    "keywords": [
+      "attachment",
+      "temptation",
+      "shadow"
+    ],
+    "suit": "Major Arcana",
+    "index": 15,
+    "image": "/images/cosmic/aa15.webp",
+    "thumbnail": "/images/cosmic/aa15-thumb.webp",
+    "shadow": "Release, restored agency."
+  },
+  {
+    "slug": "angels-of-the-aether-the-tower",
+    "code": "aa16",
+    "deck": "angels-of-the-aether",
+    "number": "XVI",
+    "name": "The Tower",
+    "subtitle": "The Broken Spire",
+    "reading": "Disruption, revelation, release.",
+    "keywords": [
+      "disruption",
+      "revelation",
+      "release"
+    ],
+    "suit": "Major Arcana",
+    "index": 16,
+    "image": "/images/cosmic/aa16.webp",
+    "thumbnail": "/images/cosmic/aa16-thumb.webp",
+    "shadow": "Delayed reckoning, fear of upheaval."
+  },
+  {
+    "slug": "angels-of-the-aether-the-star",
+    "code": "aa17",
+    "deck": "angels-of-the-aether",
+    "number": "XVII",
+    "name": "The Star",
+    "subtitle": "The Well of Hope",
+    "reading": "Hope, healing, renewal.",
+    "keywords": [
+      "hope",
+      "healing",
+      "renewal"
+    ],
+    "suit": "Major Arcana",
+    "index": 17,
+    "image": "/images/cosmic/aa17.webp",
+    "thumbnail": "/images/cosmic/aa17-thumb.webp",
+    "shadow": "Discouragement, lost faith."
+  },
+  {
+    "slug": "angels-of-the-aether-the-moon",
+    "code": "aa18",
+    "deck": "angels-of-the-aether",
+    "number": "XVIII",
+    "name": "The Moon",
+    "subtitle": "The Dream Passage",
+    "reading": "Dreams, intuition, uncertainty.",
+    "keywords": [
+      "dreams",
+      "intuition",
+      "uncertainty"
+    ],
+    "suit": "Major Arcana",
+    "index": 18,
+    "image": "/images/cosmic/aa18.webp",
+    "thumbnail": "/images/cosmic/aa18-thumb.webp",
+    "shadow": "Confusion lifting, unspoken fear."
+  },
+  {
+    "slug": "angels-of-the-aether-the-sun",
+    "code": "aa19",
+    "deck": "angels-of-the-aether",
+    "number": "XIX",
+    "name": "The Sun",
+    "subtitle": "The Joy of Radiance",
+    "reading": "Joy, vitality, clarity.",
+    "keywords": [
+      "joy",
+      "vitality",
+      "clarity"
+    ],
+    "suit": "Major Arcana",
+    "index": 19,
+    "image": "/images/cosmic/aa19.webp",
+    "thumbnail": "/images/cosmic/aa19-thumb.webp",
+    "shadow": "Dimmed joy, delayed clarity."
+  },
+  {
+    "slug": "angels-of-the-aether-judgement",
+    "code": "aa20",
+    "deck": "angels-of-the-aether",
+    "number": "XX",
+    "name": "Judgement",
+    "subtitle": "The Great Awakening",
+    "reading": "Renewal, calling, honest review.",
+    "keywords": [
+      "renewal",
+      "calling",
+      "honest review"
+    ],
+    "suit": "Major Arcana",
+    "index": 20,
+    "image": "/images/cosmic/aa20.webp",
+    "thumbnail": "/images/cosmic/aa20-thumb.webp",
+    "shadow": "Avoided reflection, self-judgment."
+  },
+  {
+    "slug": "angels-of-the-aether-the-world",
+    "code": "aa21",
+    "deck": "angels-of-the-aether",
+    "number": "XXI",
+    "name": "The World",
+    "subtitle": "The Infinite Embrace",
+    "reading": "Completion, wholeness, fulfillment.",
+    "keywords": [
+      "completion",
+      "wholeness",
+      "fulfillment"
+    ],
+    "suit": "Major Arcana",
+    "index": 21,
+    "image": "/images/cosmic/aa21.webp",
+    "thumbnail": "/images/cosmic/aa21-thumb.webp",
+    "shadow": "Unfinished work, delayed closure."
+  },
+  {
+    "slug": "angels-of-the-aether-ace-of-wands",
+    "code": "aa22",
+    "deck": "angels-of-the-aether",
+    "number": "Ace",
+    "name": "Ace of Wands",
+    "subtitle": "The First Spark",
+    "reading": "Inspiration, energy, possibility.",
+    "keywords": [
+      "inspiration",
+      "energy",
+      "possibility"
+    ],
+    "suit": "Wands",
+    "index": 22,
+    "image": "/images/cosmic/aa22.webp",
+    "thumbnail": "/images/cosmic/aa22-thumb.webp",
+    "shadow": "Delay, low motivation."
+  },
+  {
+    "slug": "angels-of-the-aether-two-of-wands",
+    "code": "aa23",
+    "deck": "angels-of-the-aether",
+    "number": "II",
+    "name": "Two of Wands",
+    "subtitle": "The Chosen Horizon",
+    "reading": "Planning, vision, decisions.",
+    "keywords": [
+      "planning",
+      "vision",
+      "decisions"
+    ],
+    "suit": "Wands",
+    "index": 23,
+    "image": "/images/cosmic/aa23.webp",
+    "thumbnail": "/images/cosmic/aa23-thumb.webp",
+    "shadow": "Indecision, narrow horizons."
+  },
+  {
+    "slug": "angels-of-the-aether-three-of-wands",
+    "code": "aa24",
+    "deck": "angels-of-the-aether",
+    "number": "III",
+    "name": "Three of Wands",
+    "subtitle": "The Waiting Horizon",
+    "reading": "Foresight, expansion, progress.",
+    "keywords": [
+      "foresight",
+      "expansion",
+      "progress"
+    ],
+    "suit": "Wands",
+    "index": 24,
+    "image": "/images/cosmic/aa24.webp",
+    "thumbnail": "/images/cosmic/aa24-thumb.webp",
+    "shadow": "Delay, limited outlook."
+  },
+  {
+    "slug": "angels-of-the-aether-four-of-wands",
+    "code": "aa25",
+    "deck": "angels-of-the-aether",
+    "number": "IV",
+    "name": "Four of Wands",
+    "subtitle": "The Sanctuary of Joy",
+    "reading": "Celebration, home, belonging.",
+    "keywords": [
+      "celebration",
+      "home",
+      "belonging"
+    ],
+    "suit": "Wands",
+    "index": 25,
+    "image": "/images/cosmic/aa25.webp",
+    "thumbnail": "/images/cosmic/aa25-thumb.webp",
+    "shadow": "Unsettled foundations, tension."
+  },
+  {
+    "slug": "angels-of-the-aether-five-of-wands",
+    "code": "aa26",
+    "deck": "angels-of-the-aether",
+    "number": "V",
+    "name": "Five of Wands",
+    "subtitle": "The Clash of Sparks",
+    "reading": "Challenge, competition, growth.",
+    "keywords": [
+      "challenge",
+      "competition",
+      "growth"
+    ],
+    "suit": "Wands",
+    "index": 26,
+    "image": "/images/cosmic/aa26.webp",
+    "thumbnail": "/images/cosmic/aa26-thumb.webp",
+    "shadow": "Avoidance, unhelpful conflict."
+  },
+  {
+    "slug": "angels-of-the-aether-six-of-wands",
+    "code": "aa27",
+    "deck": "angels-of-the-aether",
+    "number": "VI",
+    "name": "Six of Wands",
+    "subtitle": "The Crown of Recognition",
+    "reading": "Recognition, victory, confidence.",
+    "keywords": [
+      "recognition",
+      "victory",
+      "confidence"
+    ],
+    "suit": "Wands",
+    "index": 27,
+    "image": "/images/cosmic/aa27.webp",
+    "thumbnail": "/images/cosmic/aa27-thumb.webp",
+    "shadow": "Private success, fragile confidence."
+  },
+  {
+    "slug": "angels-of-the-aether-seven-of-wands",
+    "code": "aa28",
+    "deck": "angels-of-the-aether",
+    "number": "VII",
+    "name": "Seven of Wands",
+    "subtitle": "The Defended Light",
+    "reading": "Conviction, boundaries, resilience.",
+    "keywords": [
+      "conviction",
+      "boundaries",
+      "resilience"
+    ],
+    "suit": "Wands",
+    "index": 28,
+    "image": "/images/cosmic/aa28.webp",
+    "thumbnail": "/images/cosmic/aa28-thumb.webp",
+    "shadow": "Overwhelm, defensiveness."
+  },
+  {
+    "slug": "angels-of-the-aether-eight-of-wands",
+    "code": "aa29",
+    "deck": "angels-of-the-aether",
+    "number": "VIII",
+    "name": "Eight of Wands",
+    "subtitle": "The Swift Message",
+    "reading": "Speed, news, movement.",
+    "keywords": [
+      "speed",
+      "news",
+      "movement"
+    ],
+    "suit": "Wands",
+    "index": 29,
+    "image": "/images/cosmic/aa29.webp",
+    "thumbnail": "/images/cosmic/aa29-thumb.webp",
+    "shadow": "Delay, haste."
+  },
+  {
+    "slug": "angels-of-the-aether-nine-of-wands",
+    "code": "aa30",
+    "deck": "angels-of-the-aether",
+    "number": "IX",
+    "name": "Nine of Wands",
+    "subtitle": "The Last Vigil",
+    "reading": "Persistence, endurance, vigilance.",
+    "keywords": [
+      "persistence",
+      "endurance",
+      "vigilance"
+    ],
+    "suit": "Wands",
+    "index": 30,
+    "image": "/images/cosmic/aa30.webp",
+    "thumbnail": "/images/cosmic/aa30-thumb.webp",
+    "shadow": "Exhaustion, rigid defenses."
+  },
+  {
+    "slug": "angels-of-the-aether-ten-of-wands",
+    "code": "aa31",
+    "deck": "angels-of-the-aether",
+    "number": "X",
+    "name": "Ten of Wands",
+    "subtitle": "The Weight of Fire",
+    "reading": "Responsibility, burden, effort.",
+    "keywords": [
+      "responsibility",
+      "burden",
+      "effort"
+    ],
+    "suit": "Wands",
+    "index": 31,
+    "image": "/images/cosmic/aa31.webp",
+    "thumbnail": "/images/cosmic/aa31-thumb.webp",
+    "shadow": "Release, delegation."
+  },
+  {
+    "slug": "angels-of-the-aether-page-of-wands",
+    "code": "aa32",
+    "deck": "angels-of-the-aether",
+    "number": "Page",
+    "name": "Page of Wands",
+    "subtitle": "The Apprentice Flame",
+    "reading": "Discovery, enthusiasm, new ideas.",
+    "keywords": [
+      "discovery",
+      "enthusiasm",
+      "new ideas"
+    ],
+    "suit": "Wands",
+    "index": 32,
+    "image": "/images/cosmic/aa32.webp",
+    "thumbnail": "/images/cosmic/aa32-thumb.webp",
+    "shadow": "Lost motivation, scattered effort."
+  },
+  {
+    "slug": "angels-of-the-aether-knight-of-wands",
+    "code": "aa33",
+    "deck": "angels-of-the-aether",
+    "number": "Knight",
+    "name": "Knight of Wands",
+    "subtitle": "The Comet Rider",
+    "reading": "Adventure, passion, bold action.",
+    "keywords": [
+      "adventure",
+      "passion",
+      "bold action"
+    ],
+    "suit": "Wands",
+    "index": 33,
+    "image": "/images/cosmic/aa33.webp",
+    "thumbnail": "/images/cosmic/aa33-thumb.webp",
+    "shadow": "Haste, impatience."
+  },
+  {
+    "slug": "angels-of-the-aether-queen-of-wands",
+    "code": "aa34",
+    "deck": "angels-of-the-aether",
+    "number": "Queen",
+    "name": "Queen of Wands",
+    "subtitle": "The Solar Muse",
+    "reading": "Confidence, warmth, independence.",
+    "keywords": [
+      "confidence",
+      "warmth",
+      "independence"
+    ],
+    "suit": "Wands",
+    "index": 34,
+    "image": "/images/cosmic/aa34.webp",
+    "thumbnail": "/images/cosmic/aa34-thumb.webp",
+    "shadow": "Self-doubt, overextension."
+  },
+  {
+    "slug": "angels-of-the-aether-king-of-wands",
+    "code": "aa35",
+    "deck": "angels-of-the-aether",
+    "number": "King",
+    "name": "King of Wands",
+    "subtitle": "The Inner Sun",
+    "reading": "Vision, leadership, initiative.",
+    "keywords": [
+      "vision",
+      "leadership",
+      "initiative"
+    ],
+    "suit": "Wands",
+    "index": 35,
+    "image": "/images/cosmic/aa35.webp",
+    "thumbnail": "/images/cosmic/aa35-thumb.webp",
+    "shadow": "Domination, unrealistic expectations."
+  },
+  {
+    "slug": "angels-of-the-aether-ace-of-cups",
+    "code": "aa36",
+    "deck": "angels-of-the-aether",
+    "number": "Ace",
+    "name": "Ace of Cups",
+    "subtitle": "The Open Heart",
+    "reading": "Love, intuition, receptivity.",
+    "keywords": [
+      "love",
+      "intuition",
+      "receptivity"
+    ],
+    "suit": "Cups",
+    "index": 36,
+    "image": "/images/cosmic/aa36.webp",
+    "thumbnail": "/images/cosmic/aa36-thumb.webp",
+    "shadow": "Blocked feelings, depletion."
+  },
+  {
+    "slug": "angels-of-the-aether-two-of-cups",
+    "code": "aa37",
+    "deck": "angels-of-the-aether",
+    "number": "II",
+    "name": "Two of Cups",
+    "subtitle": "The Meeting of Souls",
+    "reading": "Partnership, harmony, reciprocity.",
+    "keywords": [
+      "partnership",
+      "harmony",
+      "reciprocity"
+    ],
+    "suit": "Cups",
+    "index": 37,
+    "image": "/images/cosmic/aa37.webp",
+    "thumbnail": "/images/cosmic/aa37-thumb.webp",
+    "shadow": "Imbalance, disconnection."
+  },
+  {
+    "slug": "angels-of-the-aether-three-of-cups",
+    "code": "aa38",
+    "deck": "angels-of-the-aether",
+    "number": "III",
+    "name": "Three of Cups",
+    "subtitle": "The Circle of Joy",
+    "reading": "Friendship, celebration, support.",
+    "keywords": [
+      "friendship",
+      "celebration",
+      "support"
+    ],
+    "suit": "Cups",
+    "index": 38,
+    "image": "/images/cosmic/aa38.webp",
+    "thumbnail": "/images/cosmic/aa38-thumb.webp",
+    "shadow": "Excess, social distance."
+  },
+  {
+    "slug": "angels-of-the-aether-four-of-cups",
+    "code": "aa39",
+    "deck": "angels-of-the-aether",
+    "number": "IV",
+    "name": "Four of Cups",
+    "subtitle": "The Quiet Offer",
+    "reading": "Reflection, reassessment, pause.",
+    "keywords": [
+      "reflection",
+      "reassessment",
+      "pause"
+    ],
+    "suit": "Cups",
+    "index": 39,
+    "image": "/images/cosmic/aa39.webp",
+    "thumbnail": "/images/cosmic/aa39-thumb.webp",
+    "shadow": "Renewed interest, perspective."
+  },
+  {
+    "slug": "angels-of-the-aether-five-of-cups",
+    "code": "aa40",
+    "deck": "angels-of-the-aether",
+    "number": "V",
+    "name": "Five of Cups",
+    "subtitle": "The Forgotten Promise",
+    "reading": "Grief, loss, acceptance.",
+    "keywords": [
+      "grief",
+      "loss",
+      "acceptance"
+    ],
+    "suit": "Cups",
+    "index": 40,
+    "image": "/images/cosmic/aa40.webp",
+    "thumbnail": "/images/cosmic/aa40-thumb.webp",
+    "shadow": "Recovery, renewed hope."
+  },
+  {
+    "slug": "angels-of-the-aether-six-of-cups",
+    "code": "aa41",
+    "deck": "angels-of-the-aether",
+    "number": "VI",
+    "name": "Six of Cups",
+    "subtitle": "The Garden of Memory",
+    "reading": "Kindness, memory, innocence.",
+    "keywords": [
+      "kindness",
+      "memory",
+      "innocence"
+    ],
+    "suit": "Cups",
+    "index": 41,
+    "image": "/images/cosmic/aa41.webp",
+    "thumbnail": "/images/cosmic/aa41-thumb.webp",
+    "shadow": "Nostalgia, moving forward."
+  },
+  {
+    "slug": "angels-of-the-aether-seven-of-cups",
+    "code": "aa42",
+    "deck": "angels-of-the-aether",
+    "number": "VII",
+    "name": "Seven of Cups",
+    "subtitle": "The Seven Visions",
+    "reading": "Imagination, options, discernment.",
+    "keywords": [
+      "imagination",
+      "options",
+      "discernment"
+    ],
+    "suit": "Cups",
+    "index": 42,
+    "image": "/images/cosmic/aa42.webp",
+    "thumbnail": "/images/cosmic/aa42-thumb.webp",
+    "shadow": "Clarity, grounded choice."
+  },
+  {
+    "slug": "angels-of-the-aether-eight-of-cups",
+    "code": "aa43",
+    "deck": "angels-of-the-aether",
+    "number": "VIII",
+    "name": "Eight of Cups",
+    "subtitle": "The Pilgrim's Choice",
+    "reading": "Departure, searching, growth.",
+    "keywords": [
+      "departure",
+      "searching",
+      "growth"
+    ],
+    "suit": "Cups",
+    "index": 43,
+    "image": "/images/cosmic/aa43.webp",
+    "thumbnail": "/images/cosmic/aa43-thumb.webp",
+    "shadow": "Fear of leaving, reconsideration."
+  },
+  {
+    "slug": "angels-of-the-aether-nine-of-cups",
+    "code": "aa44",
+    "deck": "angels-of-the-aether",
+    "number": "IX",
+    "name": "Nine of Cups",
+    "subtitle": "The Wish Fulfilled",
+    "reading": "Contentment, gratitude, pleasure.",
+    "keywords": [
+      "contentment",
+      "gratitude",
+      "pleasure"
+    ],
+    "suit": "Cups",
+    "index": 44,
+    "image": "/images/cosmic/aa44.webp",
+    "thumbnail": "/images/cosmic/aa44-thumb.webp",
+    "shadow": "Overindulgence, shallow satisfaction."
+  },
+  {
+    "slug": "angels-of-the-aether-ten-of-cups",
+    "code": "aa45",
+    "deck": "angels-of-the-aether",
+    "number": "X",
+    "name": "Ten of Cups",
+    "subtitle": "The Shared Heaven",
+    "reading": "Harmony, family, lasting joy.",
+    "keywords": [
+      "harmony",
+      "family",
+      "lasting joy"
+    ],
+    "suit": "Cups",
+    "index": 45,
+    "image": "/images/cosmic/aa45.webp",
+    "thumbnail": "/images/cosmic/aa45-thumb.webp",
+    "shadow": "Discord, unmet ideals."
+  },
+  {
+    "slug": "angels-of-the-aether-page-of-cups",
+    "code": "aa46",
+    "deck": "angels-of-the-aether",
+    "number": "Page",
+    "name": "Page of Cups",
+    "subtitle": "The Listener of Tides",
+    "reading": "Sensitivity, imagination, an opening heart.",
+    "keywords": [
+      "sensitivity",
+      "imagination",
+      "an opening heart"
+    ],
+    "suit": "Cups",
+    "index": 46,
+    "image": "/images/cosmic/aa46.webp",
+    "thumbnail": "/images/cosmic/aa46-thumb.webp",
+    "shadow": "Emotional confusion, withdrawal."
+  },
+  {
+    "slug": "angels-of-the-aether-knight-of-cups",
+    "code": "aa47",
+    "deck": "angels-of-the-aether",
+    "number": "Knight",
+    "name": "Knight of Cups",
+    "subtitle": "The Bearer of Devotion",
+    "reading": "Romance, devotion, creative pursuit.",
+    "keywords": [
+      "romance",
+      "devotion",
+      "creative pursuit"
+    ],
+    "suit": "Cups",
+    "index": 47,
+    "image": "/images/cosmic/aa47.webp",
+    "thumbnail": "/images/cosmic/aa47-thumb.webp",
+    "shadow": "Idealization, unreliable promises."
+  },
+  {
+    "slug": "angels-of-the-aether-queen-of-cups",
+    "code": "aa48",
+    "deck": "angels-of-the-aether",
+    "number": "Queen",
+    "name": "Queen of Cups",
+    "subtitle": "The Keeper of the Deep",
+    "reading": "Compassion, intuition, emotional care.",
+    "keywords": [
+      "compassion",
+      "intuition",
+      "emotional care"
+    ],
+    "suit": "Cups",
+    "index": 48,
+    "image": "/images/cosmic/aa48.webp",
+    "thumbnail": "/images/cosmic/aa48-thumb.webp",
+    "shadow": "Poor boundaries, emotional depletion."
+  },
+  {
+    "slug": "angels-of-the-aether-king-of-cups",
+    "code": "aa49",
+    "deck": "angels-of-the-aether",
+    "number": "King",
+    "name": "King of Cups",
+    "subtitle": "The Sovereign of Tides",
+    "reading": "Emotional mastery, diplomacy, compassion.",
+    "keywords": [
+      "emotional mastery",
+      "diplomacy",
+      "compassion"
+    ],
+    "suit": "Cups",
+    "index": 49,
+    "image": "/images/cosmic/aa49.webp",
+    "thumbnail": "/images/cosmic/aa49-thumb.webp",
+    "shadow": "Suppressed feelings, manipulation."
+  },
+  {
+    "slug": "angels-of-the-aether-ace-of-swords",
+    "code": "aa50",
+    "deck": "angels-of-the-aether",
+    "number": "Ace",
+    "name": "Ace of Swords",
+    "subtitle": "The Clear Truth",
+    "reading": "Clarity, insight, resolve.",
+    "keywords": [
+      "clarity",
+      "insight",
+      "resolve"
+    ],
+    "suit": "Swords",
+    "index": 50,
+    "image": "/images/cosmic/aa50.webp",
+    "thumbnail": "/images/cosmic/aa50-thumb.webp",
+    "shadow": "Confusion, misused force."
+  },
+  {
+    "slug": "angels-of-the-aether-two-of-swords",
+    "code": "aa51",
+    "deck": "angels-of-the-aether",
+    "number": "II",
+    "name": "Two of Swords",
+    "subtitle": "The Inner Balance",
+    "reading": "Decision, stillness, tension.",
+    "keywords": [
+      "decision",
+      "stillness",
+      "tension"
+    ],
+    "suit": "Swords",
+    "index": 51,
+    "image": "/images/cosmic/aa51.webp",
+    "thumbnail": "/images/cosmic/aa51-thumb.webp",
+    "shadow": "Information overload, indecision."
+  },
+  {
+    "slug": "angels-of-the-aether-three-of-swords",
+    "code": "aa52",
+    "deck": "angels-of-the-aether",
+    "number": "III",
+    "name": "Three of Swords",
+    "subtitle": "The Tender Wound",
+    "reading": "Heartache, truth, release.",
+    "keywords": [
+      "heartache",
+      "truth",
+      "release"
+    ],
+    "suit": "Swords",
+    "index": 52,
+    "image": "/images/cosmic/aa52.webp",
+    "thumbnail": "/images/cosmic/aa52-thumb.webp",
+    "shadow": "Recovery, forgiveness."
+  },
+  {
+    "slug": "angels-of-the-aether-four-of-swords",
+    "code": "aa53",
+    "deck": "angels-of-the-aether",
+    "number": "IV",
+    "name": "Four of Swords",
+    "subtitle": "The Resting Mind",
+    "reading": "Rest, recovery, contemplation.",
+    "keywords": [
+      "rest",
+      "recovery",
+      "contemplation"
+    ],
+    "suit": "Swords",
+    "index": 53,
+    "image": "/images/cosmic/aa53.webp",
+    "thumbnail": "/images/cosmic/aa53-thumb.webp",
+    "shadow": "Restlessness, returning energy."
+  },
+  {
+    "slug": "angels-of-the-aether-five-of-swords",
+    "code": "aa54",
+    "deck": "angels-of-the-aether",
+    "number": "V",
+    "name": "Five of Swords",
+    "subtitle": "The Cost of Victory",
+    "reading": "Conflict, cost, self-interest.",
+    "keywords": [
+      "conflict",
+      "cost",
+      "self-interest"
+    ],
+    "suit": "Swords",
+    "index": 54,
+    "image": "/images/cosmic/aa54.webp",
+    "thumbnail": "/images/cosmic/aa54-thumb.webp",
+    "shadow": "Repair, reconciliation."
+  },
+  {
+    "slug": "angels-of-the-aether-six-of-swords",
+    "code": "aa55",
+    "deck": "angels-of-the-aether",
+    "number": "VI",
+    "name": "Six of Swords",
+    "subtitle": "The Crossing",
+    "reading": "Transition, recovery, passage.",
+    "keywords": [
+      "transition",
+      "recovery",
+      "passage"
+    ],
+    "suit": "Swords",
+    "index": 55,
+    "image": "/images/cosmic/aa55.webp",
+    "thumbnail": "/images/cosmic/aa55-thumb.webp",
+    "shadow": "Resistance, unfinished healing."
+  },
+  {
+    "slug": "angels-of-the-aether-seven-of-swords",
+    "code": "aa56",
+    "deck": "angels-of-the-aether",
+    "number": "VII",
+    "name": "Seven of Swords",
+    "subtitle": "The Hidden Strategy",
+    "reading": "Strategy, secrecy, independence.",
+    "keywords": [
+      "strategy",
+      "secrecy",
+      "independence"
+    ],
+    "suit": "Swords",
+    "index": 56,
+    "image": "/images/cosmic/aa56.webp",
+    "thumbnail": "/images/cosmic/aa56-thumb.webp",
+    "shadow": "Disclosure, accountability."
+  },
+  {
+    "slug": "angels-of-the-aether-eight-of-swords",
+    "code": "aa57",
+    "deck": "angels-of-the-aether",
+    "number": "VIII",
+    "name": "Eight of Swords",
+    "subtitle": "The Open Prison",
+    "reading": "Restriction, fear, perspective.",
+    "keywords": [
+      "restriction",
+      "fear",
+      "perspective"
+    ],
+    "suit": "Swords",
+    "index": 57,
+    "image": "/images/cosmic/aa57.webp",
+    "thumbnail": "/images/cosmic/aa57-thumb.webp",
+    "shadow": "Freedom, clearer options."
+  },
+  {
+    "slug": "angels-of-the-aether-nine-of-swords",
+    "code": "aa58",
+    "deck": "angels-of-the-aether",
+    "number": "IX",
+    "name": "Nine of Swords",
+    "subtitle": "The Sleepless Sky",
+    "reading": "Anxiety, worry, reflection.",
+    "keywords": [
+      "anxiety",
+      "worry",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 58,
+    "image": "/images/cosmic/aa58.webp",
+    "thumbnail": "/images/cosmic/aa58-thumb.webp",
+    "shadow": "Relief, renewed support."
+  },
+  {
+    "slug": "angels-of-the-aether-ten-of-swords",
+    "code": "aa59",
+    "deck": "angels-of-the-aether",
+    "number": "X",
+    "name": "Ten of Swords",
+    "subtitle": "The End of the Storm",
+    "reading": "Endings, exhaustion, release.",
+    "keywords": [
+      "endings",
+      "exhaustion",
+      "release"
+    ],
+    "suit": "Swords",
+    "index": 59,
+    "image": "/images/cosmic/aa59.webp",
+    "thumbnail": "/images/cosmic/aa59-thumb.webp",
+    "shadow": "Recovery, resilience."
+  },
+  {
+    "slug": "angels-of-the-aether-page-of-swords",
+    "code": "aa60",
+    "deck": "angels-of-the-aether",
+    "number": "Page",
+    "name": "Page of Swords",
+    "subtitle": "The Questioning Wind",
+    "reading": "Curiosity, vigilance, honest questions.",
+    "keywords": [
+      "curiosity",
+      "vigilance",
+      "honest questions"
+    ],
+    "suit": "Swords",
+    "index": 60,
+    "image": "/images/cosmic/aa60.webp",
+    "thumbnail": "/images/cosmic/aa60-thumb.webp",
+    "shadow": "Gossip, scattered attention."
+  },
+  {
+    "slug": "angels-of-the-aether-knight-of-swords",
+    "code": "aa61",
+    "deck": "angels-of-the-aether",
+    "number": "Knight",
+    "name": "Knight of Swords",
+    "subtitle": "The Swift Verdict",
+    "reading": "Resolve, swift action, focused thought.",
+    "keywords": [
+      "resolve",
+      "swift action",
+      "focused thought"
+    ],
+    "suit": "Swords",
+    "index": 61,
+    "image": "/images/cosmic/aa61.webp",
+    "thumbnail": "/images/cosmic/aa61-thumb.webp",
+    "shadow": "Recklessness, harsh words."
+  },
+  {
+    "slug": "angels-of-the-aether-queen-of-swords",
+    "code": "aa62",
+    "deck": "angels-of-the-aether",
+    "number": "Queen",
+    "name": "Queen of Swords",
+    "subtitle": "The Clear Horizon",
+    "reading": "Discernment, independence, clear boundaries.",
+    "keywords": [
+      "discernment",
+      "independence",
+      "clear boundaries"
+    ],
+    "suit": "Swords",
+    "index": 62,
+    "image": "/images/cosmic/aa62.webp",
+    "thumbnail": "/images/cosmic/aa62-thumb.webp",
+    "shadow": "Coldness, harsh judgment."
+  },
+  {
+    "slug": "angels-of-the-aether-king-of-swords",
+    "code": "aa63",
+    "deck": "angels-of-the-aether",
+    "number": "King",
+    "name": "King of Swords",
+    "subtitle": "The Guardian of Truth",
+    "reading": "Integrity, reason, clear leadership.",
+    "keywords": [
+      "integrity",
+      "reason",
+      "clear leadership"
+    ],
+    "suit": "Swords",
+    "index": 63,
+    "image": "/images/cosmic/aa63.webp",
+    "thumbnail": "/images/cosmic/aa63-thumb.webp",
+    "shadow": "Rigid thinking, misuse of authority."
+  },
+  {
+    "slug": "angels-of-the-aether-ace-of-pentacles",
+    "code": "aa64",
+    "deck": "angels-of-the-aether",
+    "number": "Ace",
+    "name": "Ace of Pentacles",
+    "subtitle": "The Living Seed",
+    "reading": "Opportunity, resources, potential.",
+    "keywords": [
+      "opportunity",
+      "resources",
+      "potential"
+    ],
+    "suit": "Pentacles",
+    "index": 64,
+    "image": "/images/cosmic/aa64.webp",
+    "thumbnail": "/images/cosmic/aa64-thumb.webp",
+    "shadow": "Missed opening, poor planning."
+  },
+  {
+    "slug": "angels-of-the-aether-two-of-pentacles",
+    "code": "aa65",
+    "deck": "angels-of-the-aether",
+    "number": "II",
+    "name": "Two of Pentacles",
+    "subtitle": "The Dancing Balance",
+    "reading": "Adaptability, priorities, rhythm.",
+    "keywords": [
+      "adaptability",
+      "priorities",
+      "rhythm"
+    ],
+    "suit": "Pentacles",
+    "index": 65,
+    "image": "/images/cosmic/aa65.webp",
+    "thumbnail": "/images/cosmic/aa65-thumb.webp",
+    "shadow": "Overload, imbalance."
+  },
+  {
+    "slug": "angels-of-the-aether-three-of-pentacles",
+    "code": "aa66",
+    "deck": "angels-of-the-aether",
+    "number": "III",
+    "name": "Three of Pentacles",
+    "subtitle": "The Shared Craft",
+    "reading": "Skill, teamwork, learning.",
+    "keywords": [
+      "skill",
+      "teamwork",
+      "learning"
+    ],
+    "suit": "Pentacles",
+    "index": 66,
+    "image": "/images/cosmic/aa66.webp",
+    "thumbnail": "/images/cosmic/aa66-thumb.webp",
+    "shadow": "Poor coordination, weak standards."
+  },
+  {
+    "slug": "angels-of-the-aether-four-of-pentacles",
+    "code": "aa67",
+    "deck": "angels-of-the-aether",
+    "number": "IV",
+    "name": "Four of Pentacles",
+    "subtitle": "The Guarded Treasure",
+    "reading": "Security, conservation, control.",
+    "keywords": [
+      "security",
+      "conservation",
+      "control"
+    ],
+    "suit": "Pentacles",
+    "index": 67,
+    "image": "/images/cosmic/aa67.webp",
+    "thumbnail": "/images/cosmic/aa67-thumb.webp",
+    "shadow": "Generosity, release."
+  },
+  {
+    "slug": "angels-of-the-aether-five-of-pentacles",
+    "code": "aa68",
+    "deck": "angels-of-the-aether",
+    "number": "V",
+    "name": "Five of Pentacles",
+    "subtitle": "The Warm Door",
+    "reading": "Hardship, support, vulnerability.",
+    "keywords": [
+      "hardship",
+      "support",
+      "vulnerability"
+    ],
+    "suit": "Pentacles",
+    "index": 68,
+    "image": "/images/cosmic/aa68.webp",
+    "thumbnail": "/images/cosmic/aa68-thumb.webp",
+    "shadow": "Help accepted, recovery."
+  },
+  {
+    "slug": "angels-of-the-aether-six-of-pentacles",
+    "code": "aa69",
+    "deck": "angels-of-the-aether",
+    "number": "VI",
+    "name": "Six of Pentacles",
+    "subtitle": "The Gift in Balance",
+    "reading": "Generosity, support, fairness.",
+    "keywords": [
+      "generosity",
+      "support",
+      "fairness"
+    ],
+    "suit": "Pentacles",
+    "index": 69,
+    "image": "/images/cosmic/aa69.webp",
+    "thumbnail": "/images/cosmic/aa69-thumb.webp",
+    "shadow": "Unequal exchange, dependency."
+  },
+  {
+    "slug": "angels-of-the-aether-seven-of-pentacles",
+    "code": "aa70",
+    "deck": "angels-of-the-aether",
+    "number": "VII",
+    "name": "Seven of Pentacles",
+    "subtitle": "The Patient Garden",
+    "reading": "Patience, investment, assessment.",
+    "keywords": [
+      "patience",
+      "investment",
+      "assessment"
+    ],
+    "suit": "Pentacles",
+    "index": 70,
+    "image": "/images/cosmic/aa70.webp",
+    "thumbnail": "/images/cosmic/aa70-thumb.webp",
+    "shadow": "Impatience, reassessment."
+  },
+  {
+    "slug": "angels-of-the-aether-eight-of-pentacles",
+    "code": "aa71",
+    "deck": "angels-of-the-aether",
+    "number": "VIII",
+    "name": "Eight of Pentacles",
+    "subtitle": "The Maker's Rhythm",
+    "reading": "Practice, diligence, mastery.",
+    "keywords": [
+      "practice",
+      "diligence",
+      "mastery"
+    ],
+    "suit": "Pentacles",
+    "index": 71,
+    "image": "/images/cosmic/aa71.webp",
+    "thumbnail": "/images/cosmic/aa71-thumb.webp",
+    "shadow": "Distraction, perfectionism."
+  },
+  {
+    "slug": "angels-of-the-aether-nine-of-pentacles",
+    "code": "aa72",
+    "deck": "angels-of-the-aether",
+    "number": "IX",
+    "name": "Nine of Pentacles",
+    "subtitle": "The Sovereign Garden",
+    "reading": "Independence, refinement, reward.",
+    "keywords": [
+      "independence",
+      "refinement",
+      "reward"
+    ],
+    "suit": "Pentacles",
+    "index": 72,
+    "image": "/images/cosmic/aa72.webp",
+    "thumbnail": "/images/cosmic/aa72-thumb.webp",
+    "shadow": "Overwork, reliance."
+  },
+  {
+    "slug": "angels-of-the-aether-ten-of-pentacles",
+    "code": "aa73",
+    "deck": "angels-of-the-aether",
+    "number": "X",
+    "name": "Ten of Pentacles",
+    "subtitle": "The Lasting Sanctuary",
+    "reading": "Legacy, community, stability.",
+    "keywords": [
+      "legacy",
+      "community",
+      "stability"
+    ],
+    "suit": "Pentacles",
+    "index": 73,
+    "image": "/images/cosmic/aa73.webp",
+    "thumbnail": "/images/cosmic/aa73-thumb.webp",
+    "shadow": "Fragile foundations, family strain."
+  },
+  {
+    "slug": "angels-of-the-aether-page-of-pentacles",
+    "code": "aa74",
+    "deck": "angels-of-the-aether",
+    "number": "Page",
+    "name": "Page of Pentacles",
+    "subtitle": "The Seed Student",
+    "reading": "Study, opportunity, practical beginnings.",
+    "keywords": [
+      "study",
+      "opportunity",
+      "practical beginnings"
+    ],
+    "suit": "Pentacles",
+    "index": 74,
+    "image": "/images/cosmic/aa74.webp",
+    "thumbnail": "/images/cosmic/aa74-thumb.webp",
+    "shadow": "Procrastination, missed lessons."
+  },
+  {
+    "slug": "angels-of-the-aether-knight-of-pentacles",
+    "code": "aa75",
+    "deck": "angels-of-the-aether",
+    "number": "Knight",
+    "name": "Knight of Pentacles",
+    "subtitle": "The Patient Builder",
+    "reading": "Reliability, patience, steady progress.",
+    "keywords": [
+      "reliability",
+      "patience",
+      "steady progress"
+    ],
+    "suit": "Pentacles",
+    "index": 75,
+    "image": "/images/cosmic/aa75.webp",
+    "thumbnail": "/images/cosmic/aa75-thumb.webp",
+    "shadow": "Stagnation, inflexibility."
+  },
+  {
+    "slug": "angels-of-the-aether-queen-of-pentacles",
+    "code": "aa76",
+    "deck": "angels-of-the-aether",
+    "number": "Queen",
+    "name": "Queen of Pentacles",
+    "subtitle": "The Living Garden",
+    "reading": "Nurture, practicality, material care.",
+    "keywords": [
+      "nurture",
+      "practicality",
+      "material care"
+    ],
+    "suit": "Pentacles",
+    "index": 76,
+    "image": "/images/cosmic/aa76.webp",
+    "thumbnail": "/images/cosmic/aa76-thumb.webp",
+    "shadow": "Neglect, overwork."
+  },
+  {
+    "slug": "angels-of-the-aether-king-of-pentacles",
+    "code": "aa77",
+    "deck": "angels-of-the-aether",
+    "number": "King",
+    "name": "King of Pentacles",
+    "subtitle": "The Keeper of Foundations",
+    "reading": "Stewardship, stability, lasting success.",
+    "keywords": [
+      "stewardship",
+      "stability",
+      "lasting success"
+    ],
+    "suit": "Pentacles",
+    "index": 77,
+    "image": "/images/cosmic/aa77.webp",
+    "thumbnail": "/images/cosmic/aa77-thumb.webp",
+    "shadow": "Material fixation, poor judgment."
+  },
+  {
+    "slug": "hawaiian-goddess-the-fool",
+    "code": "hg00",
+    "deck": "hawaiian-goddess",
+    "number": "0",
+    "name": "The Fool",
+    "subtitle": "First Light",
+    "reading": "Begin with curiosity. The path opens through a small sincere step rather than a perfect plan.",
+    "keywords": [
+      "beginning",
+      "courage",
+      "trust"
+    ],
+    "suit": "Major Arcana",
+    "index": 0,
+    "image": "/images/cosmic/hg00.webp",
+    "thumbnail": "/images/cosmic/hg00-thumb.webp",
+    "shadow": "Rushing without looking, or refusing to begin.",
+    "action": "What small adventure am I ready to try?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-magician",
+    "code": "hg01",
+    "deck": "hawaiian-goddess",
+    "number": "I",
+    "name": "The Magician",
+    "subtitle": "Pele / Creation",
+    "reading": "Bring your tools together. Your idea becomes real when attention, practice and action meet.",
+    "keywords": [
+      "skill",
+      "intention",
+      "initiative"
+    ],
+    "suit": "Major Arcana",
+    "index": 1,
+    "image": "/images/cosmic/hg01.webp",
+    "thumbnail": "/images/cosmic/hg01-thumb.webp",
+    "shadow": "Scattered effort, showmanship or unused ability.",
+    "action": "What can I make with what I already have?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-high-priestess",
+    "code": "hg02",
+    "deck": "hawaiian-goddess",
+    "number": "II",
+    "name": "The High Priestess",
+    "subtitle": "Hina / Inner Knowing",
+    "reading": "Listen beneath the noise. A quiet observation may reveal more than another demand for certainty.",
+    "keywords": [
+      "intuition",
+      "mystery",
+      "patience"
+    ],
+    "suit": "Major Arcana",
+    "index": 2,
+    "image": "/images/cosmic/hg02.webp",
+    "thumbnail": "/images/cosmic/hg02-thumb.webp",
+    "shadow": "Ignoring an inner signal, or confusing a wish with evidence.",
+    "action": "What becomes clearer when I grow still?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-empress",
+    "code": "hg03",
+    "deck": "hawaiian-goddess",
+    "number": "III",
+    "name": "The Empress",
+    "subtitle": "Haumea / Growth",
+    "reading": "Give something living the conditions it needs. Care, pleasure and creativity can grow together.",
+    "keywords": [
+      "nourishment",
+      "creativity",
+      "abundance"
+    ],
+    "suit": "Major Arcana",
+    "index": 3,
+    "image": "/images/cosmic/hg03.webp",
+    "thumbnail": "/images/cosmic/hg03-thumb.webp",
+    "shadow": "Overgiving, creative stagnation or neglected needs.",
+    "action": "What deserves steady nourishment?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-emperor",
+    "code": "hg04",
+    "deck": "hawaiian-goddess",
+    "number": "IV",
+    "name": "The Emperor",
+    "subtitle": "The Lava Guardian",
+    "reading": "Build a reliable foundation. Clear limits and consistent commitments make room for freedom.",
+    "keywords": [
+      "structure",
+      "boundaries",
+      "responsibility"
+    ],
+    "suit": "Major Arcana",
+    "index": 4,
+    "image": "/images/cosmic/hg04.webp",
+    "thumbnail": "/images/cosmic/hg04-thumb.webp",
+    "shadow": "Rigid control, weak boundaries or responsibility avoided.",
+    "action": "Which boundary would protect what matters?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-hierophant",
+    "code": "hg05",
+    "deck": "hawaiian-goddess",
+    "number": "V",
+    "name": "The Hierophant",
+    "subtitle": "Laka / Living Wisdom",
+    "reading": "Learn through practice and good teachers. Test inherited wisdom through thoughtful participation.",
+    "keywords": [
+      "learning",
+      "tradition",
+      "shared practice"
+    ],
+    "suit": "Major Arcana",
+    "index": 5,
+    "image": "/images/cosmic/hg05.webp",
+    "thumbnail": "/images/cosmic/hg05-thumb.webp",
+    "shadow": "Obedience without understanding, or rejecting every lesson.",
+    "action": "Whose experience can deepen my own?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-lovers",
+    "code": "hg06",
+    "deck": "hawaiian-goddess",
+    "number": "VI",
+    "name": "The Lovers",
+    "subtitle": "Shared Horizon",
+    "reading": "Choose in line with your values. An honest bond allows each person to remain fully themselves.",
+    "keywords": [
+      "connection",
+      "alignment",
+      "choice"
+    ],
+    "suit": "Major Arcana",
+    "index": 6,
+    "image": "/images/cosmic/hg06.webp",
+    "thumbnail": "/images/cosmic/hg06-thumb.webp",
+    "shadow": "Conflicting values, avoidance or unequal commitment.",
+    "action": "What choice expresses my deepest values?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-chariot",
+    "code": "hg07",
+    "deck": "hawaiian-goddess",
+    "number": "VII",
+    "name": "The Chariot",
+    "subtitle": "The Tide Rider",
+    "reading": "Guide competing energies toward one purpose. Progress comes from a chosen course and steady attention.",
+    "keywords": [
+      "direction",
+      "resolve",
+      "momentum"
+    ],
+    "suit": "Major Arcana",
+    "index": 7,
+    "image": "/images/cosmic/hg07.webp",
+    "thumbnail": "/images/cosmic/hg07-thumb.webp",
+    "shadow": "Force without direction, or pulling toward too many goals.",
+    "action": "Where am I directing my energy?"
+  },
+  {
+    "slug": "hawaiian-goddess-strength",
+    "code": "hg08",
+    "deck": "hawaiian-goddess",
+    "number": "VIII",
+    "name": "Strength",
+    "subtitle": "Fire Held Gently",
+    "reading": "Meet intensity with steadiness. Patient courage can transform what force only inflames.",
+    "keywords": [
+      "courage",
+      "compassion",
+      "restraint"
+    ],
+    "suit": "Major Arcana",
+    "index": 8,
+    "image": "/images/cosmic/hg08.webp",
+    "thumbnail": "/images/cosmic/hg08-thumb.webp",
+    "shadow": "Suppressed anger, self-doubt or needless domination.",
+    "action": "How can I be both firm and kind?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-hermit",
+    "code": "hg09",
+    "deck": "hawaiian-goddess",
+    "number": "IX",
+    "name": "The Hermit",
+    "subtitle": "PoliʻAhu / Stillness",
+    "reading": "Step back long enough to hear yourself. A modest light can show the next few steps.",
+    "keywords": [
+      "solitude",
+      "reflection",
+      "insight"
+    ],
+    "suit": "Major Arcana",
+    "index": 9,
+    "image": "/images/cosmic/hg09.webp",
+    "thumbnail": "/images/cosmic/hg09-thumb.webp",
+    "shadow": "Isolation, hiding or endless reflection without movement.",
+    "action": "What do I hear when I stop performing?"
+  },
+  {
+    "slug": "hawaiian-goddess-wheel-of-fortune",
+    "code": "hg10",
+    "deck": "hawaiian-goddess",
+    "number": "X",
+    "name": "Wheel of Fortune",
+    "subtitle": "The Turning Shell",
+    "reading": "Recognize the turning season. Work with changing conditions while keeping hold of your own choices.",
+    "keywords": [
+      "cycles",
+      "change",
+      "opportunity"
+    ],
+    "suit": "Major Arcana",
+    "index": 10,
+    "image": "/images/cosmic/hg10.webp",
+    "thumbnail": "/images/cosmic/hg10-thumb.webp",
+    "shadow": "Trying to freeze a cycle, or leaving everything to chance.",
+    "action": "What is changing, and how can I respond?"
+  },
+  {
+    "slug": "hawaiian-goddess-justice",
+    "code": "hg11",
+    "deck": "hawaiian-goddess",
+    "number": "XI",
+    "name": "Justice",
+    "subtitle": "The Balanced Tide",
+    "reading": "Look at the facts and accept your share of responsibility. A fair decision weighs both impact and intention.",
+    "keywords": [
+      "truth",
+      "fairness",
+      "accountability"
+    ],
+    "suit": "Major Arcana",
+    "index": 11,
+    "image": "/images/cosmic/hg11.webp",
+    "thumbnail": "/images/cosmic/hg11-thumb.webp",
+    "shadow": "Denial, bias or harsh judgement without context.",
+    "action": "What would a fair response look like?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-hanged-one",
+    "code": "hg12",
+    "deck": "hawaiian-goddess",
+    "number": "XII",
+    "name": "The Hanged One",
+    "subtitle": "Another Perspective",
+    "reading": "Let a deliberate pause change your view. Releasing a familiar approach may reveal an easier path.",
+    "keywords": [
+      "pause",
+      "surrender",
+      "reframing"
+    ],
+    "suit": "Major Arcana",
+    "index": 12,
+    "image": "/images/cosmic/hg12.webp",
+    "thumbnail": "/images/cosmic/hg12-thumb.webp",
+    "shadow": "Stalling, martyrdom or sacrifice without purpose.",
+    "action": "What changes if I view this differently?"
+  },
+  {
+    "slug": "hawaiian-goddess-death",
+    "code": "hg13",
+    "deck": "hawaiian-goddess",
+    "number": "XIII",
+    "name": "Death",
+    "subtitle": "Lava Becomes Garden",
+    "reading": "Allow an exhausted form to end. New growth needs the space that honest closure creates.",
+    "keywords": [
+      "ending",
+      "release",
+      "renewal"
+    ],
+    "suit": "Major Arcana",
+    "index": 13,
+    "image": "/images/cosmic/hg13.webp",
+    "thumbnail": "/images/cosmic/hg13-thumb.webp",
+    "shadow": "Clinging to what has finished, or fearing every change.",
+    "action": "What am I ready to release?"
+  },
+  {
+    "slug": "hawaiian-goddess-temperance",
+    "code": "hg14",
+    "deck": "hawaiian-goddess",
+    "number": "XIV",
+    "name": "Temperance",
+    "subtitle": "Fire Meets Water",
+    "reading": "Blend rather than battle. Small adjustments and a sustainable rhythm bring different needs into harmony.",
+    "keywords": [
+      "balance",
+      "integration",
+      "moderation"
+    ],
+    "suit": "Major Arcana",
+    "index": 14,
+    "image": "/images/cosmic/hg14.webp",
+    "thumbnail": "/images/cosmic/hg14-thumb.webp",
+    "shadow": "Extremes, impatience or an unsustainable pace.",
+    "action": "What small adjustment would restore balance?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-devil",
+    "code": "hg15",
+    "deck": "hawaiian-goddess",
+    "number": "XV",
+    "name": "The Devil",
+    "subtitle": "The Open Loop",
+    "reading": "Notice the bargain beneath an attachment. Recognizing your choices is the beginning of loosening its hold.",
+    "keywords": [
+      "attachment",
+      "temptation",
+      "freedom"
+    ],
+    "suit": "Major Arcana",
+    "index": 15,
+    "image": "/images/cosmic/hg15.webp",
+    "thumbnail": "/images/cosmic/hg15-thumb.webp",
+    "shadow": "Compulsion, denial or mistaking comfort for freedom.",
+    "action": "What am I choosing that no longer serves me?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-tower",
+    "code": "hg16",
+    "deck": "hawaiian-goddess",
+    "number": "XVI",
+    "name": "The Tower",
+    "subtitle": "The False Shell Falls",
+    "reading": "A fragile structure becomes visible as it breaks. Protect what is real, then rebuild with greater honesty.",
+    "keywords": [
+      "disruption",
+      "revelation",
+      "rebuilding"
+    ],
+    "suit": "Major Arcana",
+    "index": 16,
+    "image": "/images/cosmic/hg16.webp",
+    "thumbnail": "/images/cosmic/hg16-thumb.webp",
+    "shadow": "Ignoring warning signs, or holding a damaged structure together.",
+    "action": "What truth can no longer be avoided?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-star",
+    "code": "hg17",
+    "deck": "hawaiian-goddess",
+    "number": "XVII",
+    "name": "The Star",
+    "subtitle": "HiʻIaka / Returning Life",
+    "reading": "Make room for gentle restoration. Trust grows through small acts that bring life back to a tired place.",
+    "keywords": [
+      "hope",
+      "healing",
+      "renewal"
+    ],
+    "suit": "Major Arcana",
+    "index": 17,
+    "image": "/images/cosmic/hg17.webp",
+    "thumbnail": "/images/cosmic/hg17-thumb.webp",
+    "shadow": "Discouragement, depleted care or expecting instant recovery.",
+    "action": "What would help hope take root?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-moon",
+    "code": "hg18",
+    "deck": "hawaiian-goddess",
+    "number": "XVIII",
+    "name": "The Moon",
+    "subtitle": "Hina / the Hidden Path",
+    "reading": "Move carefully through ambiguity. Pay attention to dreams and feelings while checking what can be known.",
+    "keywords": [
+      "dreams",
+      "uncertainty",
+      "perception"
+    ],
+    "suit": "Major Arcana",
+    "index": 18,
+    "image": "/images/cosmic/hg18.webp",
+    "thumbnail": "/images/cosmic/hg18-thumb.webp",
+    "shadow": "Projection, confusion or taking a fear as a fact.",
+    "action": "What is known, and what am I imagining?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-sun",
+    "code": "hg19",
+    "deck": "hawaiian-goddess",
+    "number": "XIX",
+    "name": "The Sun",
+    "subtitle": "The Open Sky",
+    "reading": "Let warmth and clarity be simple. Share an honest success and enjoy the life already within reach.",
+    "keywords": [
+      "joy",
+      "vitality",
+      "openness"
+    ],
+    "suit": "Major Arcana",
+    "index": 19,
+    "image": "/images/cosmic/hg19.webp",
+    "thumbnail": "/images/cosmic/hg19-thumb.webp",
+    "shadow": "Burnout, forced cheerfulness or overlooking someone else's needs.",
+    "action": "What gives me uncomplicated joy?"
+  },
+  {
+    "slug": "hawaiian-goddess-judgement",
+    "code": "hg20",
+    "deck": "hawaiian-goddess",
+    "number": "XX",
+    "name": "Judgement",
+    "subtitle": "The Awakening Call",
+    "reading": "Answer what you now understand. Reflection becomes renewal when it leads to a clear next decision.",
+    "keywords": [
+      "awareness",
+      "renewal",
+      "decision"
+    ],
+    "suit": "Major Arcana",
+    "index": 20,
+    "image": "/images/cosmic/hg20.webp",
+    "thumbnail": "/images/cosmic/hg20-thumb.webp",
+    "shadow": "Self-condemnation, denial or postponing a necessary response.",
+    "action": "What am I ready to answer honestly?"
+  },
+  {
+    "slug": "hawaiian-goddess-the-world",
+    "code": "hg21",
+    "deck": "hawaiian-goddess",
+    "number": "XXI",
+    "name": "The World",
+    "subtitle": "The Living Whole",
+    "reading": "Honor a complete cycle. Bring the lessons together and recognize the wider life your work belongs to.",
+    "keywords": [
+      "completion",
+      "belonging",
+      "integration"
+    ],
+    "suit": "Major Arcana",
+    "index": 21,
+    "image": "/images/cosmic/hg21.webp",
+    "thumbnail": "/images/cosmic/hg21-thumb.webp",
+    "shadow": "Unfinished closure, disconnection or fear of the next beginning.",
+    "action": "What have I completed and truly learned?"
+  },
+  {
+    "slug": "hawaiian-goddess-ace-of-wands",
+    "code": "hg22",
+    "deck": "hawaiian-goddess",
+    "number": "Ace",
+    "name": "Ace of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "A fresh spark asks for action. Give one exciting idea a practical first step.",
+    "keywords": [
+      "inspiration",
+      "initiative"
+    ],
+    "suit": "Wands",
+    "index": 22,
+    "image": "/images/cosmic/hg22.webp",
+    "thumbnail": "/images/cosmic/hg22-thumb.webp",
+    "shadow": "Hesitation, or a spark without follow-through.",
+    "action": "Which idea deserves a beginning?"
+  },
+  {
+    "slug": "hawaiian-goddess-two-of-wands",
+    "code": "hg23",
+    "deck": "hawaiian-goddess",
+    "number": "II",
+    "name": "Two of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Look beyond your familiar shore. Compare possible routes before committing your energy.",
+    "keywords": [
+      "planning",
+      "horizons"
+    ],
+    "suit": "Wands",
+    "index": 23,
+    "image": "/images/cosmic/hg23.webp",
+    "thumbnail": "/images/cosmic/hg23-thumb.webp",
+    "shadow": "Indecision, or planning that replaces living.",
+    "action": "Which horizon calls to me?"
+  },
+  {
+    "slug": "hawaiian-goddess-three-of-wands",
+    "code": "hg24",
+    "deck": "hawaiian-goddess",
+    "number": "III",
+    "name": "Three of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Your first effort reaches outward. Prepare to meet the opportunities your work has set in motion.",
+    "keywords": [
+      "expansion",
+      "foresight"
+    ],
+    "suit": "Wands",
+    "index": 24,
+    "image": "/images/cosmic/hg24.webp",
+    "thumbnail": "/images/cosmic/hg24-thumb.webp",
+    "shadow": "Overextension, or expecting results too soon.",
+    "action": "What support will help this grow?"
+  },
+  {
+    "slug": "hawaiian-goddess-four-of-wands",
+    "code": "hg25",
+    "deck": "hawaiian-goddess",
+    "number": "IV",
+    "name": "Four of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Enjoy a shared milestone. A secure place and good company make achievement worth returning to.",
+    "keywords": [
+      "celebration",
+      "home"
+    ],
+    "suit": "Wands",
+    "index": 25,
+    "image": "/images/cosmic/hg25.webp",
+    "thumbnail": "/images/cosmic/hg25-thumb.webp",
+    "shadow": "A celebration without belonging, or ignored tension at home.",
+    "action": "What is worth celebrating together?"
+  },
+  {
+    "slug": "hawaiian-goddess-five-of-wands",
+    "code": "hg26",
+    "deck": "hawaiian-goddess",
+    "number": "V",
+    "name": "Five of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Different energies collide. Use healthy challenge to sharpen skill without losing respect.",
+    "keywords": [
+      "friction",
+      "practice"
+    ],
+    "suit": "Wands",
+    "index": 26,
+    "image": "/images/cosmic/hg26.webp",
+    "thumbnail": "/images/cosmic/hg26-thumb.webp",
+    "shadow": "Pointless rivalry or competition becoming personal.",
+    "action": "How can disagreement become useful?"
+  },
+  {
+    "slug": "hawaiian-goddess-six-of-wands",
+    "code": "hg27",
+    "deck": "hawaiian-goddess",
+    "number": "VI",
+    "name": "Six of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Let deserved recognition land. Share credit and carry success without turning it into superiority.",
+    "keywords": [
+      "recognition",
+      "confidence"
+    ],
+    "suit": "Wands",
+    "index": 27,
+    "image": "/images/cosmic/hg27.webp",
+    "thumbnail": "/images/cosmic/hg27-thumb.webp",
+    "shadow": "Approval-seeking, pride or unnoticed effort.",
+    "action": "Whose contribution should I recognize?"
+  },
+  {
+    "slug": "hawaiian-goddess-seven-of-wands",
+    "code": "hg28",
+    "deck": "hawaiian-goddess",
+    "number": "VII",
+    "name": "Seven of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Protect a worthwhile position. Choose what deserves your energy and stand there clearly.",
+    "keywords": [
+      "boundaries",
+      "conviction"
+    ],
+    "suit": "Wands",
+    "index": 28,
+    "image": "/images/cosmic/hg28.webp",
+    "thumbnail": "/images/cosmic/hg28-thumb.webp",
+    "shadow": "Defensiveness, exhaustion or fighting every challenge.",
+    "action": "Which boundary is worth defending?"
+  },
+  {
+    "slug": "hawaiian-goddess-eight-of-wands",
+    "code": "hg29",
+    "deck": "hawaiian-goddess",
+    "number": "VIII",
+    "name": "Eight of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Events are moving quickly. Respond with clear priorities so momentum serves your purpose.",
+    "keywords": [
+      "movement",
+      "messages"
+    ],
+    "suit": "Wands",
+    "index": 29,
+    "image": "/images/cosmic/hg29.webp",
+    "thumbnail": "/images/cosmic/hg29-thumb.webp",
+    "shadow": "Haste, mixed messages or momentum without direction.",
+    "action": "What needs a timely response?"
+  },
+  {
+    "slug": "hawaiian-goddess-nine-of-wands",
+    "code": "hg30",
+    "deck": "hawaiian-goddess",
+    "number": "IX",
+    "name": "Nine of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "You have learned through effort. Protect your strength while staying open to a different outcome.",
+    "keywords": [
+      "resilience",
+      "readiness"
+    ],
+    "suit": "Wands",
+    "index": 30,
+    "image": "/images/cosmic/hg30.webp",
+    "thumbnail": "/images/cosmic/hg30-thumb.webp",
+    "shadow": "Hypervigilance, distrust or pushing past your limit.",
+    "action": "What protection is still useful?"
+  },
+  {
+    "slug": "hawaiian-goddess-ten-of-wands",
+    "code": "hg31",
+    "deck": "hawaiian-goddess",
+    "number": "X",
+    "name": "Ten of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Success has become a heavy load. Redistribute responsibility before effort turns into resentment.",
+    "keywords": [
+      "burden",
+      "delegation"
+    ],
+    "suit": "Wands",
+    "index": 31,
+    "image": "/images/cosmic/hg31.webp",
+    "thumbnail": "/images/cosmic/hg31-thumb.webp",
+    "shadow": "Overwork, refusal of help or carrying what belongs to others.",
+    "action": "What can I put down or share?"
+  },
+  {
+    "slug": "hawaiian-goddess-page-of-wands",
+    "code": "hg32",
+    "deck": "hawaiian-goddess",
+    "number": "Page",
+    "name": "Page of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Follow an intriguing spark. Experiment freely and let learning come before proving yourself.",
+    "keywords": [
+      "curiosity",
+      "discovery"
+    ],
+    "suit": "Wands",
+    "index": 32,
+    "image": "/images/cosmic/hg32.webp",
+    "thumbnail": "/images/cosmic/hg32-thumb.webp",
+    "shadow": "Restlessness or abandoning every idea after the first obstacle.",
+    "action": "What would I try for the pleasure of learning?"
+  },
+  {
+    "slug": "hawaiian-goddess-knight-of-wands",
+    "code": "hg33",
+    "deck": "hawaiian-goddess",
+    "number": "Knight",
+    "name": "Knight of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Move with courage and enthusiasm. Give your daring a direction and enough care to keep it useful.",
+    "keywords": [
+      "boldness",
+      "adventure"
+    ],
+    "suit": "Wands",
+    "index": 33,
+    "image": "/images/cosmic/hg33.webp",
+    "thumbnail": "/images/cosmic/hg33-thumb.webp",
+    "shadow": "Impulsiveness, inconsistency or needless risk.",
+    "action": "Where can bold action help?"
+  },
+  {
+    "slug": "hawaiian-goddess-queen-of-wands",
+    "code": "hg34",
+    "deck": "hawaiian-goddess",
+    "number": "Queen",
+    "name": "Queen of Wands",
+    "subtitle": "Pele / Fire",
+    "reading": "Stand comfortably in your creative power. Encourage others without dimming your own presence.",
+    "keywords": [
+      "warmth",
+      "charisma"
+    ],
+    "suit": "Wands",
+    "index": 34,
+    "image": "/images/cosmic/hg34.webp",
+    "thumbnail": "/images/cosmic/hg34-thumb.webp",
+    "shadow": "Jealousy, insecurity or performing confidence.",
+    "action": "How can I share my warmth freely?"
+  },
+  {
+    "slug": "hawaiian-goddess-king-of-wands",
+    "code": "hg35",
+    "deck": "hawaiian-goddess",
+    "number": "King",
+    "name": "King of Wands",
+    "subtitle": "Lava / Fire",
+    "reading": "Turn a strong vision into a course others can trust. Lead through example and clear intention.",
+    "keywords": [
+      "vision",
+      "leadership"
+    ],
+    "suit": "Wands",
+    "index": 35,
+    "image": "/images/cosmic/hg35.webp",
+    "thumbnail": "/images/cosmic/hg35-thumb.webp",
+    "shadow": "Domination, impatience or a vision disconnected from reality.",
+    "action": "What direction can I make concrete?"
+  },
+  {
+    "slug": "hawaiian-goddess-ace-of-cups",
+    "code": "hg36",
+    "deck": "hawaiian-goddess",
+    "number": "Ace",
+    "name": "Ace of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Allow a new feeling, connection or creative response to arrive. Receive before trying to control it.",
+    "keywords": [
+      "openness",
+      "feeling"
+    ],
+    "suit": "Cups",
+    "index": 36,
+    "image": "/images/cosmic/hg36.webp",
+    "thumbnail": "/images/cosmic/hg36-thumb.webp",
+    "shadow": "Emotional blockage, overfilling or a gift you cannot receive.",
+    "action": "What feeling wants room?"
+  },
+  {
+    "slug": "hawaiian-goddess-two-of-cups",
+    "code": "hg37",
+    "deck": "hawaiian-goddess",
+    "number": "II",
+    "name": "Two of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Meet another person as an equal. A good bond grows through listening and reciprocal care.",
+    "keywords": [
+      "mutuality",
+      "connection"
+    ],
+    "suit": "Cups",
+    "index": 37,
+    "image": "/images/cosmic/hg37.webp",
+    "thumbnail": "/images/cosmic/hg37-thumb.webp",
+    "shadow": "Imbalance, disconnection or agreement without honesty.",
+    "action": "Where can I offer mutual care?"
+  },
+  {
+    "slug": "hawaiian-goddess-three-of-cups",
+    "code": "hg38",
+    "deck": "hawaiian-goddess",
+    "number": "III",
+    "name": "Three of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Seek the company that restores you. Shared delight can be a form of nourishment.",
+    "keywords": [
+      "friendship",
+      "joy"
+    ],
+    "suit": "Cups",
+    "index": 38,
+    "image": "/images/cosmic/hg38.webp",
+    "thumbnail": "/images/cosmic/hg38-thumb.webp",
+    "shadow": "Exclusion, social fatigue or belonging at your own expense.",
+    "action": "Who helps me feel welcome?"
+  },
+  {
+    "slug": "hawaiian-goddess-four-of-cups",
+    "code": "hg39",
+    "deck": "hawaiian-goddess",
+    "number": "IV",
+    "name": "Four of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Pause and notice your emotional landscape. An invitation may be present beyond your current mood.",
+    "keywords": [
+      "reflection",
+      "invitation"
+    ],
+    "suit": "Cups",
+    "index": 39,
+    "image": "/images/cosmic/hg39.webp",
+    "thumbnail": "/images/cosmic/hg39-thumb.webp",
+    "shadow": "Apathy, withdrawal or rejecting an offer before seeing it.",
+    "action": "What invitation have I overlooked?"
+  },
+  {
+    "slug": "hawaiian-goddess-five-of-cups",
+    "code": "hg40",
+    "deck": "hawaiian-goddess",
+    "number": "V",
+    "name": "Five of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Honor what has been lost while remembering what still stands. Support can coexist with sorrow.",
+    "keywords": [
+      "grief",
+      "remaining support"
+    ],
+    "suit": "Cups",
+    "index": 40,
+    "image": "/images/cosmic/hg40.webp",
+    "thumbnail": "/images/cosmic/hg40-thumb.webp",
+    "shadow": "Dwelling only on loss, or rushing past grief.",
+    "action": "What support remains beside me?"
+  },
+  {
+    "slug": "hawaiian-goddess-six-of-cups",
+    "code": "hg41",
+    "deck": "hawaiian-goddess",
+    "number": "VI",
+    "name": "Six of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Let a good memory reconnect you with gentleness. Offer care without demanding a return to the past.",
+    "keywords": [
+      "kindness",
+      "memory"
+    ],
+    "suit": "Cups",
+    "index": 41,
+    "image": "/images/cosmic/hg41.webp",
+    "thumbnail": "/images/cosmic/hg41-thumb.webp",
+    "shadow": "Idealizing yesterday or repeating an old dependency.",
+    "action": "What kindness can I bring forward?"
+  },
+  {
+    "slug": "hawaiian-goddess-seven-of-cups",
+    "code": "hg42",
+    "deck": "hawaiian-goddess",
+    "number": "VII",
+    "name": "Seven of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Enjoy imagination, then choose. Different visions need a reality check before they become commitments.",
+    "keywords": [
+      "possibility",
+      "discernment"
+    ],
+    "suit": "Cups",
+    "index": 42,
+    "image": "/images/cosmic/hg42.webp",
+    "thumbnail": "/images/cosmic/hg42-thumb.webp",
+    "shadow": "Fantasy, distraction or wanting every option at once.",
+    "action": "Which possibility can I actually pursue?"
+  },
+  {
+    "slug": "hawaiian-goddess-eight-of-cups",
+    "code": "hg43",
+    "deck": "hawaiian-goddess",
+    "number": "VIII",
+    "name": "Eight of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Leave what no longer nourishes you. A respectful departure can be an act of emotional truth.",
+    "keywords": [
+      "departure",
+      "honesty"
+    ],
+    "suit": "Cups",
+    "index": 43,
+    "image": "/images/cosmic/hg43.webp",
+    "thumbnail": "/images/cosmic/hg43-thumb.webp",
+    "shadow": "Avoidance, aimless wandering or staying from habit.",
+    "action": "What am I ready to outgrow?"
+  },
+  {
+    "slug": "hawaiian-goddess-nine-of-cups",
+    "code": "hg44",
+    "deck": "hawaiian-goddess",
+    "number": "IX",
+    "name": "Nine of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Enjoy a fulfilled wish and the ease you have earned. Gratitude deepens pleasure without demanding more.",
+    "keywords": [
+      "contentment",
+      "gratitude"
+    ],
+    "suit": "Cups",
+    "index": 44,
+    "image": "/images/cosmic/hg44.webp",
+    "thumbnail": "/images/cosmic/hg44-thumb.webp",
+    "shadow": "Complacency, indulgence or satisfaction built on appearances.",
+    "action": "What is already enough?"
+  },
+  {
+    "slug": "hawaiian-goddess-ten-of-cups",
+    "code": "hg45",
+    "deck": "hawaiian-goddess",
+    "number": "X",
+    "name": "Ten of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Build happiness through everyday relationships. A welcoming community is made through repeated acts of care.",
+    "keywords": [
+      "belonging",
+      "shared care"
+    ],
+    "suit": "Cups",
+    "index": 45,
+    "image": "/images/cosmic/hg45.webp",
+    "thumbnail": "/images/cosmic/hg45-thumb.webp",
+    "shadow": "Idealized harmony or individual needs disappearing in the group.",
+    "action": "How can I nurture belonging?"
+  },
+  {
+    "slug": "hawaiian-goddess-page-of-cups",
+    "code": "hg46",
+    "deck": "hawaiian-goddess",
+    "number": "Page",
+    "name": "Page of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Receive a small imaginative or emotional message. Approach it with curiosity rather than embarrassment.",
+    "keywords": [
+      "sensitivity",
+      "surprise"
+    ],
+    "suit": "Cups",
+    "index": 46,
+    "image": "/images/cosmic/hg46.webp",
+    "thumbnail": "/images/cosmic/hg46-thumb.webp",
+    "shadow": "Naivety, emotional avoidance or dismissing a tender idea.",
+    "action": "What gentle idea is appearing?"
+  },
+  {
+    "slug": "hawaiian-goddess-knight-of-cups",
+    "code": "hg47",
+    "deck": "hawaiian-goddess",
+    "number": "Knight",
+    "name": "Knight of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Give feeling a thoughtful expression. Offer beauty or affection with sincerity and realistic expectations.",
+    "keywords": [
+      "invitation",
+      "expression"
+    ],
+    "suit": "Cups",
+    "index": 47,
+    "image": "/images/cosmic/hg47.webp",
+    "thumbnail": "/images/cosmic/hg47-thumb.webp",
+    "shadow": "Idealization, empty promises or chasing a perfect feeling.",
+    "action": "What sincere invitation can I make?"
+  },
+  {
+    "slug": "hawaiian-goddess-queen-of-cups",
+    "code": "hg48",
+    "deck": "hawaiian-goddess",
+    "number": "Queen",
+    "name": "Queen of Cups",
+    "subtitle": "NāmakaokahaʻI / Ocean",
+    "reading": "Listen deeply while keeping your own center. Compassion becomes stronger when it includes healthy limits.",
+    "keywords": [
+      "empathy",
+      "intuition"
+    ],
+    "suit": "Cups",
+    "index": 48,
+    "image": "/images/cosmic/hg48.webp",
+    "thumbnail": "/images/cosmic/hg48-thumb.webp",
+    "shadow": "Absorbing every feeling or ignoring your own needs.",
+    "action": "How can I care without losing myself?"
+  },
+  {
+    "slug": "hawaiian-goddess-king-of-cups",
+    "code": "hg49",
+    "deck": "hawaiian-goddess",
+    "number": "King",
+    "name": "King of Cups",
+    "subtitle": "Tides / Water",
+    "reading": "Hold feeling with maturity. You can acknowledge intensity while choosing a balanced response.",
+    "keywords": [
+      "steadiness",
+      "emotional wisdom"
+    ],
+    "suit": "Cups",
+    "index": 49,
+    "image": "/images/cosmic/hg49.webp",
+    "thumbnail": "/images/cosmic/hg49-thumb.webp",
+    "shadow": "Emotional control becoming suppression, or calm hiding avoidance.",
+    "action": "What would a steady response be?"
+  },
+  {
+    "slug": "hawaiian-goddess-ace-of-swords",
+    "code": "hg50",
+    "deck": "hawaiian-goddess",
+    "number": "Ace",
+    "name": "Ace of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Name the essential point. A clear insight can cut through confusion and begin a more honest conversation.",
+    "keywords": [
+      "clarity",
+      "truth"
+    ],
+    "suit": "Swords",
+    "index": 50,
+    "image": "/images/cosmic/hg50.webp",
+    "thumbnail": "/images/cosmic/hg50-thumb.webp",
+    "shadow": "Harsh certainty, confusion or an insight without context.",
+    "action": "What truth needs simple words?"
+  },
+  {
+    "slug": "hawaiian-goddess-two-of-swords",
+    "code": "hg51",
+    "deck": "hawaiian-goddess",
+    "number": "II",
+    "name": "Two of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Recognize a decision you have been holding still. Gather what is missing, then choose with care.",
+    "keywords": [
+      "pause",
+      "difficult choice"
+    ],
+    "suit": "Swords",
+    "index": 51,
+    "image": "/images/cosmic/hg51.webp",
+    "thumbnail": "/images/cosmic/hg51-thumb.webp",
+    "shadow": "Avoidance, stalemate or refusing to see relevant information.",
+    "action": "What am I not yet willing to consider?"
+  },
+  {
+    "slug": "hawaiian-goddess-three-of-swords",
+    "code": "hg52",
+    "deck": "hawaiian-goddess",
+    "number": "III",
+    "name": "Three of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Acknowledge a painful truth without making it your entire identity. Honest feeling opens the way to repair.",
+    "keywords": [
+      "hurt",
+      "acknowledgement"
+    ],
+    "suit": "Swords",
+    "index": 52,
+    "image": "/images/cosmic/hg52.webp",
+    "thumbnail": "/images/cosmic/hg52-thumb.webp",
+    "shadow": "Reopening a wound or denying that something hurts.",
+    "action": "What pain deserves honest care?"
+  },
+  {
+    "slug": "hawaiian-goddess-four-of-swords",
+    "code": "hg53",
+    "deck": "hawaiian-goddess",
+    "number": "IV",
+    "name": "Four of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Step out of the argument and restore your mind. Deliberate rest makes clearer thought possible.",
+    "keywords": [
+      "rest",
+      "recovery"
+    ],
+    "suit": "Swords",
+    "index": 53,
+    "image": "/images/cosmic/hg53.webp",
+    "thumbnail": "/images/cosmic/hg53-thumb.webp",
+    "shadow": "Withdrawal without recovery, or refusing a needed pause.",
+    "action": "What would real rest require?"
+  },
+  {
+    "slug": "hawaiian-goddess-five-of-swords",
+    "code": "hg54",
+    "deck": "hawaiian-goddess",
+    "number": "V",
+    "name": "Five of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Notice what a victory has cost. Protect dignity and seek repair before the argument hardens.",
+    "keywords": [
+      "conflict",
+      "cost"
+    ],
+    "suit": "Swords",
+    "index": 54,
+    "image": "/images/cosmic/hg54.webp",
+    "thumbnail": "/images/cosmic/hg54-thumb.webp",
+    "shadow": "Humiliation, resentment or treating every exchange as a contest.",
+    "action": "Is winning worth this cost?"
+  },
+  {
+    "slug": "hawaiian-goddess-six-of-swords",
+    "code": "hg55",
+    "deck": "hawaiian-goddess",
+    "number": "VI",
+    "name": "Six of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Move toward calmer conditions. Bring your lessons without needing to carry the whole storm.",
+    "keywords": [
+      "transition",
+      "relief"
+    ],
+    "suit": "Swords",
+    "index": 55,
+    "image": "/images/cosmic/hg55.webp",
+    "thumbnail": "/images/cosmic/hg55-thumb.webp",
+    "shadow": "Resistance to change or assuming a new place solves everything.",
+    "action": "What would make the next stage gentler?"
+  },
+  {
+    "slug": "hawaiian-goddess-seven-of-swords",
+    "code": "hg56",
+    "deck": "hawaiian-goddess",
+    "number": "VII",
+    "name": "Seven of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Think carefully about timing and disclosure. A useful strategy remains responsible for its effects.",
+    "keywords": [
+      "strategy",
+      "integrity"
+    ],
+    "suit": "Swords",
+    "index": 56,
+    "image": "/images/cosmic/hg56.webp",
+    "thumbnail": "/images/cosmic/hg56-thumb.webp",
+    "shadow": "Evasion, dishonesty or cleverness replacing integrity.",
+    "action": "Does my strategy fit my values?"
+  },
+  {
+    "slug": "hawaiian-goddess-eight-of-swords",
+    "code": "hg57",
+    "deck": "hawaiian-goddess",
+    "number": "VIII",
+    "name": "Eight of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Examine the story that makes you feel trapped. A small available choice can begin to widen the view.",
+    "keywords": [
+      "restriction",
+      "perspective"
+    ],
+    "suit": "Swords",
+    "index": 57,
+    "image": "/images/cosmic/hg57.webp",
+    "thumbnail": "/images/cosmic/hg57-thumb.webp",
+    "shadow": "Learned helplessness or overlooking a possible opening.",
+    "action": "Which choice is still available?"
+  },
+  {
+    "slug": "hawaiian-goddess-nine-of-swords",
+    "code": "hg58",
+    "deck": "hawaiian-goddess",
+    "number": "IX",
+    "name": "Nine of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Separate a recurring fear from a present fact. Seek a grounded next action and supportive perspective.",
+    "keywords": [
+      "anxiety",
+      "thought loops"
+    ],
+    "suit": "Swords",
+    "index": 58,
+    "image": "/images/cosmic/hg58.webp",
+    "thumbnail": "/images/cosmic/hg58-thumb.webp",
+    "shadow": "Rumination, isolation or treating every thought as a prediction.",
+    "action": "What can I check rather than imagine?"
+  },
+  {
+    "slug": "hawaiian-goddess-ten-of-swords",
+    "code": "hg59",
+    "deck": "hawaiian-goddess",
+    "number": "X",
+    "name": "Ten of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "An exhausting chapter has reached its limit. Stop reopening it and give the next day a chance.",
+    "keywords": [
+      "ending",
+      "new dawn"
+    ],
+    "suit": "Swords",
+    "index": 59,
+    "image": "/images/cosmic/hg59.webp",
+    "thumbnail": "/images/cosmic/hg59-thumb.webp",
+    "shadow": "Catastrophizing or holding onto an ended struggle.",
+    "action": "What ends here so I can begin again?"
+  },
+  {
+    "slug": "hawaiian-goddess-page-of-swords",
+    "code": "hg60",
+    "deck": "hawaiian-goddess",
+    "number": "Page",
+    "name": "Page of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Ask precise questions and notice the details. Curiosity is strongest when it listens as well as challenges.",
+    "keywords": [
+      "inquiry",
+      "observation"
+    ],
+    "suit": "Swords",
+    "index": 60,
+    "image": "/images/cosmic/hg60.webp",
+    "thumbnail": "/images/cosmic/hg60-thumb.webp",
+    "shadow": "Suspicion, gossip or questions used as weapons.",
+    "action": "What question would make this clearer?"
+  },
+  {
+    "slug": "hawaiian-goddess-knight-of-swords",
+    "code": "hg61",
+    "deck": "hawaiian-goddess",
+    "number": "Knight",
+    "name": "Knight of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Act on a clear idea while remembering its context. Speed helps when the direction has been checked.",
+    "keywords": [
+      "decisiveness",
+      "urgency"
+    ],
+    "suit": "Swords",
+    "index": 61,
+    "image": "/images/cosmic/hg61.webp",
+    "thumbnail": "/images/cosmic/hg61-thumb.webp",
+    "shadow": "Aggression, haste or certainty without listening.",
+    "action": "What should I verify before moving fast?"
+  },
+  {
+    "slug": "hawaiian-goddess-queen-of-swords",
+    "code": "hg62",
+    "deck": "hawaiian-goddess",
+    "number": "Queen",
+    "name": "Queen of Swords",
+    "subtitle": "PoliʻAhu / Clarity",
+    "reading": "Speak with clarity and let experience refine your judgement. A firm boundary can remain humane.",
+    "keywords": [
+      "discernment",
+      "boundaries"
+    ],
+    "suit": "Swords",
+    "index": 62,
+    "image": "/images/cosmic/hg62.webp",
+    "thumbnail": "/images/cosmic/hg62-thumb.webp",
+    "shadow": "Coldness, bitterness or analysis without compassion.",
+    "action": "What can I say clearly and kindly?"
+  },
+  {
+    "slug": "hawaiian-goddess-king-of-swords",
+    "code": "hg63",
+    "deck": "hawaiian-goddess",
+    "number": "King",
+    "name": "King of Swords",
+    "subtitle": "Clouds / Air",
+    "reading": "Make a reasoned decision and explain its basis. Authority earns trust through consistency and fairness.",
+    "keywords": [
+      "judgement",
+      "principle"
+    ],
+    "suit": "Swords",
+    "index": 63,
+    "image": "/images/cosmic/hg63.webp",
+    "thumbnail": "/images/cosmic/hg63-thumb.webp",
+    "shadow": "Dogmatism, detached control or facts chosen to fit a verdict.",
+    "action": "What principle should guide this decision?"
+  },
+  {
+    "slug": "hawaiian-goddess-ace-of-pentacles",
+    "code": "hg64",
+    "deck": "hawaiian-goddess",
+    "number": "Ace",
+    "name": "Ace of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Take a practical opportunity seriously. A small resource can become lasting value when tended well.",
+    "keywords": [
+      "opportunity",
+      "foundation"
+    ],
+    "suit": "Pentacles",
+    "index": 64,
+    "image": "/images/cosmic/hg64.webp",
+    "thumbnail": "/images/cosmic/hg64-thumb.webp",
+    "shadow": "A missed opening or expecting growth without effort.",
+    "action": "What useful beginning is within reach?"
+  },
+  {
+    "slug": "hawaiian-goddess-two-of-pentacles",
+    "code": "hg65",
+    "deck": "hawaiian-goddess",
+    "number": "II",
+    "name": "Two of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Adjust to changing demands. Keep a sustainable rhythm instead of proving you can hold everything.",
+    "keywords": [
+      "adaptability",
+      "balance"
+    ],
+    "suit": "Pentacles",
+    "index": 65,
+    "image": "/images/cosmic/hg65.webp",
+    "thumbnail": "/images/cosmic/hg65-thumb.webp",
+    "shadow": "Overload, inconsistency or endless juggling.",
+    "action": "What adjustment would steady my day?"
+  },
+  {
+    "slug": "hawaiian-goddess-three-of-pentacles",
+    "code": "hg66",
+    "deck": "hawaiian-goddess",
+    "number": "III",
+    "name": "Three of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Bring different abilities into one shared task. Good work improves through cooperation and thoughtful feedback.",
+    "keywords": [
+      "skill",
+      "collaboration"
+    ],
+    "suit": "Pentacles",
+    "index": 66,
+    "image": "/images/cosmic/hg66.webp",
+    "thumbnail": "/images/cosmic/hg66-thumb.webp",
+    "shadow": "Poor coordination, unseen effort or reluctance to learn.",
+    "action": "Whose skill complements mine?"
+  },
+  {
+    "slug": "hawaiian-goddess-four-of-pentacles",
+    "code": "hg67",
+    "deck": "hawaiian-goddess",
+    "number": "IV",
+    "name": "Four of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Protect your foundations while allowing useful movement. Saving and sharing need a conscious balance.",
+    "keywords": [
+      "security",
+      "holding"
+    ],
+    "suit": "Pentacles",
+    "index": 67,
+    "image": "/images/cosmic/hg67.webp",
+    "thumbnail": "/images/cosmic/hg67-thumb.webp",
+    "shadow": "Clinging, scarcity thinking or control disguised as caution.",
+    "action": "What can I safely loosen?"
+  },
+  {
+    "slug": "hawaiian-goddess-five-of-pentacles",
+    "code": "hg68",
+    "deck": "hawaiian-goddess",
+    "number": "V",
+    "name": "Five of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Recognize a difficult material season and seek available help. Need does not erase dignity.",
+    "keywords": [
+      "hardship",
+      "support"
+    ],
+    "suit": "Pentacles",
+    "index": 68,
+    "image": "/images/cosmic/hg68.webp",
+    "thumbnail": "/images/cosmic/hg68-thumb.webp",
+    "shadow": "Isolation, shame or missing an accessible source of support.",
+    "action": "Where can I ask for practical help?"
+  },
+  {
+    "slug": "hawaiian-goddess-six-of-pentacles",
+    "code": "hg69",
+    "deck": "hawaiian-goddess",
+    "number": "VI",
+    "name": "Six of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Share resources with fairness and attention. Give and receive in ways that preserve dignity.",
+    "keywords": [
+      "exchange",
+      "generosity"
+    ],
+    "suit": "Pentacles",
+    "index": 69,
+    "image": "/images/cosmic/hg69.webp",
+    "thumbnail": "/images/cosmic/hg69-thumb.webp",
+    "shadow": "Unequal exchange, conditional help or giving beyond your means.",
+    "action": "What would a fair exchange be?"
+  },
+  {
+    "slug": "hawaiian-goddess-seven-of-pentacles",
+    "code": "hg70",
+    "deck": "hawaiian-goddess",
+    "number": "VII",
+    "name": "Seven of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Review what your effort is growing. Some investments need time; others need an honest adjustment.",
+    "keywords": [
+      "patience",
+      "assessment"
+    ],
+    "suit": "Pentacles",
+    "index": 70,
+    "image": "/images/cosmic/hg70.webp",
+    "thumbnail": "/images/cosmic/hg70-thumb.webp",
+    "shadow": "Impatience or continuing only because you have already spent effort.",
+    "action": "What is growing, and what needs changing?"
+  },
+  {
+    "slug": "hawaiian-goddess-eight-of-pentacles",
+    "code": "hg71",
+    "deck": "hawaiian-goddess",
+    "number": "VIII",
+    "name": "Eight of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Repeat a useful skill with care. Quality develops through attention to the ordinary details.",
+    "keywords": [
+      "practice",
+      "craftsmanship"
+    ],
+    "suit": "Pentacles",
+    "index": 71,
+    "image": "/images/cosmic/hg71.webp",
+    "thumbnail": "/images/cosmic/hg71-thumb.webp",
+    "shadow": "Perfectionism, repetitive work without purpose or skipped learning.",
+    "action": "Which detail can I improve today?"
+  },
+  {
+    "slug": "hawaiian-goddess-nine-of-pentacles",
+    "code": "hg72",
+    "deck": "hawaiian-goddess",
+    "number": "IX",
+    "name": "Nine of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Enjoy the steadiness your work has created. Let self-reliance include pleasure and connection.",
+    "keywords": [
+      "independence",
+      "earned ease"
+    ],
+    "suit": "Pentacles",
+    "index": 72,
+    "image": "/images/cosmic/hg72.webp",
+    "thumbnail": "/images/cosmic/hg72-thumb.webp",
+    "shadow": "Isolation, status anxiety or being unable to enjoy enough.",
+    "action": "How can I enjoy what I have built?"
+  },
+  {
+    "slug": "hawaiian-goddess-ten-of-pentacles",
+    "code": "hg73",
+    "deck": "hawaiian-goddess",
+    "number": "X",
+    "name": "Ten of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Think beyond the immediate gain. Care for the resources, relationships and knowledge that can endure.",
+    "keywords": [
+      "continuity",
+      "shared wealth"
+    ],
+    "suit": "Pentacles",
+    "index": 73,
+    "image": "/images/cosmic/hg73.webp",
+    "thumbnail": "/images/cosmic/hg73-thumb.webp",
+    "shadow": "Family pressure, rigid inheritance or wealth without belonging.",
+    "action": "What am I helping to sustain?"
+  },
+  {
+    "slug": "hawaiian-goddess-page-of-pentacles",
+    "code": "hg74",
+    "deck": "hawaiian-goddess",
+    "number": "Page",
+    "name": "Page of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Choose a useful skill and begin learning it. Attention to something small can open a larger path.",
+    "keywords": [
+      "study",
+      "practical curiosity"
+    ],
+    "suit": "Pentacles",
+    "index": 74,
+    "image": "/images/cosmic/hg74.webp",
+    "thumbnail": "/images/cosmic/hg74-thumb.webp",
+    "shadow": "Procrastination or collecting plans without practicing.",
+    "action": "What can I learn with my hands?"
+  },
+  {
+    "slug": "hawaiian-goddess-knight-of-pentacles",
+    "code": "hg75",
+    "deck": "hawaiian-goddess",
+    "number": "Knight",
+    "name": "Knight of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Work at a pace you can keep. Reliable small actions often achieve what bursts of effort cannot.",
+    "keywords": [
+      "consistency",
+      "dependability"
+    ],
+    "suit": "Pentacles",
+    "index": 75,
+    "image": "/images/cosmic/hg75.webp",
+    "thumbnail": "/images/cosmic/hg75-thumb.webp",
+    "shadow": "Stagnation, inflexibility or duty without renewal.",
+    "action": "What steady habit will help?"
+  },
+  {
+    "slug": "hawaiian-goddess-queen-of-pentacles",
+    "code": "hg76",
+    "deck": "hawaiian-goddess",
+    "number": "Queen",
+    "name": "Queen of Pentacles",
+    "subtitle": "Haumea / Nourishment",
+    "reading": "Make daily life more sustaining. Practical care includes your own comfort, time and energy.",
+    "keywords": [
+      "nourishment",
+      "grounded care"
+    ],
+    "suit": "Pentacles",
+    "index": 76,
+    "image": "/images/cosmic/hg76.webp",
+    "thumbnail": "/images/cosmic/hg76-thumb.webp",
+    "shadow": "Overgiving, neglect or making yourself responsible for everything.",
+    "action": "What care would make life easier?"
+  },
+  {
+    "slug": "hawaiian-goddess-king-of-pentacles",
+    "code": "hg77",
+    "deck": "hawaiian-goddess",
+    "number": "King",
+    "name": "King of Pentacles",
+    "subtitle": "Seeds / Earth",
+    "reading": "Manage resources with patience and responsibility. Prosperity becomes meaningful through what it supports.",
+    "keywords": [
+      "stewardship",
+      "lasting value"
+    ],
+    "suit": "Pentacles",
+    "index": 77,
+    "image": "/images/cosmic/hg77.webp",
+    "thumbnail": "/images/cosmic/hg77-thumb.webp",
+    "shadow": "Possessiveness, status fixation or protecting wealth at others' expense.",
+    "action": "What will this resource help to sustain?"
+  }
+]
