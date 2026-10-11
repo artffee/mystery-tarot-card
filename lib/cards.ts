@@ -1,13 +1,15 @@
-export type Deck = {slug:string; name:string; code:string; line:string; story:string; tone:string; symbol:string; color:string; complete?:boolean; coverCard?:string; back?:string; note?:string; downloads?:{label:string;file:string}[]};
+export type Deck = {slug:string; name:string; code:string; line:string; story:string; tone:string; symbol:string; color:string; complete?:boolean; cardCount?:number; coverCard?:string; back?:string; note?:string; downloads?:{label:string;file:string}[]};
 import { officeCardData } from "@/lib/office-cards";
 import { cosmicDecks } from "@/lib/cosmic-decks";
 import cosmicCardData from "@/lib/cosmic-card-data.json";
+import ritualCardData from "@/lib/ritual-card-data.json";
 import coffeeCardData from "@/lib/coffee-card-data.json";
-export type Card = {slug:string; code:string; deck:string; number:string; name:string; reading:string; full?:string; keywords:string[]; action?:string; arcana?:string; subtitle?:string; suit?:string; index?:number; image?:string; thumbnail?:string; shadow?:string};
+export type Card = {slug:string; code:string; deck:string; number:string; name:string; reading:string; full?:string; keywords:string[]; action?:string; arcana?:string; subtitle?:string; suit?:string; index?:number; image?:string; thumbnail?:string; shadow?:string; materials?:string; ritualSteps?:string[]};
 // Keep the original sample reading reachable through its old card link and QR code.
 const legacyPowerAnimalsDeck: Deck = {slug:"power-animals",name:"Power Animals",code:"PA",line:"Gentle courage for growing minds.",story:"Friendly animal companions offer simple, uplifting reflections to enjoy together.",tone:"For families",symbol:"✦",color:"animals"};
 const legacyDolphin: Card = {slug:"power-animals-dolphin",code:"pa05",deck:"power-animals",number:"05",name:"Dolphin",reading:"You can be brave and playful at the same time. Ask a friend to explore something new with you.",full:"Dolphin reminds us that connection can make a new adventure feel easier. Share a question, a game, or a kind word today.",keywords:["friendship","play","courage"]};
 export const decks: Deck[] = [
+  {"slug": "moonlit-rituals", "name": "Moonlit Rituals", "code": "MR", "line": "22 enchanted stories. A ritual for you.", "story": "Enter a gothic fairy-tale forest of moonlit roses, ravens, enchanted castles and antique gold. Each of the 22 illustrated cards offers a gentle ritual in English, a closing affirmation and a question to reflect on.", "tone": "Gothic Fairy-Tale Edition", "symbol": "\u263e", "color": "moonlit", "complete": true, "cardCount": 22, "coverCard": "mr01", "back": "/images/moonlit-rituals/common-back.webp", "note": "This is a 22-card ritual oracle. Each print card has its own instruction reverse; an ornamental matching back is also included in the complete kit. Print at 100% with duplex long-edge binding.", "downloads": [{"label": "Full 22-card deck", "file": "Moonlit_Rituals_22_Card_Deck.pdf"}, {"label": "Print \u00b7 US Letter", "file": "Moonlit_Rituals_US_Letter.pdf"}, {"label": "Print \u00b7 A4", "file": "Moonlit_Rituals_A4.pdf"}, {"label": "Ritual & reflection guide", "file": "Moonlit_Rituals_Ritual_Guide.pdf"}]},
   ...cosmicDecks,
   {slug:"balkan",name:"Balkan Mountain Tarot",code:"BK",line:"Old mountains. New perspectives.",story:"A collection shaped by rugged peaks, folk memory, and the quiet courage it takes to begin again.",tone:"Mountain lore",symbol:"✳",color:"balkan"},
   {slug:"coffee",name:"Coffee Tarot",code:"CF",line:"78 little revelations. Freshly brewed.",story:"Step into a 1950s diner, where a morning cup becomes a whole tarot world. Cherry red, turquoise and halftone ink bring all 22 Major Arcana and 56 Minor Arcana to life, with a coffee-inspired reading for every card.",tone:"1950s Pop Art Edition",symbol:"☕",color:"coffee",complete:true,coverCard:"cf00",back:"/images/coffee/coffee-popart-back.webp",note:"The four traditional suits appear as cinnamon stirrers (Wands), coffee cups (Cups), silver spoons (Swords) and coffee tokens (Pentacles). The print editions make 2.5 × 3.75-inch cards, with cut marks and matching backs.",downloads:[{label:"All 78 cards · phone PDF",file:"Coffee_Tarot_1950s_Full_Deck.pdf"},{label:"Print · US Letter",file:"Coffee_Tarot_1950s_US_Letter.pdf"},{label:"Print · A4",file:"Coffee_Tarot_1950s_A4.pdf"},{label:"Readings & print guide",file:"Coffee_Tarot_1950s_Reading_Guide.pdf"}]},
@@ -17,6 +19,7 @@ export const decks: Deck[] = [
   {slug:"birthday",name:"Birthday Tarot",code:"BD",line:"A wish for the year ahead.",story:"Three celebratory cards made for the guest of honor: a wish, a moment shared, and a bright new chapter. Explore the readings and imagine a personalized card for every guest.",tone:"A birthday wish",symbol:"✧",color:"birthday"}
 ];
 export const cards: Card[] = [
+  ...ritualCardData,
   ...cosmicCardData,
   ...coffeeCardData,
   {slug:"balkan-the-emperor",code:"bk04",deck:"balkan",number:"IV",name:"The Emperor",reading:"Stand where the mountains meet the sky. Your strength has a shape: the promises you keep, the boundaries you protect, and the ground you build beneath others.",full:"The Emperor invites you to choose what deserves your care and give it a steady place to grow. Leadership can be quiet. Today, one clear decision may bring more peace than a hundred plans.",keywords:["structure","leadership","steadiness"]},
@@ -36,5 +39,5 @@ const cardByCode = new Map([...cards, legacyDolphin].map(c => [c.code, c]));
 export const getDeck = (slug:string) => deckBySlug.get(slug);
 export const getCard = (slug:string) => cardBySlug.get(slug);
 export const getCardByCode = (code:string) => cardByCode.get(code.toLowerCase());
-export const everydayDecks = ["balkan", "coffee", "power-animal-divine", "motivation", "office", "coloring", "birthday"]
+export const everydayDecks = ["moonlit-rituals", "balkan", "coffee", "power-animal-divine", "motivation", "office", "coloring", "birthday"]
   .map(getDeck).filter((deck): deck is Deck => Boolean(deck));

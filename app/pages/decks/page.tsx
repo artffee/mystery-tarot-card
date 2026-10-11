@@ -3,11 +3,11 @@ import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
 import { everydayDecks } from "@/lib/cards";
 import { cosmicDecks } from "@/lib/cosmic-decks";
 
-export const metadata: Metadata = { title: "The Decks", description: "Explore five complete 78-card tarot decks: 1950s Coffee Tarot, Power Animal, Kukeri, Angels and Hawaiian Goddess, alongside our original collections." };
+export const metadata: Metadata = { title: "The Decks", description: "Explore five complete 78-card tarot decks: 1950s Coffee Tarot, Power Animal, Kukeri, Angels and Hawaiian Goddess, plus Moonlit Rituals, a complete 22-card gothic fairy-tale ritual deck." };
 
 export default function Decks() {
   return <SiteShell>
-    <section className="page-intro wrap"><div className="eyebrow">THE COLLECTION</div><h1>Many worlds.<br/>One little mystery.</h1><p>Discover five complete tarot worlds, including our new 1950s Coffee Tarot, and the original collections. Open a world, explore its artwork, and find the reading behind every card.</p></section>
+    <section className="page-intro wrap"><div className="eyebrow">THE COLLECTION</div><h1>Many worlds.<br/>One little mystery.</h1><p>Discover five complete tarot worlds, including our new 1950s Coffee Tarot, our 22-card Moonlit Rituals, and the original collections. Open a world, explore its artwork, and find the reading behind every card.</p></section>
     <section className="page-panel"><div className="wrap">
       <div className="section-heading"><div><div className="eyebrow">NEW · FOUR COMPLETE DECKS</div><h2>The cosmic collection.</h2></div></div>
       <div className="deck-grid">{cosmicDecks.map(d => <DeckTile deck={d} key={d.slug}/>)}</div>

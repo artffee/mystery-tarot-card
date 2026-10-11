@@ -21,5 +21,5 @@ export function CardArt({cardCode,compact=false}:{cardCode:string;compact?:boole
 }
 export function DeckTile({deck}:{deck:Deck}) {
   const sample=deck.coverCard || (deck.slug==="balkan"?"bk04":deck.slug==="coffee"?"cf00":deck.slug==="power-animals"?"pa05":deck.slug==="office"?"of12":deck.slug==="coloring"?"cl00":deck.slug==="birthday"?"bd01":"mt17");
-  return <Link href={`/pages/deck/${deck.slug}`} className={`deck-tile deck-${deck.color} ${deck.complete?"deck-complete":""}`}><div className="deck-tile-art"><CardArt cardCode={sample} compact/><span className="deck-index">{deck.complete?"78 CARDS / COMPLETE DECK":`${deck.code} / COLLECTION`}</span></div><div className="deck-tile-copy"><span>{deck.tone}</span><h3>{deck.name}</h3><p>{deck.line}</p><ArrowRight size={19}/></div></Link>;
+  return <Link href={`/pages/deck/${deck.slug}`} className={`deck-tile deck-${deck.color} ${deck.complete?"deck-complete":""}`}><div className="deck-tile-art"><CardArt cardCode={sample} compact/><span className="deck-index">{deck.complete?`${deck.cardCount || 78} CARDS / COMPLETE DECK`:`${deck.code} / COLLECTION`}</span></div><div className="deck-tile-copy"><span>{deck.tone}</span><h3>{deck.name}</h3><p>{deck.line}</p><ArrowRight size={19}/></div></Link>;
 }

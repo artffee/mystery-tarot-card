@@ -1,0 +1,508 @@
+[
+  {
+    "slug": "moonlit-rituals-thorn-rose",
+    "code": "mr01",
+    "deck": "moonlit-rituals",
+    "number": "01",
+    "name": "The Thorn Rose",
+    "reading": "My softness may have a gate.",
+    "subtitle": "Boundaries",
+    "keywords": [
+      "boundaries",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/01-thorn-rose.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Draw a rose with three petals. In the petals, name three things you want to care for.",
+      "Draw one thorn beside the stem. Give it the name of a boundary that protects those things.",
+      "Write one kind, clear sentence you can use to keep that boundary. Practice saying it once."
+    ],
+    "action": "What deserves a little more protection?"
+  },
+  {
+    "slug": "moonlit-rituals-ravens-letter",
+    "code": "mr02",
+    "deck": "moonlit-rituals",
+    "number": "02",
+    "name": "The Raven's Letter",
+    "reading": "Not every message needs an answer.",
+    "subtitle": "Release",
+    "keywords": [
+      "release",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/02-ravens-letter.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Write one thought you have been carrying in circles. Give it a single page.",
+      "Fold the page into a small letter. Place it away from you and take three unhurried breaths.",
+      "Choose one useful action, or write: I can leave this unanswered today. Keep the letter folded."
+    ],
+    "action": "What can I stop rehearsing?"
+  },
+  {
+    "slug": "moonlit-rituals-glass-moon",
+    "code": "mr03",
+    "deck": "moonlit-rituals",
+    "number": "03",
+    "name": "The Glass Moon",
+    "reading": "I can see without inventing.",
+    "subtitle": "Clarity",
+    "keywords": [
+      "clarity",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/03-glass-moon.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Draw a line down the page. On one side, write what you know happened.",
+      "On the other side, write the story you have added to it. Notice the difference without scolding yourself.",
+      "Rewrite one sentence using only the facts. Let that quieter sentence guide your next step."
+    ],
+    "action": "Which part is fact, and which part is fear?"
+  },
+  {
+    "slug": "moonlit-rituals-golden-key",
+    "code": "mr04",
+    "deck": "moonlit-rituals",
+    "number": "04",
+    "name": "The Golden Key",
+    "reading": "A small key can open a great door.",
+    "subtitle": "Beginnings",
+    "keywords": [
+      "beginnings",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/04-golden-key.webp",
+    "materials": "Paper, a pen and ten minutes",
+    "ritualSteps": [
+      "Draw a small door and name what you would like to begin beyond it.",
+      "Draw a key. Inside it, write the smallest useful first step you can take today.",
+      "Set aside ten minutes and take that step before making a larger plan."
+    ],
+    "action": "What is the smallest honest beginning?"
+  },
+  {
+    "slug": "moonlit-rituals-moths-lantern",
+    "code": "mr05",
+    "deck": "moonlit-rituals",
+    "number": "05",
+    "name": "The Moth's Lantern",
+    "reading": "I need only the next patch of light.",
+    "subtitle": "Trust",
+    "keywords": [
+      "trust",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/05-moths-lantern.webp",
+    "materials": "A small lamp and paper",
+    "ritualSteps": [
+      "Sit near a small light. Notice where it reaches and where the room remains in shadow.",
+      "Write one thing you know and one thing you do not yet know. Both may be true at once.",
+      "Choose a gentle next step that does not require knowing the whole path."
+    ],
+    "action": "Where is enough light to move one step?"
+  },
+  {
+    "slug": "moonlit-rituals-sleeping-castle",
+    "code": "mr06",
+    "deck": "moonlit-rituals",
+    "number": "06",
+    "name": "The Sleeping Castle",
+    "reading": "Even a kingdom may close its gates.",
+    "subtitle": "Rest",
+    "keywords": [
+      "rest",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/06-sleeping-castle.webp",
+    "materials": "Paper, a pen and ten quiet minutes",
+    "ritualSteps": [
+      "Draw a castle wall. Write tomorrow's unfinished tasks outside it.",
+      "Inside the wall, write one permission: For these minutes, nothing needs to be solved.",
+      "Put the page down, quiet your phone and take ten minutes of deliberate rest."
+    ],
+    "action": "What can wait outside the wall?"
+  },
+  {
+    "slug": "moonlit-rituals-silver-well",
+    "code": "mr07",
+    "deck": "moonlit-rituals",
+    "number": "07",
+    "name": "The Silver Well",
+    "reading": "I may return to what restores me.",
+    "subtitle": "Replenishment",
+    "keywords": [
+      "replenishment",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/07-silver-well.webp",
+    "materials": "A bowl of water, paper and a pen",
+    "ritualSteps": [
+      "Touch the surface of the water once. Watch the ripples soften.",
+      "Name three things that restore you: one small, one social and one solitary.",
+      "Choose one of them and make a real place for it in your day."
+    ],
+    "action": "What fills my well without emptying another?"
+  },
+  {
+    "slug": "moonlit-rituals-wishing-thread",
+    "code": "mr08",
+    "deck": "moonlit-rituals",
+    "number": "08",
+    "name": "The Wishing Thread",
+    "reading": "My wish becomes a practice.",
+    "subtitle": "Intention",
+    "keywords": [
+      "intention",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/08-wishing-thread.webp",
+    "materials": "A ribbon or strip of paper, and a pen",
+    "ritualSteps": [
+      "Name one intention in a few clear words. Choose something you can practice.",
+      "Tie one loose knot in the ribbon, or fold the strip of paper once, while repeating those words.",
+      "Place it where you will see it. Write the action that will make the intention visible today."
+    ],
+    "action": "How will this intention show up in my actions?"
+  },
+  {
+    "slug": "moonlit-rituals-wolf-at-gate",
+    "code": "mr09",
+    "deck": "moonlit-rituals",
+    "number": "09",
+    "name": "The Wolf at the Gate",
+    "reading": "I choose what crosses my threshold.",
+    "subtitle": "Protection",
+    "keywords": [
+      "protection",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/09-wolf-at-gate.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Draw a gate. On one side, write what you welcome; on the other, what you decline.",
+      "Circle one invitation that deserves a yes and one request that deserves a no.",
+      "Practice each answer in a short sentence. Keep your explanations as simple as you need."
+    ],
+    "action": "What am I letting in from habit?"
+  },
+  {
+    "slug": "moonlit-rituals-apple-oracle",
+    "code": "mr10",
+    "deck": "moonlit-rituals",
+    "number": "10",
+    "name": "The Apple Oracle",
+    "reading": "A choice may be explored before it is made.",
+    "subtitle": "Choice",
+    "keywords": [
+      "choice",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/10-apple-oracle.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Draw two apples for two possible choices. Name them without calling either perfect.",
+      "Beside each, write one gift, one cost and one thing you still need to learn.",
+      "Choose the next question to ask or the next reversible step to take."
+    ],
+    "action": "What information would help me choose?"
+  },
+  {
+    "slug": "moonlit-rituals-swans-mirror",
+    "code": "mr11",
+    "deck": "moonlit-rituals",
+    "number": "11",
+    "name": "The Swan's Mirror",
+    "reading": "I am allowed a gentle reflection.",
+    "subtitle": "Kindness",
+    "keywords": [
+      "kindness",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/11-swans-mirror.webp",
+    "materials": "A mirror, paper and a pen",
+    "ritualSteps": [
+      "Look at your reflection for a moment as you would look at a tired friend.",
+      "Write one sentence of kindness that does not depend on achievement or appearance.",
+      "Read it aloud. Let one small act of care follow the words."
+    ],
+    "action": "What would I say to someone I love?"
+  },
+  {
+    "slug": "moonlit-rituals-foxes-path",
+    "code": "mr12",
+    "deck": "moonlit-rituals",
+    "number": "12",
+    "name": "The Fox's Path",
+    "reading": "I may be curious before I am convinced.",
+    "subtitle": "Discernment",
+    "keywords": [
+      "discernment",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/12-foxes-path.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Name a decision that feels noisy. Write down the different voices influencing it.",
+      "Mark which voices offer evidence, which offer pressure and which express your own values.",
+      "Choose one claim to verify before you decide."
+    ],
+    "action": "Whose voice is loudest, and why?"
+  },
+  {
+    "slug": "moonlit-rituals-secret-garden",
+    "code": "mr13",
+    "deck": "moonlit-rituals",
+    "number": "13",
+    "name": "The Secret Garden",
+    "reading": "Quiet tending is still becoming.",
+    "subtitle": "Growth",
+    "keywords": [
+      "growth",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/13-secret-garden.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Draw a seed and name something you want to grow slowly.",
+      "Give it three roots: time, attention and help. Write one source of each.",
+      "Choose one small act of tending for this week and a day to do it."
+    ],
+    "action": "What needs care rather than force?"
+  },
+  {
+    "slug": "moonlit-rituals-star-stitch",
+    "code": "mr14",
+    "deck": "moonlit-rituals",
+    "number": "14",
+    "name": "The Star Stitch",
+    "reading": "Mending does not erase the story.",
+    "subtitle": "Repair",
+    "keywords": [
+      "repair",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/14-star-stitch.webp",
+    "materials": "Two scraps of paper, tape and a pen",
+    "ritualSteps": [
+      "On one scrap, name what feels frayed. On the other, name what still holds.",
+      "Join the scraps with a small piece of tape. Repair can be visible.",
+      "Write one practical repair you can offer: an apology, a conversation or a task. Choose when to begin."
+    ],
+    "action": "What is one repair within my reach?"
+  },
+  {
+    "slug": "moonlit-rituals-midnight-bell",
+    "code": "mr15",
+    "deck": "moonlit-rituals",
+    "number": "15",
+    "name": "The Midnight Bell",
+    "reading": "My voice may begin softly.",
+    "subtitle": "Courage",
+    "keywords": [
+      "courage",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/15-midnight-bell.webp",
+    "materials": "Paper and a pen; an optional gentle chime",
+    "ritualSteps": [
+      "Write one brave sentence you have been postponing. Keep it honest and brief.",
+      "Read it quietly once. If you like, sound a gentle chime to mark the moment.",
+      "Choose a time and a respectful way to speak or act on that sentence."
+    ],
+    "action": "What truth is ready for a small voice?"
+  },
+  {
+    "slug": "moonlit-rituals-white-stag",
+    "code": "mr16",
+    "deck": "moonlit-rituals",
+    "number": "16",
+    "name": "The White Stag",
+    "reading": "The world still has small doors.",
+    "subtitle": "Wonder",
+    "keywords": [
+      "wonder",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/16-white-stag.webp",
+    "materials": "A few quiet minutes and paper",
+    "ritualSteps": [
+      "Pause where you are and find three details you usually pass without noticing.",
+      "Describe one detail slowly: its shape, color, texture or movement.",
+      "Write a single line about it. Give ordinary wonder a place in your day."
+    ],
+    "action": "What becomes beautiful when I pay attention?"
+  },
+  {
+    "slug": "moonlit-rituals-velvet-crown",
+    "code": "mr17",
+    "deck": "moonlit-rituals",
+    "number": "17",
+    "name": "The Velvet Crown",
+    "reading": "I may belong to myself.",
+    "subtitle": "Sovereignty",
+    "keywords": [
+      "sovereignty",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/17-velvet-crown.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Draw a small crown with three points. Name a value at each point.",
+      "Write one decision that belongs to you, even when others have opinions.",
+      "Choose how you will honor one of your values in that decision."
+    ],
+    "action": "Where do I need to reclaim a choice?"
+  },
+  {
+    "slug": "moonlit-rituals-candle-library",
+    "code": "mr18",
+    "deck": "moonlit-rituals",
+    "number": "18",
+    "name": "The Candle Library",
+    "reading": "I can listen and still think for myself.",
+    "subtitle": "Wisdom",
+    "keywords": [
+      "wisdom",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/18-candle-library.webp",
+    "materials": "A book, paper and a pen",
+    "ritualSteps": [
+      "Open a book you value and read a short passage slowly.",
+      "Copy one line that invites thought, then write what you agree or disagree with.",
+      "Add your own sentence beneath it. Let wisdom be a conversation."
+    ],
+    "action": "What have I learned that is ready to become useful?"
+  },
+  {
+    "slug": "moonlit-rituals-storm-window",
+    "code": "mr19",
+    "deck": "moonlit-rituals",
+    "number": "19",
+    "name": "The Storm Window",
+    "reading": "The storm is not the whole room.",
+    "subtitle": "Grounding",
+    "keywords": [
+      "grounding",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/19-storm-window.webp",
+    "materials": "A comfortable place to sit",
+    "ritualSteps": [
+      "Place your feet on the floor. Notice the support beneath you.",
+      "Name five things you can see and three sounds you can hear. Let each be ordinary.",
+      "Take three easy breaths and choose one manageable task for the next few minutes."
+    ],
+    "action": "What is steady beside me right now?"
+  },
+  {
+    "slug": "moonlit-rituals-returning-river",
+    "code": "mr20",
+    "deck": "moonlit-rituals",
+    "number": "20",
+    "name": "The Returning River",
+    "reading": "I may keep the lesson and loosen the blame.",
+    "subtitle": "Forgiveness",
+    "keywords": [
+      "forgiveness",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/20-returning-river.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Write one mistake for which you keep punishing yourself. Describe it plainly.",
+      "Write the lesson you want to keep and one repair you can still make, if any.",
+      "Fold the page like a boat and keep it on your table. Practice leaving the repeated punishment behind."
+    ],
+    "action": "What does responsibility look like without cruelty?"
+  },
+  {
+    "slug": "moonlit-rituals-dawn-door",
+    "code": "mr21",
+    "deck": "moonlit-rituals",
+    "number": "21",
+    "name": "The Dawn Door",
+    "reading": "Morning may begin before the sky changes.",
+    "subtitle": "Hope",
+    "keywords": [
+      "hope",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/21-dawn-door.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Turn toward a window or a light. Name one thing you would like to make possible.",
+      "Write one sign of progress so small you could recognize it today.",
+      "Make room for that sign with one action. Hope can have a practical shape."
+    ],
+    "action": "What small possibility can I make room for?"
+  },
+  {
+    "slug": "moonlit-rituals-story-weaver",
+    "code": "mr22",
+    "deck": "moonlit-rituals",
+    "number": "22",
+    "name": "The Story Weaver",
+    "reading": "I am still writing the next page.",
+    "subtitle": "Becoming",
+    "keywords": [
+      "becoming",
+      "ritual",
+      "gothic fairy tale"
+    ],
+    "suit": "Ritual Cards",
+    "image": "/images/moonlit-rituals/22-story-weaver.webp",
+    "materials": "Paper and a pen",
+    "ritualSteps": [
+      "Fold a page into three panels: what was, what is and what may be.",
+      "Write one honest sentence in each. Leave the future as a possibility, not a prediction.",
+      "Choose one action that would help the next sentence become kinder or braver."
+    ],
+    "action": "What story am I ready to practice?"
+  }
+]

@@ -24,11 +24,12 @@ export default async function DeckPage({ params }: Props) {
   if (!deck) notFound();
   const items = cards.filter(c => c.deck === deck.slug);
   const office = deck.slug === "office", coloring = deck.slug === "coloring", birthday = deck.slug === "birthday";
+  const ritual = deck.slug === "moonlit-rituals";
   const coffee = deck.slug === "coffee";
-  return <SiteShell><div className={coffee ? "coffee-world" : undefined}>
+  return <SiteShell><div className={ritual ? "moonlit-world" : coffee ? "coffee-world" : undefined}>
     <section className="page-intro wrap deck-detail-head">
       <div><div className="breadcrumb"><Link href="/pages/decks">The decks</Link> / {deck.name}</div>{coffee ? <span className="coffee-edition">1950s POP ART EDITION</span> : null}<h1>{deck.name}</h1><p>{deck.story}</p>
-        {deck.complete ? <><div className="cosmic-deck-stats"><span>78 illustrated cards</span><span>22 Major Arcana</span><span>56 Minor Arcana</span></div><a className="text-link" href="#deck-cards">Explore every card <ArrowRight size={16}/></a></> :
+        {deck.complete ? <><div className="cosmic-deck-stats"><span>{items.length} illustrated cards</span>{ritual ? <><span>22 English rituals</span><span>Reflection questions</span></> : <><span>22 Major Arcana</span><span>56 Minor Arcana</span></>}</div><a className="text-link" href="#deck-cards">Explore every card <ArrowRight size={16}/></a></> :
           <Link className="text-link" href={office ? "/products/event-coffee-office" : coloring ? "/products/coloring-tarot" : birthday ? "/collections/birthday" : "/products/mystery-tarot-club"}>{office ? "Explore Coffee Office cards" : coloring ? "Explore Coloring Tarot" : birthday ? "Explore the birthday collection" : "Get cards in the club"} <ArrowRight size={16}/></Link>}
       </div>
       {deck.complete && deck.coverCard ? <div className="cosmic-deck-cover"><CardArt cardCode={deck.coverCard}/></div> : <div className="deck-symbol-big" aria-hidden="true">{deck.symbol}</div>}
@@ -36,7 +37,7 @@ export default async function DeckPage({ params }: Props) {
     {office ? <OfficeDetails/> : null}{coloring ? <ColoringDetails/> : null}
     {coffee ? <CoffeeSuitGuide/> : null}
     <section className="page-panel" id="deck-cards"><div className="wrap">
-      <div className="section-heading"><div><div className="eyebrow">{deck.complete ? "THE COMPLETE 78-CARD JOURNEY" : office ? "ALL 22 OFFICE LEGENDS" : coloring ? "THREE CARDS TO COLOR" : birthday ? "THREE BIRTHDAY WISHES" : "A LOOK INSIDE"}</div><h2>{deck.complete ? "Find the card that calls." : "Cards from this deck"}</h2></div></div>
+      <div className="section-heading"><div><div className="eyebrow">{deck.complete ? `THE COMPLETE ${items.length}-CARD ${ritual ? "RITUAL COLLECTION" : "JOURNEY"}` : office ? "ALL 22 OFFICE LEGENDS" : coloring ? "THREE CARDS TO COLOR" : birthday ? "THREE BIRTHDAY WISHES" : "A LOOK INSIDE"}</div><h2>{deck.complete ? "Find the card that calls." : "Cards from this deck"}</h2></div></div>
       <CardGallery items={galleryCards(items)}/>
       {!deck.complete ? <p className="preview-note">{office ? "The 22 illustrated cards from your Office Tarot PDF are shown here. Five write-your-own cards remain part of the print concept." : coloring ? "Three original line-art cards begin the Coloring Tarot collection. Download a sample to color." : birthday ? "These three birthday cards are design previews. Printed cards and personalization will be finalized before ordering opens." : "Sample cards for the design preview. More artwork and readings will be added as the collection grows."}</p> : null}
     </div></section>

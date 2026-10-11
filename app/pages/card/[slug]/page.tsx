@@ -34,6 +34,7 @@ export default async function CardPage({ params, searchParams }: Props) {
         {deck.complete ? <span className="cosmic-reading-label">{card.shadow ? "Upright" : "The card’s invitation"}</span> : null}
         <p className="reading-short">{card.reading}</p>
         {card.full ? <p className="reading-full">{card.full}</p> : null}
+        {card.ritualSteps ? <section className="ritual-instructions" aria-labelledby="ritual-heading"><h2 id="ritual-heading">Your ritual</h2><p><strong>You’ll need:</strong> {card.materials}</p><ol>{card.ritualSteps.map((step, i) => <li key={i}>{step}</li>)}</ol></section> : null}
         <div className="keyword-row">{card.keywords.map(k => <span key={k}>{k}</span>)}</div>
         {card.shadow ? <div className="cosmic-shadow"><span className="cosmic-reading-label">Shadow / Reversed</span><p>{card.shadow}</p></div> : null}
         {card.action ? <div className={deck.complete ? "cosmic-reflect" : "office-action"}><span className={deck.complete ? "cosmic-reading-label" : ""}>{deck.complete ? "Reflect" : "COFFEE BREAK"}</span><p>{card.action}</p></div> : null}
@@ -41,7 +42,7 @@ export default async function CardPage({ params, searchParams }: Props) {
         {deck.complete ? <nav className="cosmic-card-navigation" aria-label="Cards in this deck">
           {previous ? <Link href={`/pages/card/${previous.slug}`}>← {previous.name}</Link> : <span/>}
           {next ? <Link href={`/pages/card/${next.slug}`}>{next.name} →</Link> : <span/>}
-          <Link href={`/pages/deck/${deck.slug}#deck-cards`}>All 78 cards</Link>
+          <Link href={`/pages/deck/${deck.slug}#deck-cards`}>All {deckCards.length} cards</Link>
         </nav> : null}
       </div>
     </section>
@@ -50,6 +51,6 @@ export default async function CardPage({ params, searchParams }: Props) {
       {card.number === "XVII" ? <a className="related-card" href="https://www.thecatpriestess.com/deck/17-the-stellar-path" target="_blank" rel="noopener noreferrer"><CardArt cardCode="cp17" compact/><div><span>The Cat Priestess</span><strong>The Stellar Path</strong><small>Visit sister site ↗</small></div></a> : null}
       {related.length === 0 && card.number !== "XVII" ? <p>More versions of this card are coming as the collection grows.</p> : null}
     </div></div></section>
-    {!deck.complete ? <><EmailPreview/><section className="offer-tail wrap"><div><div className="eyebrow">KEEP THE STORY GOING</div><h2>A mystery each month.</h2><p>Let another card find its way to you.</p></div><Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={16}/></Link></section></> : <section className="offer-tail wrap"><div><div className="eyebrow">THE COMPLETE COLLECTION</div><h2>Keep exploring this world.</h2><p>All 78 cards and the full deck PDF are waiting inside.</p></div><Link className="button button-gold" href={`/pages/deck/${deck.slug}`}>Explore the deck <ArrowRight size={16}/></Link></section>}
+    {!deck.complete ? <><EmailPreview/><section className="offer-tail wrap"><div><div className="eyebrow">KEEP THE STORY GOING</div><h2>A mystery each month.</h2><p>Let another card find its way to you.</p></div><Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={16}/></Link></section></> : <section className="offer-tail wrap"><div><div className="eyebrow">THE COMPLETE COLLECTION</div><h2>Keep exploring this world.</h2><p>All {deckCards.length} cards and the full deck PDF are waiting inside.</p></div><Link className="button button-gold" href={`/pages/deck/${deck.slug}`}>Explore the deck <ArrowRight size={16}/></Link></section>}
   </SiteShell>;
 }
