@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
 import { RevealExperience } from "@/components/reveal-experience";
+import { PowerAnimalFeature } from "@/components/power-animal-feature";
 import { decks } from "@/lib/cards";
 
 export default function Home() {
@@ -23,12 +24,14 @@ export default function Home() {
           <div className="colani-plinth" aria-hidden="true"/>
           <span className="colani-pearl colani-pearl-one" aria-hidden="true"/>
           <span className="colani-pearl colani-pearl-two" aria-hidden="true"/>
-          <div className="colani-back-card"><CardArt cardCode="aa02"/></div>
+          <div className="colani-back-card"><CardArt cardCode="pd00"/></div>
           <div className="colani-front-card"><CardArt cardCode="pd17"/></div>
-          <Link href="#cosmic-decks" className="colani-stage-caption"><span><span className="colani-caption-label">THE COSMIC COLLECTION</span><strong>Four worlds. A new dimension.</strong></span><span className="colani-caption-arrow" aria-hidden="true"><ArrowRight size={18}/></span></Link>
+          <Link href="/pages/deck/power-animal-divine" className="colani-stage-caption"><span><span className="colani-caption-label">POWER ANIMAL DIVINE TAROT</span><strong>78 animal guides. One flowing world.</strong></span><span className="colani-caption-arrow" aria-hidden="true"><ArrowRight size={18}/></span></Link>
         </div>
       </div>
     </section>
+
+    <PowerAnimalFeature/>
 
     <section className="offers-section ritual-offers" aria-labelledby="offers-heading">
       <div className="wrap">
