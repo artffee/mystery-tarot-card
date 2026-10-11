@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { OfficeDetails } from "@/components/office-details";
@@ -17,7 +17,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 }
 
 export default async function DeckPage({ params }: Props) {
-  const deck = getDeck((await params).slug);
+  const slug = (await params).slug;
+  if (slug === "power-animals") redirect("/pages/deck/power-animal-divine");
+  const deck = getDeck(slug);
   if (!deck) notFound();
   const items = cards.filter(c => c.deck === deck.slug);
   const office = deck.slug === "office", coloring = deck.slug === "coloring", birthday = deck.slug === "birthday";

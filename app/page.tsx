@@ -3,7 +3,7 @@ import { ArrowRight, Sparkles } from "lucide-react";
 import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
 import { RevealExperience } from "@/components/reveal-experience";
 import { PowerAnimalFeature } from "@/components/power-animal-feature";
-import { decks } from "@/lib/cards";
+import { decks, everydayDecks } from "@/lib/cards";
 
 export default function Home() {
   return <SiteShell>
@@ -78,7 +78,7 @@ export default function Home() {
 
     <section className="how-section wrap"><div className="how-intro"><span className="eyebrow">HOW IT WORKS</span><h2>Made for the<br/><em>moment of opening.</em></h2><p>The gold seal is designed to hold an NFC tag. A tap opens the card’s reading; a QR code on the back gives another way in.</p></div><div className="steps"><div><span>01</span><h3>Receive a sealed card</h3><p>Keep the surprise or give it to someone special.</p></div><div><span>02</span><h3>Tap the seal</h3><p>Open the card’s story on your phone, or scan the QR code.</p></div><div><span>03</span><h3>Make it yours</h3><p>Read, reflect, and explore the collection.</p></div></div></section>
 
-    <section className="decks-section"><div className="wrap"><div className="section-heading"><div><span className="eyebrow">MORE WORLDS TO WANDER</span><h2>Find your everyday magic.</h2></div><Link className="text-link" href="/pages/decks">View all decks <ArrowRight size={16}/></Link></div><div className="deck-grid">{decks.filter(deck => !deck.complete).map(deck => <DeckTile key={deck.slug} deck={deck}/>)}</div></div></section>
+    <section className="decks-section"><div className="wrap"><div className="section-heading"><div><span className="eyebrow">MORE WORLDS TO WANDER</span><h2>Find your everyday magic.</h2></div><Link className="text-link" href="/pages/decks">View all decks <ArrowRight size={16}/></Link></div><div className="deck-grid">{everydayDecks.map(deck => <DeckTile key={deck.slug} deck={deck}/>)}</div></div></section>
     <section className="sister-section wrap"><div><span className="eyebrow">FROM OUR SISTER WORLDS</span><h2>More stories to discover.</h2><p>Meet the decks living in their own worlds. Their physical cards may join this collection later.</p></div><div className="sister-cards"><a href="https://www.thecatpriestess.com/deck/17-the-stellar-path" target="_blank" rel="noopener noreferrer"><CardArt cardCode="cp17"/><span>The Cat Priestess <ArrowRight size={15}/></span></a><a href="https://alienkukers.com/" target="_blank" rel="noopener noreferrer"><CardArt cardCode="akback"/><span>Alien Kukers <ArrowRight size={15}/></span></a></div></section>
   </SiteShell>;
 }

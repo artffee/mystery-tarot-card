@@ -3,11 +3,13 @@ import { officeCardData } from "@/lib/office-cards";
 import { cosmicDecks } from "@/lib/cosmic-decks";
 import cosmicCardData from "@/lib/cosmic-card-data.json";
 export type Card = {slug:string; code:string; deck:string; number:string; name:string; reading:string; full?:string; keywords:string[]; action?:string; arcana?:string; subtitle?:string; suit?:string; index?:number; image?:string; thumbnail?:string; shadow?:string};
+// Keep the original sample reading reachable through its old card link and QR code.
+const legacyPowerAnimalsDeck: Deck = {slug:"power-animals",name:"Power Animals",code:"PA",line:"Gentle courage for growing minds.",story:"Friendly animal companions offer simple, uplifting reflections to enjoy together.",tone:"For families",symbol:"✦",color:"animals"};
+const legacyDolphin: Card = {slug:"power-animals-dolphin",code:"pa05",deck:"power-animals",number:"05",name:"Dolphin",reading:"You can be brave and playful at the same time. Ask a friend to explore something new with you.",full:"Dolphin reminds us that connection can make a new adventure feel easier. Share a question, a game, or a kind word today.",keywords:["friendship","play","courage"]};
 export const decks: Deck[] = [
   ...cosmicDecks,
   {slug:"balkan",name:"Balkan Mountain Tarot",code:"BK",line:"Old mountains. New perspectives.",story:"A collection shaped by rugged peaks, folk memory, and the quiet courage it takes to begin again.",tone:"Mountain lore",symbol:"✳",color:"balkan"},
   {slug:"coffee",name:"Coffee Tarot",code:"CF",line:"A little clarity with your first cup.",story:"Small daily rituals, familiar tables, and the possibility hiding in an ordinary morning.",tone:"Everyday magic",symbol:"☕",color:"coffee"},
-  {slug:"power-animals",name:"Power Animals",code:"PA",line:"Gentle courage for growing minds.",story:"Friendly animal companions offer simple, uplifting reflections to enjoy together.",tone:"For families",symbol:"✦",color:"animals"},
   {slug:"motivation",name:"Motivation Tarot",code:"MT",line:"A nudge when you need one.",story:"Encouraging cards for the days when the next small step feels like a big one.",tone:"A daily spark",symbol:"↗",color:"motivation"},
   {slug:"office",name:"Office Tarot",code:"OF",line:"Tiny fortunes for the coffee break.",story:"Twenty-two illustrated office legends, each with a funny fortune and a little coffee break action. Draw one before the first sip and let the room play along.",tone:"Coffee Break Edition",symbol:"☕",color:"office"},
   {slug:"coloring",name:"Coloring Tarot",code:"CL",line:"A reading you make your own.",story:"Draw a card, give its black-and-white artwork your own colors, and discover a reflection to carry with you. Three cards show the direction of this new collection.",tone:"Make it yours",symbol:"✺",color:"coloring"},
@@ -18,7 +20,6 @@ export const cards: Card[] = [
   {slug:"balkan-the-emperor",code:"bk04",deck:"balkan",number:"IV",name:"The Emperor",reading:"Stand where the mountains meet the sky. Your strength has a shape: the promises you keep, the boundaries you protect, and the ground you build beneath others.",full:"The Emperor invites you to choose what deserves your care and give it a steady place to grow. Leadership can be quiet. Today, one clear decision may bring more peace than a hundred plans.",keywords:["structure","leadership","steadiness"]},
   {slug:"balkan-the-star",code:"bk17",deck:"balkan",number:"XVII",name:"The Star",reading:"After the climb, the sky opens. Rest beside what has carried you this far. Hope may be quieter than you expected, but it is still here.",full:"The Star asks you to pause at the edge of the lake and see how far you have come. You do not need to have every answer tonight. A small act of care can be enough to guide the next step.",keywords:["hope","renewal","perspective"]},
   {slug:"coffee-the-first-sip",code:"cf00",deck:"coffee",number:"00",name:"The First Sip",reading:"A beginning can be as small as a warm cup in your hands. Take a breath before the day asks anything of you.",full:"The First Sip is an invitation to meet the morning without rushing to solve it. Notice one thing you can begin today, however small.",keywords:["beginning","presence","possibility"]},
-  {slug:"power-animals-dolphin",code:"pa05",deck:"power-animals",number:"05",name:"Dolphin",reading:"You can be brave and playful at the same time. Ask a friend to explore something new with you.",full:"Dolphin reminds us that connection can make a new adventure feel easier. Share a question, a game, or a kind word today.",keywords:["friendship","play","courage"]},
   {slug:"motivation-the-next-step",code:"mt17",deck:"motivation",number:"XVII",name:"The Next Step",reading:"You do not need the whole map. Choose one honest step and let it count.",full:"Progress is often quieter than a grand announcement. Name the next action you can take, and give yourself credit for taking it.",keywords:["action","confidence","momentum"]},
   {slug:"coloring-the-fool",code:"cl00",deck:"coloring",number:"0",name:"The Fool",reading:"A blank page is still a path. Begin with the color that feels like yours today.",full:"The Fool invites you to try something before you know exactly how it will turn out. Choose your first color, follow your curiosity, and let the card become yours.",keywords:["beginning","curiosity","play"]},
   {slug:"coloring-the-empress",code:"cl03",deck:"coloring",number:"III",name:"The Empress",reading:"Give color to what you want to nurture.",full:"The Empress is a reminder that good things grow with attention. As you color, think of one small thing you can care for this week.",keywords:["care","growth","creativity"]},
@@ -28,9 +29,11 @@ export const cards: Card[] = [
   {slug:"birthday-the-new-year",code:"bd03",deck:"birthday",number:"III",name:"The New Year",reading:"A fresh chapter opens in your own time. Step into it as you are.",full:"The New Year does not ask you to become someone else. Carry what you have learned, leave space for surprise, and choose one thing you are excited to discover.",keywords:["renewal","growth","adventure"]},
   ...officeCardData.map((item,index):Card=>({slug:`office-${item.name.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/-$/g,"")}`,code:`of${String(index).padStart(2,"0")}`,deck:"office",number:item.number,name:item.name,reading:item.fortune,action:item.action,arcana:item.arcana,keywords:[item.arcana,"office humor"]}))
 ];
-const deckBySlug = new Map(decks.map(d => [d.slug, d]));
-const cardBySlug = new Map(cards.map(c => [c.slug, c]));
-const cardByCode = new Map(cards.map(c => [c.code, c]));
+const deckBySlug = new Map([...decks, legacyPowerAnimalsDeck].map(d => [d.slug, d]));
+const cardBySlug = new Map([...cards, legacyDolphin].map(c => [c.slug, c]));
+const cardByCode = new Map([...cards, legacyDolphin].map(c => [c.code, c]));
 export const getDeck = (slug:string) => deckBySlug.get(slug);
 export const getCard = (slug:string) => cardBySlug.get(slug);
 export const getCardByCode = (code:string) => cardByCode.get(code.toLowerCase());
+export const everydayDecks = ["balkan", "coffee", "power-animal-divine", "motivation", "office", "coloring", "birthday"]
+  .map(getDeck).filter((deck): deck is Deck => Boolean(deck));

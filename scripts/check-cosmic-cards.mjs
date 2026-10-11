@@ -5,12 +5,14 @@ import ts from "typescript";
 
 const root = resolve(import.meta.dirname, "..");
 const data = JSON.parse(readFileSync(resolve(root, "lib/cosmic-card-data.json"), "utf8"));
-const importTs = async path => {
+const moduleUrl = source => `data:text/javascript;base64,${Buffer.from(source).toString("base64")}`;
+const tsModuleUrl = path => {
   const source = ts.transpileModule(readFileSync(resolve(root, path), "utf8"), {
     compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 },
   }).outputText;
-  return import(`data:text/javascript;base64,${Buffer.from(source).toString("base64")}`);
+  return moduleUrl(source);
 };
+const importTs = path => import(tsModuleUrl(path));
 const { cosmicDecks } = await importTs("lib/cosmic-decks.ts");
 const { filterGalleryCards } = await importTs("lib/gallery-filters.ts");
 
@@ -47,4 +49,23 @@ assert.equal(filterGalleryCards(gallery, "flamingo", "power-animal-divine", "all
 assert.equal(filterGalleryCards(gallery, "  FLAMINGO  HOPE ", "all", "all")[0].code, "pd17");
 assert.equal(filterGalleryCards(gallery, "zzzz-no-such-card", "all", "all").length, 0);
 assert.equal(filterGalleryCards(gallery, "flamingo", "angels-of-the-aether", "all").length, 0);
-console.log("Passed: 312 cards, 4 complete decks with matching backs, 7 PDFs, unique routes, and combined search/suit/deck filters.");
+
+// The Power Animals slot in both everyday catalogues must use the complete illustrated deck.
+let catalogSource = ts.transpileModule(readFileSync(resolve(root, "lib/cards.ts"), "utf8"), {
+  compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.ES2022 },
+}).outputText;
+for (const [specifier, path] of [["@/lib/office-cards", "lib/office-cards.ts"], ["@/lib/cosmic-decks", "lib/cosmic-decks.ts"]]) {
+  catalogSource = catalogSource.replaceAll(JSON.stringify(specifier), JSON.stringify(tsModuleUrl(path)));
+}
+catalogSource = catalogSource.replaceAll(JSON.stringify("@/lib/cosmic-card-data.json"), JSON.stringify(moduleUrl(`export default ${JSON.stringify(data)};`)));
+const catalog = await import(moduleUrl(catalogSource));
+const powerAnimal = catalog.getDeck("power-animal-divine");
+assert.equal(catalog.everydayDecks[2], powerAnimal);
+assert.equal(powerAnimal.complete, true);
+assert.equal(powerAnimal.coverCard, "pd17");
+assert.equal(catalog.cards.filter(card => card.deck === powerAnimal.slug).length, 78);
+assert.equal(catalog.decks.some(deck => deck.slug === "power-animals"), false);
+assert.equal(catalog.cards.some(card => card.deck === "power-animals"), false);
+assert.equal(catalog.getCardByCode("pa05"), catalog.getCard("power-animals-dolphin"));
+assert.ok(catalog.getCardByCode("pa05"), "Original sample QR codes still resolve");
+console.log("Passed: 312 cards, 4 complete decks, 7 PDFs, gallery filters, and illustrated Power Animal catalogue entries with 78 cards. Original sample QR codes still resolve.");
