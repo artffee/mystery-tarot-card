@@ -33,6 +33,9 @@ export default function Home() {
       </div>
     </section>
 
+    <section className="hidden-laws-feature miami-flamingo-feature" aria-labelledby="miami-heading"><div className="wrap hidden-laws-feature-inner"><div className="hidden-laws-feature-copy"><span className="eyebrow">NEW · MIAMI ART DECO EDITION</span><h2 id="miami-heading">Miami Flamingo.</h2><p>78 luminous tarot cards. Pink flamingos, ocean light, and the golden geometry of South Beach.</p><Link className="button button-outline" href="/pages/deck/miami-flamingo">Discover the full deck <ArrowRight size={16}/></Link></div><Link className="hidden-laws-feature-art" href="/pages/deck/miami-flamingo" aria-label="Explore all 78 Miami Flamingo tarot cards"><CardArt cardCode="mf02" compact/><CardArt cardCode="mf17" compact/><CardArt cardCode="mf19" compact/></Link></div></section>
+    <section className="hidden-laws-feature" aria-labelledby="hidden-laws-heading"><div className="wrap hidden-laws-feature-inner"><div className="hidden-laws-feature-copy"><span className="eyebrow">NEW · CELESTIAL COLLAGE EDITION</span><h2 id="hidden-laws-heading">The Hidden Laws.</h2><p>31 strange and beautiful worlds. A thoughtful message and one grounded action for each day.</p><Link className="button button-outline" href="/pages/deck/hidden-laws">Enter the collection <ArrowRight size={16}/></Link></div><Link className="hidden-laws-feature-art" href="/pages/deck/hidden-laws" aria-label="Explore all 31 Hidden Laws cards"><CardArt cardCode="hl02" compact/><CardArt cardCode="hl01" compact/><CardArt cardCode="hl04" compact/></Link></div></section>
+
     <PowerAnimalFeature/>
 
     <section className="offers-section ritual-offers" aria-labelledby="offers-heading">

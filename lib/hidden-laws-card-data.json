@@ -1,0 +1,498 @@
+[
+  {
+    "slug": "hidden-laws-the-open-door",
+    "code": "hl01",
+    "deck": "hidden-laws",
+    "number": "I",
+    "name": "The Open Door",
+    "reading": "Possibility needs room to enter. You do not need the whole path before taking its first step.",
+    "action": "Take one small step toward something you have been postponing.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl01.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-inner-compass",
+    "code": "hl02",
+    "deck": "hidden-laws",
+    "number": "II",
+    "name": "The Inner Compass",
+    "reading": "What holds your attention shapes your days. Choose a direction that belongs to you.",
+    "action": "Write one priority for today. Give it twenty undistracted minutes.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl02.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-clear-mirror",
+    "code": "hl03",
+    "deck": "hidden-laws",
+    "number": "III",
+    "name": "The Clear Mirror",
+    "reading": "A familiar thought is not always a fact. Look again with curiosity.",
+    "action": "Write a limiting thought, then name one piece of evidence that challenges it.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl03.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-full-cup",
+    "code": "hl04",
+    "deck": "hidden-laws",
+    "number": "IV",
+    "name": "The Full Cup",
+    "reading": "Notice what already supports you. Gratitude can steady the next step without denying what is difficult.",
+    "action": "Name three specific things you appreciate and thank one person.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl04.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-first-spark",
+    "code": "hl05",
+    "deck": "hidden-laws",
+    "number": "V",
+    "name": "The First Spark",
+    "reading": "Motivation often follows movement. A modest beginning can give an idea its first breath.",
+    "action": "Start the task for five minutes without trying to finish it.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl05.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-living-root",
+    "code": "hl06",
+    "deck": "hidden-laws",
+    "number": "VI",
+    "name": "The Living Root",
+    "reading": "Growth becomes possible when it has something steady beneath it.",
+    "action": "Choose one daily habit that supports your goal and set a realistic time for it.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl06.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-quiet-magnet",
+    "code": "hl07",
+    "deck": "hidden-laws",
+    "number": "VII",
+    "name": "The Quiet Magnet",
+    "reading": "Let your values guide what you welcome. Attraction begins with clarity about what fits.",
+    "action": "List three qualities you want in your next opportunity and one place to look.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl07.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-honest-exchange",
+    "code": "hl08",
+    "deck": "hidden-laws",
+    "number": "VIII",
+    "name": "The Honest Exchange",
+    "reading": "Your time and skill deserve a clear exchange. Giving freely and charging fairly can coexist.",
+    "action": "Clarify the scope, time, and price of one piece of work.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl08.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-open-hand",
+    "code": "hl09",
+    "deck": "hidden-laws",
+    "number": "IX",
+    "name": "The Open Hand",
+    "reading": "Receiving can be an act of trust. Support does not make your own effort less meaningful.",
+    "action": "Accept a sincere compliment or useful offer without dismissing it.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl09.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-golden-thread",
+    "code": "hl10",
+    "deck": "hidden-laws",
+    "number": "X",
+    "name": "The Golden Thread",
+    "reading": "Consistency makes a bridge between intention and experience. Small returns matter.",
+    "action": "Repeat one useful action today, even in its simplest form.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl10.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-sacred-no",
+    "code": "hl11",
+    "deck": "hidden-laws",
+    "number": "XI",
+    "name": "The Sacred No",
+    "reading": "A boundary protects the space in which your attention can grow.",
+    "action": "Decline or postpone one request that exceeds your capacity.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl11.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-empty-room",
+    "code": "hl12",
+    "deck": "hidden-laws",
+    "number": "XII",
+    "name": "The Empty Room",
+    "reading": "Space can be part of your abundance. You do not need to fill every silence or every shelf.",
+    "action": "Clear one small surface or remove one unnecessary commitment.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl12.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-gentle-tide",
+    "code": "hl13",
+    "deck": "hidden-laws",
+    "number": "XIII",
+    "name": "The Gentle Tide",
+    "reading": "You can work with change without controlling every outcome.",
+    "action": "Name what you can influence today and act on just that part.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl13.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-visible-star",
+    "code": "hl14",
+    "deck": "hidden-laws",
+    "number": "XIV",
+    "name": "The Visible Star",
+    "reading": "Letting your work be seen gives other people a chance to respond.",
+    "action": "Share one finished piece, useful idea, or honest offer.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl14.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-listening-ear",
+    "code": "hl15",
+    "deck": "hidden-laws",
+    "number": "XV",
+    "name": "The Listening Ear",
+    "reading": "Good opportunities often begin with understanding. Listen before deciding what is needed.",
+    "action": "Ask a thoughtful question and listen without preparing your reply.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl15.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-brave-question",
+    "code": "hl16",
+    "deck": "hidden-laws",
+    "number": "XVI",
+    "name": "The Brave Question",
+    "reading": "A clear request can open a conversation that silence cannot.",
+    "action": "Ask directly for information, help, a referral, or an opportunity.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl16.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-fair-price",
+    "code": "hl17",
+    "deck": "hidden-laws",
+    "number": "XVII",
+    "name": "The Fair Price",
+    "reading": "A price can acknowledge materials, effort, skill, and time. Clear terms support both sides.",
+    "action": "Review one price or estimate using your actual costs and time.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl17.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-closed-chapter",
+    "code": "hl18",
+    "deck": "hidden-laws",
+    "number": "XVIII",
+    "name": "The Closed Chapter",
+    "reading": "Letting go may leave an unfamiliar space. You can honor the past without carrying every part forward.",
+    "action": "Name one outdated obligation or story and a practical way to release it.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl18.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-resting-sun",
+    "code": "hl19",
+    "deck": "hidden-laws",
+    "number": "XIX",
+    "name": "The Resting Sun",
+    "reading": "Rest supports the person doing the work. It is part of a sustainable rhythm.",
+    "action": "Schedule fifteen minutes of rest without a screen or a task.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl19.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-patient-garden",
+    "code": "hl20",
+    "deck": "hidden-laws",
+    "number": "XX",
+    "name": "The Patient Garden",
+    "reading": "Some results take time to become visible. Tend what you can before judging the harvest.",
+    "action": "Take one useful step whose benefit may arrive later.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl20.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-unwritten-page",
+    "code": "hl21",
+    "deck": "hidden-laws",
+    "number": "XXI",
+    "name": "The Unwritten Page",
+    "reading": "Your next choice does not have to repeat the last one. A new response can be practiced.",
+    "action": "Choose a kinder or more useful response to one recurring situation.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl21.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-small-victory",
+    "code": "hl22",
+    "deck": "hidden-laws",
+    "number": "XXII",
+    "name": "The Small Victory",
+    "reading": "Acknowledging progress can help you recognize what is working.",
+    "action": "Record one small win and the action that made it possible.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl22.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-shared-light",
+    "code": "hl23",
+    "deck": "hidden-laws",
+    "number": "XXIII",
+    "name": "The Shared Light",
+    "reading": "Knowledge and kindness can travel farther when they are shared.",
+    "action": "Offer one useful tip, introduction, or thoughtful encouragement.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl23.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-useful-treasure",
+    "code": "hl24",
+    "deck": "hidden-laws",
+    "number": "XXIV",
+    "name": "The Useful Treasure",
+    "reading": "A resource becomes valuable through the way it is used. Begin with what is already within reach.",
+    "action": "Use one tool, skill, material, or connection you already have.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl24.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-changing-path",
+    "code": "hl25",
+    "deck": "hidden-laws",
+    "number": "XXV",
+    "name": "The Changing Path",
+    "reading": "A method can change while your intention remains. Adaptation is a form of attention.",
+    "action": "Change one part of an approach that is not helping.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl25.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-grounded-moon",
+    "code": "hl26",
+    "deck": "hidden-laws",
+    "number": "XXVI",
+    "name": "The Grounded Moon",
+    "reading": "Imagination becomes useful when it meets an actual next step.",
+    "action": "Write your idea beside its first action, likely cost, and realistic date.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl26.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-wise-body",
+    "code": "hl27",
+    "deck": "hidden-laws",
+    "number": "XXVII",
+    "name": "The Wise Body",
+    "reading": "Your energy has limits and signals. Listening can help you make a more workable plan.",
+    "action": "Check in with hunger, thirst, fatigue, and tension; respond to one need.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl27.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-unexpected-gift",
+    "code": "hl28",
+    "deck": "hidden-laws",
+    "number": "XXVIII",
+    "name": "The Unexpected Gift",
+    "reading": "An opportunity may arrive in an unfamiliar form. Curiosity can come before commitment.",
+    "action": "Explore one unfamiliar idea, while checking whether it fits your needs.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl28.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-meaningful-wealth",
+    "code": "hl29",
+    "deck": "hidden-laws",
+    "number": "XXIX",
+    "name": "The Meaningful Wealth",
+    "reading": "Enough has a personal shape. Include time, relationships, creativity, and wellbeing in your definition.",
+    "action": "Write what a richer life means to you beyond an amount of money.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl29.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-returning-dawn",
+    "code": "hl30",
+    "deck": "hidden-laws",
+    "number": "XXX",
+    "name": "The Returning Dawn",
+    "reading": "A difficult day does not erase your ability to begin again.",
+    "action": "Restart one useful practice today without punishing yourself for the gap.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl30.webp",
+    "subtitle": "Abundance & Inner Power"
+  },
+  {
+    "slug": "hidden-laws-the-living-mystery",
+    "code": "hl31",
+    "deck": "hidden-laws",
+    "number": "XXXI",
+    "name": "The Living Mystery",
+    "reading": "You can stay open to wonder and still make thoughtful choices. The future is shaped one response at a time.",
+    "action": "Choose one promise you can keep today, then leave room for what you cannot predict.",
+    "keywords": [
+      "reflection",
+      "abundance",
+      "daily action"
+    ],
+    "image": "/images/hidden-laws/hl31.webp",
+    "subtitle": "Abundance & Inner Power"
+  }
+]

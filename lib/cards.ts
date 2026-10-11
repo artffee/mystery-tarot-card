@@ -2,6 +2,8 @@ export type Deck = {slug:string; name:string; code:string; line:string; story:st
 import { officeCardData } from "@/lib/office-cards";
 import { cosmicDecks } from "@/lib/cosmic-decks";
 import cosmicCardData from "@/lib/cosmic-card-data.json";
+import miamiFlamingoCardData from "@/lib/miami-flamingo-card-data.json";
+import hiddenLawsCardData from "@/lib/hidden-laws-card-data.json";
 import abundanceCardData from "@/lib/abundance-card-data.json";
 import ritualCardData from "@/lib/ritual-card-data.json";
 import coffeeCardData from "@/lib/coffee-card-data.json";
@@ -10,6 +12,8 @@ export type Card = {slug:string; code:string; deck:string; number:string; name:s
 const legacyPowerAnimalsDeck: Deck = {slug:"power-animals",name:"Power Animals",code:"PA",line:"Gentle courage for growing minds.",story:"Friendly animal companions offer simple, uplifting reflections to enjoy together.",tone:"For families",symbol:"✦",color:"animals"};
 const legacyDolphin: Card = {slug:"power-animals-dolphin",code:"pa05",deck:"power-animals",number:"05",name:"Dolphin",reading:"You can be brave and playful at the same time. Ask a friend to explore something new with you.",full:"Dolphin reminds us that connection can make a new adventure feel easier. Share a question, a game, or a kind word today.",keywords:["friendship","play","courage"]};
 export const decks: Deck[] = [
+  {slug:"miami-flamingo",name:"Miami Flamingo Art Deco Tarot",code:"MF",line:"78 flamingo visions from a magical South Beach.",story:"Pink flamingos wander through turquoise tides, moonlit palms and gilded South Beach architecture. This complete tarot deck brings all 22 Major Arcana and 56 Minor Arcana into an elegant Miami Art Deco world.",tone:"Miami Art Deco Edition",symbol:"✧",color:"miami",complete:true,cardCount:78,coverCard:"mf17",back:"/images/miami-flamingo/common-back.webp",note:"The complete 78-card tarot includes a matching ornamental back, individual fronts and duplex US Letter/A4 print sheets. Card size: 2.5 x 3.75 inches. Print your paper-size range at 100% and flip on the long edge. Gold is printed color.",downloads:[{label:"Complete 78-card deck & print sheets",file:"Miami_Flamingo_Art_Deco_78_Card_Tarot.pdf"}]},
+  {"slug": "hidden-laws", "name": "The Hidden Laws", "code": "HL", "line": "31 celestial collages. One grounded action each day.", "story": "An original 31-card oracle for abundance and inner power. Engraved moons, golden threads, strange staircases and torn astronomical manuscripts open a world of quiet wonder. Each image carries a thoughtful invitation and a practical daily action.", "tone": "Celestial Collage Edition", "symbol": "\u2727", "color": "hidden-laws", "complete": true, "cardCount": 31, "coverCard": "hl01", "note": "A 31-card reflection oracle. The full kit includes individual illustrated fronts and message backs, plus duplex US Letter and A4 sheets with trim marks. Cards are 2.5 \u00d7 3.75 inches. Print your paper-size range at 100%, long-edge binding. The gold is printed color.", "downloads": [{"label": "Full deck & Letter/A4 print kit", "file": "The_Hidden_Laws_31_Cards_and_Print_Kit.pdf"}]},
   {"slug": "moonlit-rituals", "name": "Moonlit Rituals", "code": "MR", "line": "22 enchanted stories. A ritual for you.", "story": "Enter a gothic fairy-tale forest of moonlit roses, ravens, enchanted castles and antique gold. Each of the 22 illustrated cards offers a gentle ritual in English, a closing affirmation and a question to reflect on.", "tone": "Gothic Fairy-Tale Edition", "symbol": "\u263e", "color": "moonlit", "complete": true, "cardCount": 22, "coverCard": "mr01", "back": "/images/moonlit-rituals/common-back.webp", "note": "This is a 22-card ritual oracle. Each print card has its own instruction reverse; an ornamental matching back is also included in the complete kit. Print at 100% with duplex long-edge binding.", "downloads": [{"label": "Full 22-card deck", "file": "Moonlit_Rituals_22_Card_Deck.pdf"}, {"label": "Print \u00b7 US Letter", "file": "Moonlit_Rituals_US_Letter.pdf"}, {"label": "Print \u00b7 A4", "file": "Moonlit_Rituals_A4.pdf"}, {"label": "Ritual & reflection guide", "file": "Moonlit_Rituals_Ritual_Guide.pdf"}]},
   ...cosmicDecks,
   {slug:"balkan",name:"Balkan Mountain Tarot",code:"BK",line:"Old mountains. New perspectives.",story:"A collection shaped by rugged peaks, folk memory, and the quiet courage it takes to begin again.",tone:"Mountain lore",symbol:"✳",color:"balkan"},
@@ -20,6 +24,8 @@ export const decks: Deck[] = [
   {slug:"birthday",name:"Birthday Tarot",code:"BD",line:"A wish for the year ahead.",story:"Three celebratory cards made for the guest of honor: a wish, a moment shared, and a bright new chapter. Explore the readings and imagine a personalized card for every guest.",tone:"A birthday wish",symbol:"✧",color:"birthday"}
 ];
 export const cards: Card[] = [
+  ...miamiFlamingoCardData,
+  ...hiddenLawsCardData,
   ...abundanceCardData,
   ...ritualCardData,
   ...cosmicCardData,
@@ -41,5 +47,5 @@ const cardByCode = new Map([...cards, legacyDolphin, legacyMotivation].map(c => 
 export const getDeck = (slug:string) => deckBySlug.get(slug);
 export const getCard = (slug:string) => cardBySlug.get(slug);
 export const getCardByCode = (code:string) => cardByCode.get(code.toLowerCase());
-export const everydayDecks = ["moonlit-rituals", "balkan", "coffee", "power-animal-divine", "motivation", "office", "coloring", "birthday"]
+export const everydayDecks = ["miami-flamingo", "hidden-laws", "moonlit-rituals", "balkan", "coffee", "power-animal-divine", "motivation", "office", "coloring", "birthday"]
   .map(getDeck).filter((deck): deck is Deck => Boolean(deck));

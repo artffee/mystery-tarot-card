@@ -1,0 +1,1328 @@
+[
+  {
+    "slug": "miami-flamingo-the-fool",
+    "code": "mf00",
+    "deck": "miami-flamingo",
+    "number": "0",
+    "name": "The Fool",
+    "reading": "A new shoreline is waiting. Let curiosity lead you into one small, wholehearted beginning.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 0,
+    "image": "/images/miami-flamingo/mf00.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-magician",
+    "code": "mf01",
+    "deck": "miami-flamingo",
+    "number": "1",
+    "name": "The Magician",
+    "reading": "You already have useful tools. Bring your attention, imagination, and effort together.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 1,
+    "image": "/images/miami-flamingo/mf01.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-high-priestess",
+    "code": "mf02",
+    "deck": "miami-flamingo",
+    "number": "2",
+    "name": "The High Priestess",
+    "reading": "Let the city quiet down. Listen for the answer beneath your first reaction.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 2,
+    "image": "/images/miami-flamingo/mf02.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-empress",
+    "code": "mf03",
+    "deck": "miami-flamingo",
+    "number": "3",
+    "name": "The Empress",
+    "reading": "Make room for beauty and care. What you nurture with patience can begin to flourish.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 3,
+    "image": "/images/miami-flamingo/mf03.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-emperor",
+    "code": "mf04",
+    "deck": "miami-flamingo",
+    "number": "4",
+    "name": "The Emperor",
+    "reading": "Give your vision a strong foundation. Clear boundaries can protect what matters.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 4,
+    "image": "/images/miami-flamingo/mf04.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-hierophant",
+    "code": "mf05",
+    "deck": "miami-flamingo",
+    "number": "5",
+    "name": "The Hierophant",
+    "reading": "Learn from a trusted tradition, then choose which lessons belong in your own life.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 5,
+    "image": "/images/miami-flamingo/mf05.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-lovers",
+    "code": "mf06",
+    "deck": "miami-flamingo",
+    "number": "6",
+    "name": "The Lovers",
+    "reading": "Choose a connection that welcomes your whole self. Let your actions reflect your values.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 6,
+    "image": "/images/miami-flamingo/mf06.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-chariot",
+    "code": "mf07",
+    "deck": "miami-flamingo",
+    "number": "7",
+    "name": "The Chariot",
+    "reading": "Set your direction and gather your energy. Steady focus carries you farther than scattered speed.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 7,
+    "image": "/images/miami-flamingo/mf07.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-strength",
+    "code": "mf08",
+    "deck": "miami-flamingo",
+    "number": "8",
+    "name": "Strength",
+    "reading": "Meet a difficult moment with calm courage. Gentleness can be a powerful kind of strength.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 8,
+    "image": "/images/miami-flamingo/mf08.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-hermit",
+    "code": "mf09",
+    "deck": "miami-flamingo",
+    "number": "9",
+    "name": "The Hermit",
+    "reading": "Step away from the noise for a while. Your own light may be easier to see in quiet.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 9,
+    "image": "/images/miami-flamingo/mf09.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-wheel-of-fortune",
+    "code": "mf10",
+    "deck": "miami-flamingo",
+    "number": "10",
+    "name": "Wheel of Fortune",
+    "reading": "The tide is turning. Stay flexible and notice which opportunities are opening.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 10,
+    "image": "/images/miami-flamingo/mf10.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-justice",
+    "code": "mf11",
+    "deck": "miami-flamingo",
+    "number": "11",
+    "name": "Justice",
+    "reading": "Look at the facts with a clear mind. A fair decision considers both care and consequence.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 11,
+    "image": "/images/miami-flamingo/mf11.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-hanged-man",
+    "code": "mf12",
+    "deck": "miami-flamingo",
+    "number": "12",
+    "name": "The Hanged Man",
+    "reading": "Pause before pushing forward. A different angle may reveal a path you could not see.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 12,
+    "image": "/images/miami-flamingo/mf12.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-death",
+    "code": "mf13",
+    "deck": "miami-flamingo",
+    "number": "13",
+    "name": "Death",
+    "reading": "Let an old chapter close. Change creates room for a more honest beginning.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 13,
+    "image": "/images/miami-flamingo/mf13.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-temperance",
+    "code": "mf14",
+    "deck": "miami-flamingo",
+    "number": "14",
+    "name": "Temperance",
+    "reading": "Find a rhythm that blends effort with rest. Balance grows through small adjustments.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 14,
+    "image": "/images/miami-flamingo/mf14.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-devil",
+    "code": "mf15",
+    "deck": "miami-flamingo",
+    "number": "15",
+    "name": "The Devil",
+    "reading": "Notice what has begun to control your choices. You can loosen a habit one conscious step at a time.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 15,
+    "image": "/images/miami-flamingo/mf15.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-tower",
+    "code": "mf16",
+    "deck": "miami-flamingo",
+    "number": "16",
+    "name": "The Tower",
+    "reading": "A shaky structure needs attention. Face what is changing and build on firmer ground.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 16,
+    "image": "/images/miami-flamingo/mf16.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-star",
+    "code": "mf17",
+    "deck": "miami-flamingo",
+    "number": "17",
+    "name": "The Star",
+    "reading": "Hope returns like a star over the ocean. Give yourself time, care, and a gentle next step.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 17,
+    "image": "/images/miami-flamingo/mf17.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-moon",
+    "code": "mf18",
+    "deck": "miami-flamingo",
+    "number": "18",
+    "name": "The Moon",
+    "reading": "The whole picture may still be hidden. Let uncertainty slow your judgement without silencing your intuition.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 18,
+    "image": "/images/miami-flamingo/mf18.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-sun",
+    "code": "mf19",
+    "deck": "miami-flamingo",
+    "number": "19",
+    "name": "The Sun",
+    "reading": "Welcome a moment of warmth and clarity. Share the joy that feels real to you.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 19,
+    "image": "/images/miami-flamingo/mf19.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-judgement",
+    "code": "mf20",
+    "deck": "miami-flamingo",
+    "number": "20",
+    "name": "Judgement",
+    "reading": "Listen to the invitation to begin again. What you have learned can guide your next chapter.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 20,
+    "image": "/images/miami-flamingo/mf20.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-the-world",
+    "code": "mf21",
+    "deck": "miami-flamingo",
+    "number": "21",
+    "name": "The World",
+    "reading": "Celebrate what you have completed. Carry its lessons with you into a wider world.",
+    "keywords": [
+      "Miami",
+      "Major Arcana",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 21,
+    "image": "/images/miami-flamingo/mf21.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ace-of-wands",
+    "code": "mf22",
+    "deck": "miami-flamingo",
+    "number": "Ace",
+    "name": "Ace of Wands",
+    "reading": "Let a fresh idea find its first real expression.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 22,
+    "image": "/images/miami-flamingo/mf22.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-two-of-wands",
+    "code": "mf23",
+    "deck": "miami-flamingo",
+    "number": "Two",
+    "name": "Two of Wands",
+    "reading": "Look beyond the familiar and choose a direction worth exploring.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 23,
+    "image": "/images/miami-flamingo/mf23.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-three-of-wands",
+    "code": "mf24",
+    "deck": "miami-flamingo",
+    "number": "Three",
+    "name": "Three of Wands",
+    "reading": "Your effort is reaching outward. Watch for the next useful opportunity.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 24,
+    "image": "/images/miami-flamingo/mf24.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-four-of-wands",
+    "code": "mf25",
+    "deck": "miami-flamingo",
+    "number": "Four",
+    "name": "Four of Wands",
+    "reading": "Pause to celebrate a foundation you have built with others.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 25,
+    "image": "/images/miami-flamingo/mf25.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-five-of-wands",
+    "code": "mf26",
+    "deck": "miami-flamingo",
+    "number": "Five",
+    "name": "Five of Wands",
+    "reading": "Different voices can create friction. Make room for a fair, lively exchange.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 26,
+    "image": "/images/miami-flamingo/mf26.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-six-of-wands",
+    "code": "mf27",
+    "deck": "miami-flamingo",
+    "number": "Six",
+    "name": "Six of Wands",
+    "reading": "Receive recognition with grace, and remember those who helped you.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 27,
+    "image": "/images/miami-flamingo/mf27.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-seven-of-wands",
+    "code": "mf28",
+    "deck": "miami-flamingo",
+    "number": "Seven",
+    "name": "Seven of Wands",
+    "reading": "Stand by what matters while staying open to useful feedback.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 28,
+    "image": "/images/miami-flamingo/mf28.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-eight-of-wands",
+    "code": "mf29",
+    "deck": "miami-flamingo",
+    "number": "Eight",
+    "name": "Eight of Wands",
+    "reading": "Events are gathering speed. Give your energy a clear destination.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 29,
+    "image": "/images/miami-flamingo/mf29.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-nine-of-wands",
+    "code": "mf30",
+    "deck": "miami-flamingo",
+    "number": "Nine",
+    "name": "Nine of Wands",
+    "reading": "Protect your energy without closing every door. You have learned resilience.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 30,
+    "image": "/images/miami-flamingo/mf30.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ten-of-wands",
+    "code": "mf31",
+    "deck": "miami-flamingo",
+    "number": "Ten",
+    "name": "Ten of Wands",
+    "reading": "Share the load. Commitment becomes healthier when responsibility is balanced.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 31,
+    "image": "/images/miami-flamingo/mf31.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-page-of-wands",
+    "code": "mf32",
+    "deck": "miami-flamingo",
+    "number": "Page",
+    "name": "Page of Wands",
+    "reading": "Follow a creative question with playful curiosity.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 32,
+    "image": "/images/miami-flamingo/mf32.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-knight-of-wands",
+    "code": "mf33",
+    "deck": "miami-flamingo",
+    "number": "Knight",
+    "name": "Knight of Wands",
+    "reading": "Move boldly toward inspiration, with enough care to keep your footing.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 33,
+    "image": "/images/miami-flamingo/mf33.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-queen-of-wands",
+    "code": "mf34",
+    "deck": "miami-flamingo",
+    "number": "Queen",
+    "name": "Queen of Wands",
+    "reading": "Let warmth and confidence make space for your own creative voice.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 34,
+    "image": "/images/miami-flamingo/mf34.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-king-of-wands",
+    "code": "mf35",
+    "deck": "miami-flamingo",
+    "number": "King",
+    "name": "King of Wands",
+    "reading": "Lead with a clear vision and encourage others to contribute.",
+    "keywords": [
+      "Miami",
+      "Wands",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 35,
+    "image": "/images/miami-flamingo/mf35.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ace-of-cups",
+    "code": "mf36",
+    "deck": "miami-flamingo",
+    "number": "Ace",
+    "name": "Ace of Cups",
+    "reading": "Make room for a new feeling or a moment of sincere connection.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 36,
+    "image": "/images/miami-flamingo/mf36.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-two-of-cups",
+    "code": "mf37",
+    "deck": "miami-flamingo",
+    "number": "Two",
+    "name": "Two of Cups",
+    "reading": "Meet someone with openness and mutual respect.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 37,
+    "image": "/images/miami-flamingo/mf37.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-three-of-cups",
+    "code": "mf38",
+    "deck": "miami-flamingo",
+    "number": "Three",
+    "name": "Three of Cups",
+    "reading": "Enjoy friendship, shared happiness, and the people who lift your spirit.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 38,
+    "image": "/images/miami-flamingo/mf38.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-four-of-cups",
+    "code": "mf39",
+    "deck": "miami-flamingo",
+    "number": "Four",
+    "name": "Four of Cups",
+    "reading": "Look gently at what you have overlooked while feeling withdrawn.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 39,
+    "image": "/images/miami-flamingo/mf39.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-five-of-cups",
+    "code": "mf40",
+    "deck": "miami-flamingo",
+    "number": "Five",
+    "name": "Five of Cups",
+    "reading": "Acknowledge a disappointment, then notice what still remains.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 40,
+    "image": "/images/miami-flamingo/mf40.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-six-of-cups",
+    "code": "mf41",
+    "deck": "miami-flamingo",
+    "number": "Six",
+    "name": "Six of Cups",
+    "reading": "Receive the kindness of a familiar memory without living only in the past.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 41,
+    "image": "/images/miami-flamingo/mf41.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-seven-of-cups",
+    "code": "mf42",
+    "deck": "miami-flamingo",
+    "number": "Seven",
+    "name": "Seven of Cups",
+    "reading": "Name what each tempting choice would mean in everyday life.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 42,
+    "image": "/images/miami-flamingo/mf42.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-eight-of-cups",
+    "code": "mf43",
+    "deck": "miami-flamingo",
+    "number": "Eight",
+    "name": "Eight of Cups",
+    "reading": "Leave what no longer nourishes you and seek a deeper connection.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 43,
+    "image": "/images/miami-flamingo/mf43.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-nine-of-cups",
+    "code": "mf44",
+    "deck": "miami-flamingo",
+    "number": "Nine",
+    "name": "Nine of Cups",
+    "reading": "Let yourself appreciate a wish or pleasure that has come into reach.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 44,
+    "image": "/images/miami-flamingo/mf44.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ten-of-cups",
+    "code": "mf45",
+    "deck": "miami-flamingo",
+    "number": "Ten",
+    "name": "Ten of Cups",
+    "reading": "Belonging grows through ordinary acts of care and shared joy.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 45,
+    "image": "/images/miami-flamingo/mf45.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-page-of-cups",
+    "code": "mf46",
+    "deck": "miami-flamingo",
+    "number": "Page",
+    "name": "Page of Cups",
+    "reading": "Approach your feelings with curiosity and a little tenderness.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 46,
+    "image": "/images/miami-flamingo/mf46.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-knight-of-cups",
+    "code": "mf47",
+    "deck": "miami-flamingo",
+    "number": "Knight",
+    "name": "Knight of Cups",
+    "reading": "Offer a thoughtful gesture while keeping your intentions honest.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 47,
+    "image": "/images/miami-flamingo/mf47.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-queen-of-cups",
+    "code": "mf48",
+    "deck": "miami-flamingo",
+    "number": "Queen",
+    "name": "Queen of Cups",
+    "reading": "Listen deeply, and include your own needs in your compassion.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 48,
+    "image": "/images/miami-flamingo/mf48.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-king-of-cups",
+    "code": "mf49",
+    "deck": "miami-flamingo",
+    "number": "King",
+    "name": "King of Cups",
+    "reading": "Let emotional steadiness guide a caring response.",
+    "keywords": [
+      "Miami",
+      "Cups",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 49,
+    "image": "/images/miami-flamingo/mf49.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ace-of-swords",
+    "code": "mf50",
+    "deck": "miami-flamingo",
+    "number": "Ace",
+    "name": "Ace of Swords",
+    "reading": "Name the truth clearly. A precise thought can open a new direction.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 50,
+    "image": "/images/miami-flamingo/mf50.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-two-of-swords",
+    "code": "mf51",
+    "deck": "miami-flamingo",
+    "number": "Two",
+    "name": "Two of Swords",
+    "reading": "A decision needs attention. Gather information and hear your own judgement.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 51,
+    "image": "/images/miami-flamingo/mf51.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-three-of-swords",
+    "code": "mf52",
+    "deck": "miami-flamingo",
+    "number": "Three",
+    "name": "Three of Swords",
+    "reading": "Give a painful truth space to be felt and understood.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 52,
+    "image": "/images/miami-flamingo/mf52.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-four-of-swords",
+    "code": "mf53",
+    "deck": "miami-flamingo",
+    "number": "Four",
+    "name": "Four of Swords",
+    "reading": "Rest your mind before asking it for another difficult answer.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 53,
+    "image": "/images/miami-flamingo/mf53.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-five-of-swords",
+    "code": "mf54",
+    "deck": "miami-flamingo",
+    "number": "Five",
+    "name": "Five of Swords",
+    "reading": "Consider whether winning an argument would damage something more valuable.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 54,
+    "image": "/images/miami-flamingo/mf54.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-six-of-swords",
+    "code": "mf55",
+    "deck": "miami-flamingo",
+    "number": "Six",
+    "name": "Six of Swords",
+    "reading": "Move toward a calmer situation while carrying the lessons you need.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 55,
+    "image": "/images/miami-flamingo/mf55.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-seven-of-swords",
+    "code": "mf56",
+    "deck": "miami-flamingo",
+    "number": "Seven",
+    "name": "Seven of Swords",
+    "reading": "Use strategy with integrity. Ask whether concealment is helping or harming.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 56,
+    "image": "/images/miami-flamingo/mf56.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-eight-of-swords",
+    "code": "mf57",
+    "deck": "miami-flamingo",
+    "number": "Eight",
+    "name": "Eight of Swords",
+    "reading": "Check which limits are real and which assumptions can be questioned.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 57,
+    "image": "/images/miami-flamingo/mf57.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-nine-of-swords",
+    "code": "mf58",
+    "deck": "miami-flamingo",
+    "number": "Nine",
+    "name": "Nine of Swords",
+    "reading": "Bring a worry into daylight. Support can make the burden easier to carry.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 58,
+    "image": "/images/miami-flamingo/mf58.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ten-of-swords",
+    "code": "mf59",
+    "deck": "miami-flamingo",
+    "number": "Ten",
+    "name": "Ten of Swords",
+    "reading": "A difficult chapter is ending. Begin with care rather than demanding instant recovery.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 59,
+    "image": "/images/miami-flamingo/mf59.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-page-of-swords",
+    "code": "mf60",
+    "deck": "miami-flamingo",
+    "number": "Page",
+    "name": "Page of Swords",
+    "reading": "Ask a clear question and stay willing to learn.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 60,
+    "image": "/images/miami-flamingo/mf60.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-knight-of-swords",
+    "code": "mf61",
+    "deck": "miami-flamingo",
+    "number": "Knight",
+    "name": "Knight of Swords",
+    "reading": "Speak directly, with enough patience to understand the other side.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 61,
+    "image": "/images/miami-flamingo/mf61.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-queen-of-swords",
+    "code": "mf62",
+    "deck": "miami-flamingo",
+    "number": "Queen",
+    "name": "Queen of Swords",
+    "reading": "Let discernment and honest boundaries protect your peace.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 62,
+    "image": "/images/miami-flamingo/mf62.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-king-of-swords",
+    "code": "mf63",
+    "deck": "miami-flamingo",
+    "number": "King",
+    "name": "King of Swords",
+    "reading": "Make a thoughtful decision using clear evidence and fair judgement.",
+    "keywords": [
+      "Miami",
+      "Swords",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 63,
+    "image": "/images/miami-flamingo/mf63.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ace-of-pentacles",
+    "code": "mf64",
+    "deck": "miami-flamingo",
+    "number": "Ace",
+    "name": "Ace of Pentacles",
+    "reading": "Give a practical opportunity a patient first step.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 64,
+    "image": "/images/miami-flamingo/mf64.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-two-of-pentacles",
+    "code": "mf65",
+    "deck": "miami-flamingo",
+    "number": "Two",
+    "name": "Two of Pentacles",
+    "reading": "Find a workable rhythm between changing responsibilities.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 65,
+    "image": "/images/miami-flamingo/mf65.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-three-of-pentacles",
+    "code": "mf66",
+    "deck": "miami-flamingo",
+    "number": "Three",
+    "name": "Three of Pentacles",
+    "reading": "Good work improves through cooperation and shared skill.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 66,
+    "image": "/images/miami-flamingo/mf66.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-four-of-pentacles",
+    "code": "mf67",
+    "deck": "miami-flamingo",
+    "number": "Four",
+    "name": "Four of Pentacles",
+    "reading": "Protect your resources while leaving room for generosity and growth.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 67,
+    "image": "/images/miami-flamingo/mf67.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-five-of-pentacles",
+    "code": "mf68",
+    "deck": "miami-flamingo",
+    "number": "Five",
+    "name": "Five of Pentacles",
+    "reading": "Seek practical support when a situation feels scarce or isolating.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 68,
+    "image": "/images/miami-flamingo/mf68.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-six-of-pentacles",
+    "code": "mf69",
+    "deck": "miami-flamingo",
+    "number": "Six",
+    "name": "Six of Pentacles",
+    "reading": "Let giving and receiving rest on dignity and fair exchange.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 69,
+    "image": "/images/miami-flamingo/mf69.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-seven-of-pentacles",
+    "code": "mf70",
+    "deck": "miami-flamingo",
+    "number": "Seven",
+    "name": "Seven of Pentacles",
+    "reading": "Review what your effort is growing before choosing the next investment.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 70,
+    "image": "/images/miami-flamingo/mf70.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-eight-of-pentacles",
+    "code": "mf71",
+    "deck": "miami-flamingo",
+    "number": "Eight",
+    "name": "Eight of Pentacles",
+    "reading": "Practice a skill with focused, sustainable care.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 71,
+    "image": "/images/miami-flamingo/mf71.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-nine-of-pentacles",
+    "code": "mf72",
+    "deck": "miami-flamingo",
+    "number": "Nine",
+    "name": "Nine of Pentacles",
+    "reading": "Enjoy the independence your patient work has helped you build.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 72,
+    "image": "/images/miami-flamingo/mf72.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-ten-of-pentacles",
+    "code": "mf73",
+    "deck": "miami-flamingo",
+    "number": "Ten",
+    "name": "Ten of Pentacles",
+    "reading": "Think about the lasting support you want to create for yourself and others.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 73,
+    "image": "/images/miami-flamingo/mf73.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-page-of-pentacles",
+    "code": "mf74",
+    "deck": "miami-flamingo",
+    "number": "Page",
+    "name": "Page of Pentacles",
+    "reading": "Learn something useful and put the lesson into practice.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 74,
+    "image": "/images/miami-flamingo/mf74.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-knight-of-pentacles",
+    "code": "mf75",
+    "deck": "miami-flamingo",
+    "number": "Knight",
+    "name": "Knight of Pentacles",
+    "reading": "Keep a dependable pace. Consistency can make a modest step valuable.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 75,
+    "image": "/images/miami-flamingo/mf75.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-queen-of-pentacles",
+    "code": "mf76",
+    "deck": "miami-flamingo",
+    "number": "Queen",
+    "name": "Queen of Pentacles",
+    "reading": "Care for your surroundings, resources, and everyday wellbeing.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 76,
+    "image": "/images/miami-flamingo/mf76.webp",
+    "subtitle": "Miami Art Deco Edition"
+  },
+  {
+    "slug": "miami-flamingo-king-of-pentacles",
+    "code": "mf77",
+    "deck": "miami-flamingo",
+    "number": "King",
+    "name": "King of Pentacles",
+    "reading": "Use experience to build stability and make responsible choices.",
+    "keywords": [
+      "Miami",
+      "Pentacles",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 77,
+    "image": "/images/miami-flamingo/mf77.webp",
+    "subtitle": "Miami Art Deco Edition"
+  }
+]
