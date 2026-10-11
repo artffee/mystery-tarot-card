@@ -6,28 +6,26 @@ import { decks } from "@/lib/cards";
 
 export default function Home() {
   return <SiteShell>
-    <section className="atelier-hero">
-      <div className="wrap atelier-hero-inner">
-        <div className="atelier-hero-heading">
-          <span className="eyebrow">MYSTERY TAROT CARD · GIFT A LITTLE WONDER</span>
-          <h1>A story in <em>every</em><br/>sealed card<span className="hero-period">.</span></h1>
+    <section className="colani-hero" aria-labelledby="home-heading">
+      <div className="wrap colani-hero-inner">
+        <div className="colani-hero-copy">
+          <span className="eyebrow colani-hero-eyebrow"><span aria-hidden="true"/> MYSTERY TAROT CARD · OBJECTS OF WONDER</span>
+          <h1 id="home-heading">A story in<br/><em>every</em><br/>sealed card<span>.</span></h1>
+          <p>Collect a card. Send a wish. Open a story made just for the moment.</p>
+          <div className="hero-actions">
+            <Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={17}/></Link>
+            <Link className="text-link" href="#reveal-card">Try a reveal <ArrowRight size={16}/></Link>
+          </div>
+          <span className="hero-footnote"><Sparkles size={16} aria-hidden="true"/> A surprise in every envelope · From $7/month</span>
         </div>
-        <div className="atelier-hero-bottom">
-          <div className="atelier-hero-display" aria-label="The Emperor tarot card and sealed envelope">
-            <span className="display-caption display-caption-top">THE BALKAN MOUNTAIN TAROT / IV</span>
-            <div className="display-card"><CardArt cardCode="bk04"/></div>
-            <img className="display-envelope" src="/mystery-tarot-logo.png" alt="Navy envelope with a gold star seal"/>
-            <span className="display-caption display-caption-bottom">A LITTLE MYSTERY TO KEEP OR SHARE</span>
-          </div>
-          <div className="atelier-hero-aside">
-            <span className="aside-star" aria-hidden="true">✳</span>
-            <p>Collect a card. Send a wish. Open a story made just for the moment.</p>
-            <div className="hero-actions">
-              <Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={17}/></Link>
-              <Link className="text-link" href="#reveal-card">Try a reveal <ArrowRight size={16}/></Link>
-            </div>
-            <span className="hero-footnote"><Sparkles size={16}/> A surprise in every envelope · From $7/month</span>
-          </div>
+        <div className="colani-stage">
+          <div className="colani-shell" aria-hidden="true"/>
+          <div className="colani-plinth" aria-hidden="true"/>
+          <span className="colani-pearl colani-pearl-one" aria-hidden="true"/>
+          <span className="colani-pearl colani-pearl-two" aria-hidden="true"/>
+          <div className="colani-back-card"><CardArt cardCode="aa02"/></div>
+          <div className="colani-front-card"><CardArt cardCode="pd17"/></div>
+          <Link href="#cosmic-decks" className="colani-stage-caption"><span><span className="colani-caption-label">THE COSMIC COLLECTION</span><strong>Four worlds. A new dimension.</strong></span><span className="colani-caption-arrow" aria-hidden="true"><ArrowRight size={18}/></span></Link>
         </div>
       </div>
     </section>
@@ -38,7 +36,7 @@ export default function Home() {
         <div className="offer-grid">
           <Link href="/products/mystery-tarot-club" className="offer-card">
             <div className="offer-visual offer-visual-club" aria-hidden="true">
-              <div className="offer-art-pair"><div className="offer-art-back"><CardArt cardCode="bk17" compact/></div><div className="offer-art-front"><CardArt cardCode="pd17" compact/></div></div>
+              <div className="offer-art-pair"><div className="offer-art-back"><CardArt cardCode="aa02" compact/></div><div className="offer-art-front"><CardArt cardCode="pd17" compact/></div></div>
             </div>
             <div className="offer-content">
               <span className="offer-kicker"><span>01</span> The ritual</span>
