@@ -1,0 +1,1328 @@
+[
+  {
+    "deck": "midnight-cathedral",
+    "number": "0",
+    "name": "The Fool",
+    "reading": "A new doorway is opening. Let curiosity lead you into one small, wholehearted beginning.",
+    "suit": "Major Arcana",
+    "index": 0,
+    "slug": "midnight-cathedral-the-fool",
+    "code": "mc00",
+    "image": "/images/midnight-cathedral/mc00.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "1",
+    "name": "The Magician",
+    "reading": "You already have useful tools. Bring your attention, imagination, and effort together.",
+    "suit": "Major Arcana",
+    "index": 1,
+    "slug": "midnight-cathedral-the-magician",
+    "code": "mc01",
+    "image": "/images/midnight-cathedral/mc01.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "2",
+    "name": "The High Priestess",
+    "reading": "Let the city quiet down. Listen for the answer beneath your first reaction.",
+    "suit": "Major Arcana",
+    "index": 2,
+    "slug": "midnight-cathedral-the-high-priestess",
+    "code": "mc02",
+    "image": "/images/midnight-cathedral/mc02.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "3",
+    "name": "The Empress",
+    "reading": "Make room for beauty and care. What you nurture with patience can begin to flourish.",
+    "suit": "Major Arcana",
+    "index": 3,
+    "slug": "midnight-cathedral-the-empress",
+    "code": "mc03",
+    "image": "/images/midnight-cathedral/mc03.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "4",
+    "name": "The Emperor",
+    "reading": "Give your vision a strong foundation. Clear boundaries can protect what matters.",
+    "suit": "Major Arcana",
+    "index": 4,
+    "slug": "midnight-cathedral-the-emperor",
+    "code": "mc04",
+    "image": "/images/midnight-cathedral/mc04.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "5",
+    "name": "The Hierophant",
+    "reading": "Learn from a trusted tradition, then choose which lessons belong in your own life.",
+    "suit": "Major Arcana",
+    "index": 5,
+    "slug": "midnight-cathedral-the-hierophant",
+    "code": "mc05",
+    "image": "/images/midnight-cathedral/mc05.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "6",
+    "name": "The Lovers",
+    "reading": "Choose a connection that welcomes your whole self. Let your actions reflect your values.",
+    "suit": "Major Arcana",
+    "index": 6,
+    "slug": "midnight-cathedral-the-lovers",
+    "code": "mc06",
+    "image": "/images/midnight-cathedral/mc06.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "7",
+    "name": "The Chariot",
+    "reading": "Set your direction and gather your energy. Steady focus carries you farther than scattered speed.",
+    "suit": "Major Arcana",
+    "index": 7,
+    "slug": "midnight-cathedral-the-chariot",
+    "code": "mc07",
+    "image": "/images/midnight-cathedral/mc07.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "8",
+    "name": "Strength",
+    "reading": "Meet a difficult moment with calm courage. Gentleness can be a powerful kind of strength.",
+    "suit": "Major Arcana",
+    "index": 8,
+    "slug": "midnight-cathedral-strength",
+    "code": "mc08",
+    "image": "/images/midnight-cathedral/mc08.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "9",
+    "name": "The Hermit",
+    "reading": "Step away from the noise for a while. Your own light may be easier to see in quiet.",
+    "suit": "Major Arcana",
+    "index": 9,
+    "slug": "midnight-cathedral-the-hermit",
+    "code": "mc09",
+    "image": "/images/midnight-cathedral/mc09.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "10",
+    "name": "Wheel of Fortune",
+    "reading": "The wheel is turning. Stay flexible and notice which opportunities are opening.",
+    "suit": "Major Arcana",
+    "index": 10,
+    "slug": "midnight-cathedral-wheel-of-fortune",
+    "code": "mc10",
+    "image": "/images/midnight-cathedral/mc10.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "11",
+    "name": "Justice",
+    "reading": "Look at the facts with a clear mind. A fair decision considers both care and consequence.",
+    "suit": "Major Arcana",
+    "index": 11,
+    "slug": "midnight-cathedral-justice",
+    "code": "mc11",
+    "image": "/images/midnight-cathedral/mc11.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "12",
+    "name": "The Hanged Man",
+    "reading": "Pause before pushing forward. A different angle may reveal a path you could not see.",
+    "suit": "Major Arcana",
+    "index": 12,
+    "slug": "midnight-cathedral-the-hanged-man",
+    "code": "mc12",
+    "image": "/images/midnight-cathedral/mc12.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "13",
+    "name": "Death",
+    "reading": "Let an old chapter close. Change creates room for a more honest beginning.",
+    "suit": "Major Arcana",
+    "index": 13,
+    "slug": "midnight-cathedral-death",
+    "code": "mc13",
+    "image": "/images/midnight-cathedral/mc13.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "14",
+    "name": "Temperance",
+    "reading": "Find a rhythm that blends effort with rest. Balance grows through small adjustments.",
+    "suit": "Major Arcana",
+    "index": 14,
+    "slug": "midnight-cathedral-temperance",
+    "code": "mc14",
+    "image": "/images/midnight-cathedral/mc14.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "15",
+    "name": "The Devil",
+    "reading": "Notice what has begun to control your choices. You can loosen a habit one conscious step at a time.",
+    "suit": "Major Arcana",
+    "index": 15,
+    "slug": "midnight-cathedral-the-devil",
+    "code": "mc15",
+    "image": "/images/midnight-cathedral/mc15.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "16",
+    "name": "The Tower",
+    "reading": "A shaky structure needs attention. Face what is changing and build on firmer ground.",
+    "suit": "Major Arcana",
+    "index": 16,
+    "slug": "midnight-cathedral-the-tower",
+    "code": "mc16",
+    "image": "/images/midnight-cathedral/mc16.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "17",
+    "name": "The Star",
+    "reading": "Hope returns like a star above the cathedral. Give yourself time, care, and a gentle next step.",
+    "suit": "Major Arcana",
+    "index": 17,
+    "slug": "midnight-cathedral-the-star",
+    "code": "mc17",
+    "image": "/images/midnight-cathedral/mc17.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "18",
+    "name": "The Moon",
+    "reading": "The whole picture may still be hidden. Let uncertainty slow your judgement without silencing your intuition.",
+    "suit": "Major Arcana",
+    "index": 18,
+    "slug": "midnight-cathedral-the-moon",
+    "code": "mc18",
+    "image": "/images/midnight-cathedral/mc18.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "19",
+    "name": "The Sun",
+    "reading": "Welcome a moment of warmth and clarity. Share the joy that feels real to you.",
+    "suit": "Major Arcana",
+    "index": 19,
+    "slug": "midnight-cathedral-the-sun",
+    "code": "mc19",
+    "image": "/images/midnight-cathedral/mc19.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "20",
+    "name": "Judgement",
+    "reading": "Listen to the invitation to begin again. What you have learned can guide your next chapter.",
+    "suit": "Major Arcana",
+    "index": 20,
+    "slug": "midnight-cathedral-judgement",
+    "code": "mc20",
+    "image": "/images/midnight-cathedral/mc20.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "21",
+    "name": "The World",
+    "reading": "Celebrate what you have completed. Carry its lessons with you into a wider world.",
+    "suit": "Major Arcana",
+    "index": 21,
+    "slug": "midnight-cathedral-the-world",
+    "code": "mc21",
+    "image": "/images/midnight-cathedral/mc21.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Major Arcana",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ace",
+    "name": "Ace of Wands",
+    "reading": "Let a fresh idea find its first real expression.",
+    "suit": "Wands",
+    "index": 22,
+    "slug": "midnight-cathedral-ace-of-wands",
+    "code": "mc22",
+    "image": "/images/midnight-cathedral/mc22.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Two",
+    "name": "Two of Wands",
+    "reading": "Look beyond the familiar and choose a direction worth exploring.",
+    "suit": "Wands",
+    "index": 23,
+    "slug": "midnight-cathedral-two-of-wands",
+    "code": "mc23",
+    "image": "/images/midnight-cathedral/mc23.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Three",
+    "name": "Three of Wands",
+    "reading": "Your effort is reaching outward. Watch for the next useful opportunity.",
+    "suit": "Wands",
+    "index": 24,
+    "slug": "midnight-cathedral-three-of-wands",
+    "code": "mc24",
+    "image": "/images/midnight-cathedral/mc24.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Four",
+    "name": "Four of Wands",
+    "reading": "Pause to celebrate a foundation you have built with others.",
+    "suit": "Wands",
+    "index": 25,
+    "slug": "midnight-cathedral-four-of-wands",
+    "code": "mc25",
+    "image": "/images/midnight-cathedral/mc25.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Five",
+    "name": "Five of Wands",
+    "reading": "Different voices can create friction. Make room for a fair, lively exchange.",
+    "suit": "Wands",
+    "index": 26,
+    "slug": "midnight-cathedral-five-of-wands",
+    "code": "mc26",
+    "image": "/images/midnight-cathedral/mc26.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Six",
+    "name": "Six of Wands",
+    "reading": "Receive recognition with grace, and remember those who helped you.",
+    "suit": "Wands",
+    "index": 27,
+    "slug": "midnight-cathedral-six-of-wands",
+    "code": "mc27",
+    "image": "/images/midnight-cathedral/mc27.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Seven",
+    "name": "Seven of Wands",
+    "reading": "Stand by what matters while staying open to useful feedback.",
+    "suit": "Wands",
+    "index": 28,
+    "slug": "midnight-cathedral-seven-of-wands",
+    "code": "mc28",
+    "image": "/images/midnight-cathedral/mc28.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Eight",
+    "name": "Eight of Wands",
+    "reading": "Events are gathering speed. Give your energy a clear destination.",
+    "suit": "Wands",
+    "index": 29,
+    "slug": "midnight-cathedral-eight-of-wands",
+    "code": "mc29",
+    "image": "/images/midnight-cathedral/mc29.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Nine",
+    "name": "Nine of Wands",
+    "reading": "Protect your energy without closing every door. You have learned resilience.",
+    "suit": "Wands",
+    "index": 30,
+    "slug": "midnight-cathedral-nine-of-wands",
+    "code": "mc30",
+    "image": "/images/midnight-cathedral/mc30.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ten",
+    "name": "Ten of Wands",
+    "reading": "Share the load. Commitment becomes healthier when responsibility is balanced.",
+    "suit": "Wands",
+    "index": 31,
+    "slug": "midnight-cathedral-ten-of-wands",
+    "code": "mc31",
+    "image": "/images/midnight-cathedral/mc31.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Page",
+    "name": "Page of Wands",
+    "reading": "Follow a creative question with playful curiosity.",
+    "suit": "Wands",
+    "index": 32,
+    "slug": "midnight-cathedral-page-of-wands",
+    "code": "mc32",
+    "image": "/images/midnight-cathedral/mc32.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Knight",
+    "name": "Knight of Wands",
+    "reading": "Move boldly toward inspiration, with enough care to keep your footing.",
+    "suit": "Wands",
+    "index": 33,
+    "slug": "midnight-cathedral-knight-of-wands",
+    "code": "mc33",
+    "image": "/images/midnight-cathedral/mc33.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Queen",
+    "name": "Queen of Wands",
+    "reading": "Let warmth and confidence make space for your own creative voice.",
+    "suit": "Wands",
+    "index": 34,
+    "slug": "midnight-cathedral-queen-of-wands",
+    "code": "mc34",
+    "image": "/images/midnight-cathedral/mc34.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "King",
+    "name": "King of Wands",
+    "reading": "Lead with a clear vision and encourage others to contribute.",
+    "suit": "Wands",
+    "index": 35,
+    "slug": "midnight-cathedral-king-of-wands",
+    "code": "mc35",
+    "image": "/images/midnight-cathedral/mc35.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Wands",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ace",
+    "name": "Ace of Cups",
+    "reading": "Make room for a new feeling or a moment of sincere connection.",
+    "suit": "Cups",
+    "index": 36,
+    "slug": "midnight-cathedral-ace-of-cups",
+    "code": "mc36",
+    "image": "/images/midnight-cathedral/mc36.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Two",
+    "name": "Two of Cups",
+    "reading": "Meet someone with openness and mutual respect.",
+    "suit": "Cups",
+    "index": 37,
+    "slug": "midnight-cathedral-two-of-cups",
+    "code": "mc37",
+    "image": "/images/midnight-cathedral/mc37.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Three",
+    "name": "Three of Cups",
+    "reading": "Enjoy friendship, shared happiness, and the people who lift your spirit.",
+    "suit": "Cups",
+    "index": 38,
+    "slug": "midnight-cathedral-three-of-cups",
+    "code": "mc38",
+    "image": "/images/midnight-cathedral/mc38.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Four",
+    "name": "Four of Cups",
+    "reading": "Look gently at what you have overlooked while feeling withdrawn.",
+    "suit": "Cups",
+    "index": 39,
+    "slug": "midnight-cathedral-four-of-cups",
+    "code": "mc39",
+    "image": "/images/midnight-cathedral/mc39.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Five",
+    "name": "Five of Cups",
+    "reading": "Acknowledge a disappointment, then notice what still remains.",
+    "suit": "Cups",
+    "index": 40,
+    "slug": "midnight-cathedral-five-of-cups",
+    "code": "mc40",
+    "image": "/images/midnight-cathedral/mc40.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Six",
+    "name": "Six of Cups",
+    "reading": "Receive the kindness of a familiar memory without living only in the past.",
+    "suit": "Cups",
+    "index": 41,
+    "slug": "midnight-cathedral-six-of-cups",
+    "code": "mc41",
+    "image": "/images/midnight-cathedral/mc41.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Seven",
+    "name": "Seven of Cups",
+    "reading": "Name what each tempting choice would mean in everyday life.",
+    "suit": "Cups",
+    "index": 42,
+    "slug": "midnight-cathedral-seven-of-cups",
+    "code": "mc42",
+    "image": "/images/midnight-cathedral/mc42.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Eight",
+    "name": "Eight of Cups",
+    "reading": "Leave what no longer nourishes you and seek a deeper connection.",
+    "suit": "Cups",
+    "index": 43,
+    "slug": "midnight-cathedral-eight-of-cups",
+    "code": "mc43",
+    "image": "/images/midnight-cathedral/mc43.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Nine",
+    "name": "Nine of Cups",
+    "reading": "Let yourself appreciate a wish or pleasure that has come into reach.",
+    "suit": "Cups",
+    "index": 44,
+    "slug": "midnight-cathedral-nine-of-cups",
+    "code": "mc44",
+    "image": "/images/midnight-cathedral/mc44.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ten",
+    "name": "Ten of Cups",
+    "reading": "Belonging grows through ordinary acts of care and shared joy.",
+    "suit": "Cups",
+    "index": 45,
+    "slug": "midnight-cathedral-ten-of-cups",
+    "code": "mc45",
+    "image": "/images/midnight-cathedral/mc45.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Page",
+    "name": "Page of Cups",
+    "reading": "Approach your feelings with curiosity and a little tenderness.",
+    "suit": "Cups",
+    "index": 46,
+    "slug": "midnight-cathedral-page-of-cups",
+    "code": "mc46",
+    "image": "/images/midnight-cathedral/mc46.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Knight",
+    "name": "Knight of Cups",
+    "reading": "Offer a thoughtful gesture while keeping your intentions honest.",
+    "suit": "Cups",
+    "index": 47,
+    "slug": "midnight-cathedral-knight-of-cups",
+    "code": "mc47",
+    "image": "/images/midnight-cathedral/mc47.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Queen",
+    "name": "Queen of Cups",
+    "reading": "Listen deeply, and include your own needs in your compassion.",
+    "suit": "Cups",
+    "index": 48,
+    "slug": "midnight-cathedral-queen-of-cups",
+    "code": "mc48",
+    "image": "/images/midnight-cathedral/mc48.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "King",
+    "name": "King of Cups",
+    "reading": "Let emotional steadiness guide a caring response.",
+    "suit": "Cups",
+    "index": 49,
+    "slug": "midnight-cathedral-king-of-cups",
+    "code": "mc49",
+    "image": "/images/midnight-cathedral/mc49.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Cups",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ace",
+    "name": "Ace of Swords",
+    "reading": "Name the truth clearly. A precise thought can open a new direction.",
+    "suit": "Swords",
+    "index": 50,
+    "slug": "midnight-cathedral-ace-of-swords",
+    "code": "mc50",
+    "image": "/images/midnight-cathedral/mc50.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Two",
+    "name": "Two of Swords",
+    "reading": "A decision needs attention. Gather information and hear your own judgement.",
+    "suit": "Swords",
+    "index": 51,
+    "slug": "midnight-cathedral-two-of-swords",
+    "code": "mc51",
+    "image": "/images/midnight-cathedral/mc51.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Three",
+    "name": "Three of Swords",
+    "reading": "Give a painful truth space to be felt and understood.",
+    "suit": "Swords",
+    "index": 52,
+    "slug": "midnight-cathedral-three-of-swords",
+    "code": "mc52",
+    "image": "/images/midnight-cathedral/mc52.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Four",
+    "name": "Four of Swords",
+    "reading": "Rest your mind before asking it for another difficult answer.",
+    "suit": "Swords",
+    "index": 53,
+    "slug": "midnight-cathedral-four-of-swords",
+    "code": "mc53",
+    "image": "/images/midnight-cathedral/mc53.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Five",
+    "name": "Five of Swords",
+    "reading": "Consider whether winning an argument would damage something more valuable.",
+    "suit": "Swords",
+    "index": 54,
+    "slug": "midnight-cathedral-five-of-swords",
+    "code": "mc54",
+    "image": "/images/midnight-cathedral/mc54.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Six",
+    "name": "Six of Swords",
+    "reading": "Move toward a calmer situation while carrying the lessons you need.",
+    "suit": "Swords",
+    "index": 55,
+    "slug": "midnight-cathedral-six-of-swords",
+    "code": "mc55",
+    "image": "/images/midnight-cathedral/mc55.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Seven",
+    "name": "Seven of Swords",
+    "reading": "Use strategy with integrity. Ask whether concealment is helping or harming.",
+    "suit": "Swords",
+    "index": 56,
+    "slug": "midnight-cathedral-seven-of-swords",
+    "code": "mc56",
+    "image": "/images/midnight-cathedral/mc56.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Eight",
+    "name": "Eight of Swords",
+    "reading": "Check which limits are real and which assumptions can be questioned.",
+    "suit": "Swords",
+    "index": 57,
+    "slug": "midnight-cathedral-eight-of-swords",
+    "code": "mc57",
+    "image": "/images/midnight-cathedral/mc57.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Nine",
+    "name": "Nine of Swords",
+    "reading": "Bring a worry into daylight. Support can make the burden easier to carry.",
+    "suit": "Swords",
+    "index": 58,
+    "slug": "midnight-cathedral-nine-of-swords",
+    "code": "mc58",
+    "image": "/images/midnight-cathedral/mc58.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ten",
+    "name": "Ten of Swords",
+    "reading": "A difficult chapter is ending. Begin with care rather than demanding instant recovery.",
+    "suit": "Swords",
+    "index": 59,
+    "slug": "midnight-cathedral-ten-of-swords",
+    "code": "mc59",
+    "image": "/images/midnight-cathedral/mc59.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Page",
+    "name": "Page of Swords",
+    "reading": "Ask a clear question and stay willing to learn.",
+    "suit": "Swords",
+    "index": 60,
+    "slug": "midnight-cathedral-page-of-swords",
+    "code": "mc60",
+    "image": "/images/midnight-cathedral/mc60.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Knight",
+    "name": "Knight of Swords",
+    "reading": "Speak directly, with enough patience to understand the other side.",
+    "suit": "Swords",
+    "index": 61,
+    "slug": "midnight-cathedral-knight-of-swords",
+    "code": "mc61",
+    "image": "/images/midnight-cathedral/mc61.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Queen",
+    "name": "Queen of Swords",
+    "reading": "Let discernment and honest boundaries protect your peace.",
+    "suit": "Swords",
+    "index": 62,
+    "slug": "midnight-cathedral-queen-of-swords",
+    "code": "mc62",
+    "image": "/images/midnight-cathedral/mc62.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "King",
+    "name": "King of Swords",
+    "reading": "Make a thoughtful decision using clear evidence and fair judgement.",
+    "suit": "Swords",
+    "index": 63,
+    "slug": "midnight-cathedral-king-of-swords",
+    "code": "mc63",
+    "image": "/images/midnight-cathedral/mc63.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Swords",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ace",
+    "name": "Ace of Pentacles",
+    "reading": "Give a practical opportunity a patient first step.",
+    "suit": "Pentacles",
+    "index": 64,
+    "slug": "midnight-cathedral-ace-of-pentacles",
+    "code": "mc64",
+    "image": "/images/midnight-cathedral/mc64.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Two",
+    "name": "Two of Pentacles",
+    "reading": "Find a workable rhythm between changing responsibilities.",
+    "suit": "Pentacles",
+    "index": 65,
+    "slug": "midnight-cathedral-two-of-pentacles",
+    "code": "mc65",
+    "image": "/images/midnight-cathedral/mc65.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Three",
+    "name": "Three of Pentacles",
+    "reading": "Good work improves through cooperation and shared skill.",
+    "suit": "Pentacles",
+    "index": 66,
+    "slug": "midnight-cathedral-three-of-pentacles",
+    "code": "mc66",
+    "image": "/images/midnight-cathedral/mc66.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Four",
+    "name": "Four of Pentacles",
+    "reading": "Protect your resources while leaving room for generosity and growth.",
+    "suit": "Pentacles",
+    "index": 67,
+    "slug": "midnight-cathedral-four-of-pentacles",
+    "code": "mc67",
+    "image": "/images/midnight-cathedral/mc67.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Five",
+    "name": "Five of Pentacles",
+    "reading": "Seek practical support when a situation feels scarce or isolating.",
+    "suit": "Pentacles",
+    "index": 68,
+    "slug": "midnight-cathedral-five-of-pentacles",
+    "code": "mc68",
+    "image": "/images/midnight-cathedral/mc68.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Six",
+    "name": "Six of Pentacles",
+    "reading": "Let giving and receiving rest on dignity and fair exchange.",
+    "suit": "Pentacles",
+    "index": 69,
+    "slug": "midnight-cathedral-six-of-pentacles",
+    "code": "mc69",
+    "image": "/images/midnight-cathedral/mc69.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Seven",
+    "name": "Seven of Pentacles",
+    "reading": "Review what your effort is growing before choosing the next investment.",
+    "suit": "Pentacles",
+    "index": 70,
+    "slug": "midnight-cathedral-seven-of-pentacles",
+    "code": "mc70",
+    "image": "/images/midnight-cathedral/mc70.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Eight",
+    "name": "Eight of Pentacles",
+    "reading": "Practice a skill with focused, sustainable care.",
+    "suit": "Pentacles",
+    "index": 71,
+    "slug": "midnight-cathedral-eight-of-pentacles",
+    "code": "mc71",
+    "image": "/images/midnight-cathedral/mc71.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Nine",
+    "name": "Nine of Pentacles",
+    "reading": "Enjoy the independence your patient work has helped you build.",
+    "suit": "Pentacles",
+    "index": 72,
+    "slug": "midnight-cathedral-nine-of-pentacles",
+    "code": "mc72",
+    "image": "/images/midnight-cathedral/mc72.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Ten",
+    "name": "Ten of Pentacles",
+    "reading": "Think about the lasting support you want to create for yourself and others.",
+    "suit": "Pentacles",
+    "index": 73,
+    "slug": "midnight-cathedral-ten-of-pentacles",
+    "code": "mc73",
+    "image": "/images/midnight-cathedral/mc73.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Page",
+    "name": "Page of Pentacles",
+    "reading": "Learn something useful and put the lesson into practice.",
+    "suit": "Pentacles",
+    "index": 74,
+    "slug": "midnight-cathedral-page-of-pentacles",
+    "code": "mc74",
+    "image": "/images/midnight-cathedral/mc74.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Knight",
+    "name": "Knight of Pentacles",
+    "reading": "Keep a dependable pace. Consistency can make a modest step valuable.",
+    "suit": "Pentacles",
+    "index": 75,
+    "slug": "midnight-cathedral-knight-of-pentacles",
+    "code": "mc75",
+    "image": "/images/midnight-cathedral/mc75.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "Queen",
+    "name": "Queen of Pentacles",
+    "reading": "Care for your surroundings, resources, and everyday wellbeing.",
+    "suit": "Pentacles",
+    "index": 76,
+    "slug": "midnight-cathedral-queen-of-pentacles",
+    "code": "mc76",
+    "image": "/images/midnight-cathedral/mc76.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  },
+  {
+    "deck": "midnight-cathedral",
+    "number": "King",
+    "name": "King of Pentacles",
+    "reading": "Use experience to build stability and make responsible choices.",
+    "suit": "Pentacles",
+    "index": 77,
+    "slug": "midnight-cathedral-king-of-pentacles",
+    "code": "mc77",
+    "image": "/images/midnight-cathedral/mc77.webp",
+    "subtitle": "Gothic Engraving Edition",
+    "keywords": [
+      "Pentacles",
+      "Gothic",
+      "reflection"
+    ]
+  }
+]
