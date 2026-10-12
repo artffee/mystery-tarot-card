@@ -2,3 +2,33 @@
 
 .reading-world .reading-card{max-width:280px;margin-inline:auto}.reading-tap{font-weight:600;border:1px solid #dfc38b;bottom:18px;background:#101c29ed}.reading-modes button:disabled{opacity:.55;cursor:not-allowed}
 @media(max-width:600px){.reading-world .reading-spread-1{grid-template-columns:minmax(0,220px)}.reading-world .reading-spread-3{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.reading-spread-3 .reading-result{display:contents}.reading-spread-3 .reading-position{grid-row:1;font-size:11px;min-height:48px}.reading-spread-3 .reading-card{grid-row:2;border-radius:8px}.reading-spread-3 .reading-message{grid-column:1/-1;background:#ffffff08;border:1px solid #d4b57a44;padding:18px;border-radius:12px;margin-top:8px}.reading-spread-3 .reading-tap{font-size:10px;left:5%;right:5%;bottom:7px;padding:7px 3px}.reading-spread-3 .reading-message h2{font-size:27px}}
+
+/* Match the pearl and teal palette of the main website. */
+.colani-theme .reading-world{background:radial-gradient(ellipse at top right,#e0eae5 0,transparent 55%),var(--colani-paper);color:var(--colani-ink);padding-top:55px}
+.colani-theme .reading-heading h1{font-family:var(--colani-display);font-weight:400;font-size:clamp(38px,5vw,62px);letter-spacing:-.045em;color:var(--colani-ink)}
+.colani-theme .reading-heading p{color:#607478;font-size:17px}
+.colani-theme .reading-heading .eyebrow{color:#796647}
+.colani-theme .reading-controls{background:#fbfcf9;border:1px solid #d7dfd9;border-radius:32px 32px 32px 12px;box-shadow:0 12px 40px #35575d0c,inset 0 1px 0 #fff;padding:26px}
+.colani-theme .reading-modes button{font-family:var(--colani-display);font-size:19px;background:#f4f6f2;color:var(--colani-ink);border:1px solid #d4ded7;border-radius:20px 20px 20px 8px;min-height:91px;padding:16px}
+.colani-theme .reading-modes button[aria-pressed=true]{background:#dbe8e3;color:#233f43;border-color:#72948f;box-shadow:inset 0 1px 0 #fff}
+.colani-theme .reading-modes button:not(:disabled):hover{border-color:#72948f;background:#e9efea}
+.colani-theme .reading-modes small{font-family:var(--colani-display);font-size:12px;line-height:1.5;color:#526d6d}
+.colani-theme .reading-controls label{color:#344f52;font-size:14px;font-weight:500}
+.colani-theme .reading-controls label span{color:#71817f;font-weight:400}
+.colani-theme .reading-controls select,.colani-theme .reading-controls input{background:#fffefa;border:1px solid #cbd7cf;border-radius:14px;color:#233f43;font-family:var(--colani-display);font-size:15px;padding:14px}
+.colani-theme .reading-controls input::placeholder{color:#748780}
+.colani-theme .reading-hint{color:#657976;font-size:12px;line-height:1.65;margin-top:10px}
+.colani-theme .reading-status{color:#5c7676;font-size:15px;line-height:1.8}
+.colani-theme .reading-intention{color:#3f6467}
+.colani-theme .reading-position{color:#526f70;font-weight:500}
+.colani-theme .reading-card{border-color:#adbcb4;box-shadow:0 12px 30px #35575d20;background:#f7f8f3}
+.colani-theme .reading-deck-name{color:#6b807c}
+.colani-theme .reading-message{color:#344f52}
+.colani-theme .reading-message h2{font-family:var(--colani-display);font-weight:400;color:#233f43}
+.colani-theme .reading-message .text-link,.colani-theme .reading-results>.text-link{color:#446d72}
+.colani-theme .reading-action{border-color:#91ada4;background:#e6eee7;padding:13px 16px;border-radius:0 12px 12px 0}
+.colani-theme .reading-action strong{color:#365f60}
+.colani-theme .reading-reflection{background:#fbfcf9;color:#526e6e;border:1px solid #d4ded5;border-radius:28px 28px 28px 10px}
+.colani-theme .reading-reflection h2{font-family:var(--colani-display);color:#233f43}
+.colani-theme .reading-world button:focus-visible,.colani-theme .reading-world a:focus-visible,.colani-theme .reading-world select:focus-visible,.colani-theme .reading-world input:focus-visible{outline-color:#527d80}
+@media(max-width:600px){.colani-theme .reading-controls{padding:20px}.colani-theme .reading-spread-3 .reading-message{background:#fbfcf9;border-color:#d4ded7;border-radius:22px 22px 22px 8px}.colani-theme .reading-world{padding-top:38px}.colani-theme .reading-modes button{font-size:18px}.colani-theme .reading-heading p{font-size:16px}}
