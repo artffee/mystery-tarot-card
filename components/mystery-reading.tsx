@@ -45,7 +45,7 @@ export function MysteryReading({cards, decks}:{cards:ReadingCard[];decks:{slug:s
           return <article className="reading-result" key={card.code}>
             <p className="reading-position">{count===3 ? `${i+1} · ` : ""}{labels[i]}</p>
             <button type="button" className={`reading-card ${revealed ? "reading-card-open" : ""}`} aria-label={revealed ? `${card.name}, ${card.deckName}, revealed` : `Reveal ${labels[i].toLowerCase()}`} aria-expanded={revealed} disabled={revealed} onClick={()=>setOpen(current=>[...current,card.code])}>
-              {revealed ? <img src={card.image} alt={`${card.name} — ${card.deckName}`} width={600} height={900}/> : card.back ? <><img src={card.back} alt="" width={600} height={900}/><span className="reading-tap">Tap to reveal</span></> : <span className="reading-sealed"><span aria-hidden="true">☾</span><strong>MYSTERY TAROT</strong><small>Tap to reveal</small></span>}
+              {revealed ? <img src={card.image} alt={`${card.name} — ${card.deckName}`} width={600} height={900}/> : <><img src="/images/mystery-universal-back.webp" alt="" width={600} height={900}/><span className="reading-tap">Reveal card ✧</span></>}
             </button>
             {revealed ? <div className="reading-message"><p className="reading-deck-name">{card.deckName}</p><h2>{card.name}</h2><p>{card.reading}</p>{card.full && card.full!==card.reading ? <p>{card.full}</p> : null}{card.action ? <p className="reading-action"><strong>A small action</strong>{card.action}</p> : null}<Link className="text-link" href={`/pages/card/${card.slug}`}>Explore this card →</Link></div> : null}
           </article>;
