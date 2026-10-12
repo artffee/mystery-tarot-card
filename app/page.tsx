@@ -17,7 +17,7 @@ export default function Home() {
           <p>Collect a card. Send a wish. Open a story made just for the moment.</p>
           <div className="hero-actions">
             <Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={17}/></Link>
-            <Link className="text-link" href="#reveal-card">Try a reveal <ArrowRight size={16}/></Link>
+            <Link className="text-link" href="/pages/reading">Draw your reading <ArrowRight size={16}/></Link>
           </div>
           <span className="hero-footnote"><Sparkles size={16} aria-hidden="true"/> A surprise in every envelope · From $7/month</span>
         </div>
