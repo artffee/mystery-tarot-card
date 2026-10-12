@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { AnimatedCardFan } from "@/components/animated-card-fan";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
 import { RevealExperience } from "@/components/reveal-experience";
@@ -77,7 +78,7 @@ export default function Home() {
     <section className="decks-section cosmic-home-section" id="cosmic-decks" aria-labelledby="cosmic-home-heading"><div className="wrap"><div className="section-heading"><div><span className="eyebrow">FOUR NEW WORLDS · 312 ORIGINAL CARDS</span><h2 id="cosmic-home-heading">Enter the cosmic collection.</h2></div><p>Four complete 78-card decks. Browse the artwork, open a reading, and keep the full deck.</p></div><div className="deck-grid">{cosmicDecks.map(deck => <DeckTile key={deck.slug} deck={deck}/>)}</div><Link className="text-link cosmic-browse-all" href="/collections/singles">Explore all the cards <ArrowRight size={16}/></Link></div></section>
 
     <section className="story-home-feature"><div className="wrap story-home-feature-inner">
-      <div className="story-home-mini-cards" aria-hidden="true"><CardArt cardCode="bd01" compact/><CardArt cardCode="bd02" compact/><CardArt cardCode="bd03" compact/></div>
+      <AnimatedCardFan cards={[{image:"/images/birthday/bd01.webp",name:"The Wish"},{image:"/images/birthday/bd02.webp",name:"The Celebration"},{image:"/images/birthday/bd03.webp",name:"The New Year"}]}/>
       <div><span className="eyebrow">THE BIRTHDAY STORY GIFT</span><h2>Three cards.<br/><em>One unfolding wish.</em></h2><p>Open one chapter at a time. Tap into each reading and let the final note feel like theirs.</p><Link className="button button-outline" href="/products/birthday-story-gift">Explore the story gift <ArrowRight size={16}/></Link></div>
     </div></section>
 
