@@ -1,0 +1,1328 @@
+[
+  {
+    "slug": "amber-reliquary-the-fool",
+    "code": "ar00",
+    "deck": "amber-reliquary",
+    "number": "0",
+    "name": "The Fool",
+    "reading": "Begin with curiosity, while keeping your feet on real ground.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 0,
+    "image": "/images/amber-reliquary/ar00.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-magician",
+    "code": "ar01",
+    "deck": "amber-reliquary",
+    "number": "1",
+    "name": "The Magician",
+    "reading": "Bring your attention and practical skills together. Use what is already within reach.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 1,
+    "image": "/images/amber-reliquary/ar01.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-high-priestess",
+    "code": "ar02",
+    "deck": "amber-reliquary",
+    "number": "2",
+    "name": "The High Priestess",
+    "reading": "Give yourself a quiet moment. Notice what you know before searching for another answer.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 2,
+    "image": "/images/amber-reliquary/ar02.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-empress",
+    "code": "ar03",
+    "deck": "amber-reliquary",
+    "number": "3",
+    "name": "The Empress",
+    "reading": "Nurture something worth growing. Include yourself in the care you offer.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 3,
+    "image": "/images/amber-reliquary/ar03.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-emperor",
+    "code": "ar04",
+    "deck": "amber-reliquary",
+    "number": "4",
+    "name": "The Emperor",
+    "reading": "Create a steady structure. A useful boundary can protect what matters.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 4,
+    "image": "/images/amber-reliquary/ar04.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-hierophant",
+    "code": "ar05",
+    "deck": "amber-reliquary",
+    "number": "5",
+    "name": "The Hierophant",
+    "reading": "Learn from a tradition, then decide which part still serves your life.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 5,
+    "image": "/images/amber-reliquary/ar05.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-lovers",
+    "code": "ar06",
+    "deck": "amber-reliquary",
+    "number": "6",
+    "name": "The Lovers",
+    "reading": "Choose connection that honors your values. An honest choice strengthens the bond.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 6,
+    "image": "/images/amber-reliquary/ar06.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-chariot",
+    "code": "ar07",
+    "deck": "amber-reliquary",
+    "number": "7",
+    "name": "The Chariot",
+    "reading": "Choose a direction. Bring competing impulses into one purposeful movement.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 7,
+    "image": "/images/amber-reliquary/ar07.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-strength",
+    "code": "ar08",
+    "deck": "amber-reliquary",
+    "number": "8",
+    "name": "Strength",
+    "reading": "Meet a strong feeling with patience. Gentle courage can hold more than force.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 8,
+    "image": "/images/amber-reliquary/ar08.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-hermit",
+    "code": "ar09",
+    "deck": "amber-reliquary",
+    "number": "9",
+    "name": "The Hermit",
+    "reading": "Step away from the noise. Give your own thoughts enough room to become clear.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 9,
+    "image": "/images/amber-reliquary/ar09.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-wheel-of-fortune",
+    "code": "ar10",
+    "deck": "amber-reliquary",
+    "number": "10",
+    "name": "Wheel of Fortune",
+    "reading": "A cycle is changing. Adapt to what is moving and choose your response.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 10,
+    "image": "/images/amber-reliquary/ar10.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-justice",
+    "code": "ar11",
+    "deck": "amber-reliquary",
+    "number": "11",
+    "name": "Justice",
+    "reading": "Look at the facts and your own part in them. Make the fairest choice you can.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 11,
+    "image": "/images/amber-reliquary/ar11.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-hanged-man",
+    "code": "ar12",
+    "deck": "amber-reliquary",
+    "number": "12",
+    "name": "The Hanged Man",
+    "reading": "A pause can reveal a different view. Stop pushing long enough to see it.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 12,
+    "image": "/images/amber-reliquary/ar12.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-death",
+    "code": "ar13",
+    "deck": "amber-reliquary",
+    "number": "13",
+    "name": "Death",
+    "reading": "An old form can end without ending your story. Make room for what follows.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 13,
+    "image": "/images/amber-reliquary/ar13.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-temperance",
+    "code": "ar14",
+    "deck": "amber-reliquary",
+    "number": "14",
+    "name": "Temperance",
+    "reading": "Find a sustainable rhythm. Combine what helps and leave room to adjust.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 14,
+    "image": "/images/amber-reliquary/ar14.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-devil",
+    "code": "ar15",
+    "deck": "amber-reliquary",
+    "number": "15",
+    "name": "The Devil",
+    "reading": "Notice the attachment that narrows your choices. Identify one way to loosen it.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 15,
+    "image": "/images/amber-reliquary/ar15.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-tower",
+    "code": "ar16",
+    "deck": "amber-reliquary",
+    "number": "16",
+    "name": "The Tower",
+    "reading": "A shaky structure is being exposed. Begin with what is true and stable.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 16,
+    "image": "/images/amber-reliquary/ar16.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-star",
+    "code": "ar17",
+    "deck": "amber-reliquary",
+    "number": "17",
+    "name": "The Star",
+    "reading": "Give hope a practical place to live. Rest, repair and take a gentle next step.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 17,
+    "image": "/images/amber-reliquary/ar17.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-moon",
+    "code": "ar18",
+    "deck": "amber-reliquary",
+    "number": "18",
+    "name": "The Moon",
+    "reading": "Uncertainty asks for attention. Name what is known and what you are imagining.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 18,
+    "image": "/images/amber-reliquary/ar18.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-sun",
+    "code": "ar19",
+    "deck": "amber-reliquary",
+    "number": "19",
+    "name": "The Sun",
+    "reading": "Let a simple joy be enough. Share the warmth without needing to prove anything.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 19,
+    "image": "/images/amber-reliquary/ar19.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-judgement",
+    "code": "ar20",
+    "deck": "amber-reliquary",
+    "number": "20",
+    "name": "Judgement",
+    "reading": "Listen to the call to act differently. Let what you have learned change your next choice.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 20,
+    "image": "/images/amber-reliquary/ar20.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-the-world",
+    "code": "ar21",
+    "deck": "amber-reliquary",
+    "number": "21",
+    "name": "The World",
+    "reading": "A cycle has come together. Acknowledge the work before opening another chapter.",
+    "keywords": [
+      "Major Arcana",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Major Arcana",
+    "index": 21,
+    "image": "/images/amber-reliquary/ar21.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ace-of-wands",
+    "code": "ar22",
+    "deck": "amber-reliquary",
+    "number": "1",
+    "name": "Ace of Wands",
+    "reading": "Give your idea one small, real beginning.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 22,
+    "image": "/images/amber-reliquary/ar22.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-two-of-wands",
+    "code": "ar23",
+    "deck": "amber-reliquary",
+    "number": "2",
+    "name": "Two of Wands",
+    "reading": "Choose the direction that deserves your energy.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 23,
+    "image": "/images/amber-reliquary/ar23.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-three-of-wands",
+    "code": "ar24",
+    "deck": "amber-reliquary",
+    "number": "3",
+    "name": "Three of Wands",
+    "reading": "Look beyond the immediate task and prepare for the next stage.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 24,
+    "image": "/images/amber-reliquary/ar24.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-four-of-wands",
+    "code": "ar25",
+    "deck": "amber-reliquary",
+    "number": "4",
+    "name": "Four of Wands",
+    "reading": "Celebrate a milestone with the people who helped you reach it.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 25,
+    "image": "/images/amber-reliquary/ar25.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-five-of-wands",
+    "code": "ar26",
+    "deck": "amber-reliquary",
+    "number": "5",
+    "name": "Five of Wands",
+    "reading": "Different opinions can sharpen an idea. Stay curious through disagreement.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 26,
+    "image": "/images/amber-reliquary/ar26.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-six-of-wands",
+    "code": "ar27",
+    "deck": "amber-reliquary",
+    "number": "6",
+    "name": "Six of Wands",
+    "reading": "Receive recognition, and remember who supported the effort.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 27,
+    "image": "/images/amber-reliquary/ar27.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-seven-of-wands",
+    "code": "ar28",
+    "deck": "amber-reliquary",
+    "number": "7",
+    "name": "Seven of Wands",
+    "reading": "Protect a position you can explain honestly. Stand firm without closing your mind.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 28,
+    "image": "/images/amber-reliquary/ar28.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-eight-of-wands",
+    "code": "ar29",
+    "deck": "amber-reliquary",
+    "number": "8",
+    "name": "Eight of Wands",
+    "reading": "Movement is gathering pace. Respond clearly rather than hurriedly.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 29,
+    "image": "/images/amber-reliquary/ar29.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-nine-of-wands",
+    "code": "ar30",
+    "deck": "amber-reliquary",
+    "number": "9",
+    "name": "Nine of Wands",
+    "reading": "You have endured a great deal. Guard your energy and accept useful support.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 30,
+    "image": "/images/amber-reliquary/ar30.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ten-of-wands",
+    "code": "ar31",
+    "deck": "amber-reliquary",
+    "number": "10",
+    "name": "Ten of Wands",
+    "reading": "Notice the burden you have made yours. Share, simplify or set one part down.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 31,
+    "image": "/images/amber-reliquary/ar31.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-page-of-wands",
+    "code": "ar32",
+    "deck": "amber-reliquary",
+    "number": "11",
+    "name": "Page of Wands",
+    "reading": "Follow an interesting idea with a beginner's willingness to learn.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 32,
+    "image": "/images/amber-reliquary/ar32.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-knight-of-wands",
+    "code": "ar33",
+    "deck": "amber-reliquary",
+    "number": "12",
+    "name": "Knight of Wands",
+    "reading": "Turn enthusiasm into deliberate movement. Check the route before rushing.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 33,
+    "image": "/images/amber-reliquary/ar33.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-queen-of-wands",
+    "code": "ar34",
+    "deck": "amber-reliquary",
+    "number": "13",
+    "name": "Queen of Wands",
+    "reading": "Let confidence be warm and welcoming. Create space for others to shine.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 34,
+    "image": "/images/amber-reliquary/ar34.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-king-of-wands",
+    "code": "ar35",
+    "deck": "amber-reliquary",
+    "number": "14",
+    "name": "King of Wands",
+    "reading": "Lead with a clear purpose, and give others room to act.",
+    "keywords": [
+      "Wands",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Wands",
+    "index": 35,
+    "image": "/images/amber-reliquary/ar35.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ace-of-cups",
+    "code": "ar36",
+    "deck": "amber-reliquary",
+    "number": "1",
+    "name": "Ace of Cups",
+    "reading": "Make room for a feeling that wants honest expression.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 36,
+    "image": "/images/amber-reliquary/ar36.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-two-of-cups",
+    "code": "ar37",
+    "deck": "amber-reliquary",
+    "number": "2",
+    "name": "Two of Cups",
+    "reading": "Offer a connection built on mutual care and respect.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 37,
+    "image": "/images/amber-reliquary/ar37.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-three-of-cups",
+    "code": "ar38",
+    "deck": "amber-reliquary",
+    "number": "3",
+    "name": "Three of Cups",
+    "reading": "Gather with people who make joy feel easy to share.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 38,
+    "image": "/images/amber-reliquary/ar38.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-four-of-cups",
+    "code": "ar39",
+    "deck": "amber-reliquary",
+    "number": "4",
+    "name": "Four of Cups",
+    "reading": "Notice whether a pause has become withdrawal. Look again at the invitation before you.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 39,
+    "image": "/images/amber-reliquary/ar39.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-five-of-cups",
+    "code": "ar40",
+    "deck": "amber-reliquary",
+    "number": "5",
+    "name": "Five of Cups",
+    "reading": "Let a disappointment be real without letting it hide what remains.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 40,
+    "image": "/images/amber-reliquary/ar40.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-six-of-cups",
+    "code": "ar41",
+    "deck": "amber-reliquary",
+    "number": "6",
+    "name": "Six of Cups",
+    "reading": "A kind memory can become a present act of care.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 41,
+    "image": "/images/amber-reliquary/ar41.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-seven-of-cups",
+    "code": "ar42",
+    "deck": "amber-reliquary",
+    "number": "7",
+    "name": "Seven of Cups",
+    "reading": "Sort an attractive possibility from an assumption. Choose one thing to explore.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 42,
+    "image": "/images/amber-reliquary/ar42.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-eight-of-cups",
+    "code": "ar43",
+    "deck": "amber-reliquary",
+    "number": "8",
+    "name": "Eight of Cups",
+    "reading": "Leaving can be an act of integrity. Name what you need before taking the next step.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 43,
+    "image": "/images/amber-reliquary/ar43.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-nine-of-cups",
+    "code": "ar44",
+    "deck": "amber-reliquary",
+    "number": "9",
+    "name": "Nine of Cups",
+    "reading": "Allow yourself to appreciate a pleasure or wish that has come within reach.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 44,
+    "image": "/images/amber-reliquary/ar44.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ten-of-cups",
+    "code": "ar45",
+    "deck": "amber-reliquary",
+    "number": "10",
+    "name": "Ten of Cups",
+    "reading": "Care for the relationships that make belonging feel possible.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 45,
+    "image": "/images/amber-reliquary/ar45.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-page-of-cups",
+    "code": "ar46",
+    "deck": "amber-reliquary",
+    "number": "11",
+    "name": "Page of Cups",
+    "reading": "Approach a feeling with curiosity. A small sincere message can open a conversation.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 46,
+    "image": "/images/amber-reliquary/ar46.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-knight-of-cups",
+    "code": "ar47",
+    "deck": "amber-reliquary",
+    "number": "12",
+    "name": "Knight of Cups",
+    "reading": "Let imagination and kindness guide an invitation, then give it a practical shape.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 47,
+    "image": "/images/amber-reliquary/ar47.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-queen-of-cups",
+    "code": "ar48",
+    "deck": "amber-reliquary",
+    "number": "13",
+    "name": "Queen of Cups",
+    "reading": "Listen deeply without losing your own boundaries.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 48,
+    "image": "/images/amber-reliquary/ar48.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-king-of-cups",
+    "code": "ar49",
+    "deck": "amber-reliquary",
+    "number": "14",
+    "name": "King of Cups",
+    "reading": "Make room for emotion while choosing your response with steadiness.",
+    "keywords": [
+      "Cups",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Cups",
+    "index": 49,
+    "image": "/images/amber-reliquary/ar49.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ace-of-swords",
+    "code": "ar50",
+    "deck": "amber-reliquary",
+    "number": "1",
+    "name": "Ace of Swords",
+    "reading": "Name the truth as clearly as you can. A clean thought can simplify the next decision.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 50,
+    "image": "/images/amber-reliquary/ar50.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-two-of-swords",
+    "code": "ar51",
+    "deck": "amber-reliquary",
+    "number": "2",
+    "name": "Two of Swords",
+    "reading": "A difficult choice needs facts and time. Find what you are avoiding looking at.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 51,
+    "image": "/images/amber-reliquary/ar51.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-three-of-swords",
+    "code": "ar52",
+    "deck": "amber-reliquary",
+    "number": "3",
+    "name": "Three of Swords",
+    "reading": "Acknowledge what hurts. Clarity and support can help you carry it.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 52,
+    "image": "/images/amber-reliquary/ar52.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-four-of-swords",
+    "code": "ar53",
+    "deck": "amber-reliquary",
+    "number": "4",
+    "name": "Four of Swords",
+    "reading": "Rest before you decide what to do next. Recovery is useful work.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 53,
+    "image": "/images/amber-reliquary/ar53.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-five-of-swords",
+    "code": "ar54",
+    "deck": "amber-reliquary",
+    "number": "5",
+    "name": "Five of Swords",
+    "reading": "Ask whether winning this disagreement is worth its cost.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 54,
+    "image": "/images/amber-reliquary/ar54.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-six-of-swords",
+    "code": "ar55",
+    "deck": "amber-reliquary",
+    "number": "6",
+    "name": "Six of Swords",
+    "reading": "Move toward a calmer place, carrying the lessons rather than the whole weight.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 55,
+    "image": "/images/amber-reliquary/ar55.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-seven-of-swords",
+    "code": "ar56",
+    "deck": "amber-reliquary",
+    "number": "7",
+    "name": "Seven of Swords",
+    "reading": "Choose a strategy you can stand behind. Check whether secrecy is protecting or avoiding.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 56,
+    "image": "/images/amber-reliquary/ar56.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-eight-of-swords",
+    "code": "ar57",
+    "deck": "amber-reliquary",
+    "number": "8",
+    "name": "Eight of Swords",
+    "reading": "Separate an actual limit from a feared one. Look for the opening that is available.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 57,
+    "image": "/images/amber-reliquary/ar57.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-nine-of-swords",
+    "code": "ar58",
+    "deck": "amber-reliquary",
+    "number": "9",
+    "name": "Nine of Swords",
+    "reading": "A worry can feel larger in isolation. Write it down and speak to someone you trust.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 58,
+    "image": "/images/amber-reliquary/ar58.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ten-of-swords",
+    "code": "ar59",
+    "deck": "amber-reliquary",
+    "number": "10",
+    "name": "Ten of Swords",
+    "reading": "A painful chapter can end. Start with the care and stability you need now.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 59,
+    "image": "/images/amber-reliquary/ar59.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-page-of-swords",
+    "code": "ar60",
+    "deck": "amber-reliquary",
+    "number": "11",
+    "name": "Page of Swords",
+    "reading": "Question carefully, listen well and check what you repeat.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 60,
+    "image": "/images/amber-reliquary/ar60.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-knight-of-swords",
+    "code": "ar61",
+    "deck": "amber-reliquary",
+    "number": "12",
+    "name": "Knight of Swords",
+    "reading": "Act decisively after you have checked the facts. Speed alone is not clarity.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 61,
+    "image": "/images/amber-reliquary/ar61.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-queen-of-swords",
+    "code": "ar62",
+    "deck": "amber-reliquary",
+    "number": "13",
+    "name": "Queen of Swords",
+    "reading": "Set a clear boundary with compassion. Say what you mean without unnecessary cruelty.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 62,
+    "image": "/images/amber-reliquary/ar62.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-king-of-swords",
+    "code": "ar63",
+    "deck": "amber-reliquary",
+    "number": "14",
+    "name": "King of Swords",
+    "reading": "Use judgment that can survive a second look. Balance certainty with evidence.",
+    "keywords": [
+      "Swords",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Swords",
+    "index": 63,
+    "image": "/images/amber-reliquary/ar63.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ace-of-pentacles",
+    "code": "ar64",
+    "deck": "amber-reliquary",
+    "number": "1",
+    "name": "Ace of Pentacles",
+    "reading": "Begin with a resource you can actually use. Build from what is tangible.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 64,
+    "image": "/images/amber-reliquary/ar64.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-two-of-pentacles",
+    "code": "ar65",
+    "deck": "amber-reliquary",
+    "number": "2",
+    "name": "Two of Pentacles",
+    "reading": "Adjust the balance rather than expecting it to stay fixed.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 65,
+    "image": "/images/amber-reliquary/ar65.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-three-of-pentacles",
+    "code": "ar66",
+    "deck": "amber-reliquary",
+    "number": "3",
+    "name": "Three of Pentacles",
+    "reading": "Bring your skill to a shared task and respect what others contribute.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 66,
+    "image": "/images/amber-reliquary/ar66.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-four-of-pentacles",
+    "code": "ar67",
+    "deck": "amber-reliquary",
+    "number": "4",
+    "name": "Four of Pentacles",
+    "reading": "Notice what you are holding tightly. Keep what protects you and loosen what restricts you.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 67,
+    "image": "/images/amber-reliquary/ar67.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-five-of-pentacles",
+    "code": "ar68",
+    "deck": "amber-reliquary",
+    "number": "5",
+    "name": "Five of Pentacles",
+    "reading": "Difficulty is not a measure of your worth. Look for support and practical shelter.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 68,
+    "image": "/images/amber-reliquary/ar68.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-six-of-pentacles",
+    "code": "ar69",
+    "deck": "amber-reliquary",
+    "number": "6",
+    "name": "Six of Pentacles",
+    "reading": "Offer or receive help with dignity. Consider whether the exchange is fair.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 69,
+    "image": "/images/amber-reliquary/ar69.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-seven-of-pentacles",
+    "code": "ar70",
+    "deck": "amber-reliquary",
+    "number": "7",
+    "name": "Seven of Pentacles",
+    "reading": "Review the work already growing. Decide what deserves continued care.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 70,
+    "image": "/images/amber-reliquary/ar70.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-eight-of-pentacles",
+    "code": "ar71",
+    "deck": "amber-reliquary",
+    "number": "8",
+    "name": "Eight of Pentacles",
+    "reading": "Give one skill patient practice. Small improvements become reliable ability.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 71,
+    "image": "/images/amber-reliquary/ar71.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-nine-of-pentacles",
+    "code": "ar72",
+    "deck": "amber-reliquary",
+    "number": "9",
+    "name": "Nine of Pentacles",
+    "reading": "Enjoy the independence you have built, and maintain what sustains it.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 72,
+    "image": "/images/amber-reliquary/ar72.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-ten-of-pentacles",
+    "code": "ar73",
+    "deck": "amber-reliquary",
+    "number": "10",
+    "name": "Ten of Pentacles",
+    "reading": "Think about the habits and resources you want to pass on.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 73,
+    "image": "/images/amber-reliquary/ar73.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-page-of-pentacles",
+    "code": "ar74",
+    "deck": "amber-reliquary",
+    "number": "11",
+    "name": "Page of Pentacles",
+    "reading": "Learn through a manageable real task. Let progress be measurable.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 74,
+    "image": "/images/amber-reliquary/ar74.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-knight-of-pentacles",
+    "code": "ar75",
+    "deck": "amber-reliquary",
+    "number": "12",
+    "name": "Knight of Pentacles",
+    "reading": "Choose the steady action you can repeat. Reliability is a quiet strength.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 75,
+    "image": "/images/amber-reliquary/ar75.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-queen-of-pentacles",
+    "code": "ar76",
+    "deck": "amber-reliquary",
+    "number": "13",
+    "name": "Queen of Pentacles",
+    "reading": "Care for the practical needs of yourself and those around you.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 76,
+    "image": "/images/amber-reliquary/ar76.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  },
+  {
+    "slug": "amber-reliquary-king-of-pentacles",
+    "code": "ar77",
+    "deck": "amber-reliquary",
+    "number": "14",
+    "name": "King of Pentacles",
+    "reading": "Steward resources with patience. Let prosperity support a life you value.",
+    "keywords": [
+      "Pentacles",
+      "amber glass",
+      "reflection"
+    ],
+    "suit": "Pentacles",
+    "index": 77,
+    "image": "/images/amber-reliquary/ar77.webp",
+    "subtitle": "Amber Glass-Inspired Edition"
+  }
+]

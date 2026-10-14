@@ -287,3 +287,6 @@
   .colani-front-card { animation: none; }
   .colani-theme .deck-tile { transition: none; }
 }
+
+.colani-theme .deck-amber .deck-tile-art{background:linear-gradient(145deg,#f7f0dd,#dfc18a)}
+.colani-theme .deck-amber .deck-index{background:#f6edd9;color:#74582f}

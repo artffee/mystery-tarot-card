@@ -2,6 +2,7 @@ export type Deck = {slug:string; name:string; code:string; line:string; story:st
 import { officeCardData } from "@/lib/office-cards";
 import { cosmicDecks } from "@/lib/cosmic-decks";
 import cosmicCardData from "@/lib/cosmic-card-data.json";
+import amberReliquaryCardData from "@/lib/amber-reliquary-card-data.json";
 import midnightCathedralCardData from "@/lib/midnight-cathedral-card-data.json";
 import miamiFlamingoCardData from "@/lib/miami-flamingo-card-data.json";
 import hiddenLawsCardData from "@/lib/hidden-laws-card-data.json";
@@ -13,6 +14,7 @@ export type Card = {slug:string; code:string; deck:string; number:string; name:s
 const legacyPowerAnimalsDeck: Deck = {slug:"power-animals",name:"Power Animals",code:"PA",line:"Gentle courage for growing minds.",story:"Friendly animal companions offer simple, uplifting reflections to enjoy together.",tone:"For families",symbol:"✦",color:"animals"};
 const legacyDolphin: Card = {slug:"power-animals-dolphin",code:"pa05",deck:"power-animals",number:"05",name:"Dolphin",reading:"You can be brave and playful at the same time. Ask a friend to explore something new with you.",full:"Dolphin reminds us that connection can make a new adventure feel easier. Share a question, a game, or a kind word today.",keywords:["friendship","play","courage"]};
 export const decks: Deck[] = [
+  {slug:"amber-reliquary",name:"The Amber Reliquary",code:"AR",line:"78 luminous visions in ivory and honey-gold.",story:"A complete tarot inspired by the beauty of antique fused glass. Aged ivory surfaces, warm amber edges and delicate etched black illustrations give every card its own story, from the 22 Major Arcana to all four traditional suits.",tone:"Amber Glass-Inspired Edition",symbol:"✧",color:"amber",complete:true,cardCount:78,coverCard:"ar18",back:"/images/amber-reliquary/common-back.webp",note:"Includes all 78 illustrated cards, short meanings, a matching back and duplex US Letter/A4 print sheets. Cards are 2.5 x 3.75 inches. Print your paper-size range at 100%, flip on the long edge. The amber glass and gold are printed effects.",downloads:[{label:"Full deck & Letter/A4 print kit",file:"The_Amber_Reliquary_78_Card_Tarot.pdf"}]},
   {slug:"midnight-cathedral",name:"The Midnight Cathedral",code:"MC",line:"78 engraved visions beyond the cathedral doors.",story:"A complete Gothic tarot of silver moons, crimson roses, celestial moths and candlelit stone. All 22 Major Arcana and 56 Minor Arcana have their own original illustrated scene, rendered in antique gold and ivory engraving on velvet black.",tone:"Gothic Engraving Edition",symbol:"✧",color:"hidden-laws",complete:true,cardCount:78,coverCard:"mc18",back:"/images/midnight-cathedral/common-back.webp",note:"A complete 78-card tarot for reflection. Traditional Wands, Cups, Swords and Pentacles. The matching back and print sheets use printed gold, not metallic foil. Print sheets at 100%, duplex long-edge binding.",downloads:[{label:"Full 78-card deck & print kit",file:"The_Midnight_Cathedral_78_Card_Tarot.pdf"}]},
   {slug:"miami-flamingo",name:"Miami Flamingo Art Deco Tarot",code:"MF",line:"78 flamingo visions from a magical South Beach.",story:"Pink flamingos wander through turquoise tides, moonlit palms and gilded South Beach architecture. This complete tarot deck brings all 22 Major Arcana and 56 Minor Arcana into an elegant Miami Art Deco world.",tone:"Miami Art Deco Edition",symbol:"✧",color:"miami",complete:true,cardCount:78,coverCard:"mf17",back:"/images/miami-flamingo/common-back.webp",note:"The complete 78-card tarot includes a matching ornamental back, individual fronts and duplex US Letter/A4 print sheets. Card size: 2.5 x 3.75 inches. Print your paper-size range at 100% and flip on the long edge. Gold is printed color.",downloads:[{label:"Complete 78-card deck & print sheets",file:"Miami_Flamingo_Art_Deco_78_Card_Tarot.pdf"}]},
   {"slug": "hidden-laws", "name": "The Hidden Laws", "code": "HL", "line": "31 celestial collages. One grounded action each day.", "story": "An original 31-card oracle for abundance and inner power. Engraved moons, golden threads, strange staircases and torn astronomical manuscripts open a world of quiet wonder. Each image carries a thoughtful invitation and a practical daily action.", "tone": "Celestial Collage Edition", "symbol": "\u2727", "color": "hidden-laws", "complete": true, "cardCount": 31, "coverCard": "hl01", "note": "A 31-card reflection oracle. The full kit includes individual illustrated fronts and message backs, plus duplex US Letter and A4 sheets with trim marks. Cards are 2.5 \u00d7 3.75 inches. Print your paper-size range at 100%, long-edge binding. The gold is printed color.", "downloads": [{"label": "Full deck & Letter/A4 print kit", "file": "The_Hidden_Laws_31_Cards_and_Print_Kit.pdf"}]},
@@ -26,6 +28,7 @@ export const decks: Deck[] = [
   {slug:"birthday",name:"Birthday Tarot",code:"BD",line:"A wish for the year ahead.",story:"Three celebratory cards made for the guest of honor: a wish, a moment shared, and a bright new chapter. Explore the readings and imagine a personalized card for every guest.",tone:"A birthday wish",symbol:"✧",color:"birthday"}
 ];
 export const cards: Card[] = [
+  ...amberReliquaryCardData,
   ...midnightCathedralCardData,
   ...miamiFlamingoCardData,
   ...hiddenLawsCardData,
@@ -50,5 +53,5 @@ const cardByCode = new Map([...cards, legacyDolphin, legacyMotivation].map(c => 
 export const getDeck = (slug:string) => deckBySlug.get(slug);
 export const getCard = (slug:string) => cardBySlug.get(slug);
 export const getCardByCode = (code:string) => cardByCode.get(code.toLowerCase());
-export const everydayDecks = ["midnight-cathedral", "miami-flamingo", "hidden-laws", "moonlit-rituals", "balkan", "coffee", "power-animal-divine", "motivation", "office", "coloring", "birthday"]
+export const everydayDecks = ["amber-reliquary", "midnight-cathedral", "miami-flamingo", "hidden-laws", "moonlit-rituals", "balkan", "coffee", "power-animal-divine", "motivation", "office", "coloring", "birthday"]
   .map(getDeck).filter((deck): deck is Deck => Boolean(deck));
