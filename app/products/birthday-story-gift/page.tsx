@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowRight, Radio } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { EnquiryForm } from "@/components/enquiry-form";
@@ -15,11 +14,11 @@ export default function BirthdayStoryGift(){
     <section className="story-gift-hero">
       <div className="wrap story-gift-hero-layout">
         <div>
-          <div className="breadcrumb"><Link href="/collections/birthday">Birthday collection</Link> / Story Gift</div>
+          <div className="breadcrumb"><a href="/collections/birthday">Birthday collection</a> / Story Gift</div>
           <div className="eyebrow">A GIFT THAT UNFOLDS</div>
           <h1>One birthday.<br/><em>Three moments to keep.</em></h1>
           <p>A small story told through three illustrated tarot cards. Give them together, then let the birthday person choose when to open each sealed chapter and shape the final reflection.</p>
-          <Link className="button button-gold" href="#story-preview">Try the three-card story <ArrowRight size={16}/></Link>
+          <a className="button button-gold" href="#story-preview">Try the three-card story <ArrowRight size={16}/></a>
           <span className="story-gift-hero-note">Gift concept preview · No checkout yet</span>
         </div>
         <div className="story-gift-art" aria-label="Three Birthday Tarot cards forming a story">
@@ -36,6 +35,6 @@ export default function BirthdayStoryGift(){
     </div></section>
     <section className="story-gift-preview-section" id="story-preview"><div className="wrap"><StoryGiftPreview/></div></section>
     <section className="wrap enquiry-section"><h2>Make a birthday story.</h2><EnquiryForm kind="product" product="Birthday Story Gift"/></section>
-    <section className="story-gift-includes"><div className="wrap story-gift-includes-layout"><div><div className="eyebrow">WHAT THE GIFT COULD INCLUDE</div><h2>Paper to hold. A story to revisit.</h2><p>Three illustrated birthday cards and individual readings are ready in the preview. The physical concept adds three sealed envelopes together, a name on the gift, and NFC seals with QR backup. Ask the studio about availability, packaging and personalization.</p></div><div className="story-gift-includes-note"><Radio size={25} aria-hidden="true"/><strong>The tap is part of the plan</strong><p>The on-page story works now. Physical NFC tags, personalized fulfillment, and scheduled delivery have not been connected.</p><Link href="/collections/birthday">Explore the birthday cards <ArrowRight size={16}/></Link></div></div></section>
+    <section className="story-gift-includes"><div className="wrap story-gift-includes-layout"><div><div className="eyebrow">WHAT THE GIFT COULD INCLUDE</div><h2>Paper to hold. A story to revisit.</h2><p>Three illustrated birthday cards and individual readings are ready in the preview. The physical concept adds three sealed envelopes together, a name on the gift, and NFC seals with QR backup. Ask the studio about availability, packaging and personalization.</p></div><div className="story-gift-includes-note"><Radio size={25} aria-hidden="true"/><strong>The tap is part of the plan</strong><p>The on-page story works now. Physical NFC tags, personalized fulfillment, and scheduled delivery have not been connected.</p><a href="/collections/birthday">Explore the birthday cards <ArrowRight size={16}/></a></div></div></section>
   </SiteShell>;
 }

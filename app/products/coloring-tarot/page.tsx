@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { EnquiryForm } from "@/components/enquiry-form";
@@ -14,11 +13,11 @@ export default function ColoringTarotProduct() {
         <CardArt cardCode="cl00"/><CardArt cardCode="cl03"/><CardArt cardCode="cl17"/>
       </div>
       <div className="product-detail">
-        <div className="breadcrumb"><Link href="/">Home</Link> / <Link href="/pages/decks">The decks</Link></div>
+        <div className="breadcrumb"><a href="/">Home</a> / <a href="/pages/decks">The decks</a></div>
         <div className="eyebrow" style={{marginTop:28}}>A CARD ONLY YOU CAN FINISH</div>
         <h1>Coloring Tarot</h1>
         <p className="product-lede">Tarot line art to color your way. Choose a card, slow down with the details, and then open its reading. Every finished card becomes a little piece of your own story.</p>
-        <Link className="text-link" href="/pages/deck/coloring">See the three sample cards <ArrowRight size={16}/></Link>
+        <a className="text-link" href="/pages/deck/coloring">See the three sample cards <ArrowRight size={16}/></a>
         <p className="coloring-preview-note">Design preview: three cards are ready to explore. Ask the studio about the printed deck, packaging, and availability.</p>
         <EnquiryForm kind="product" product="Coloring Tarot"/>
       </div>

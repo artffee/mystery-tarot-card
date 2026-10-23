@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import { useState } from "react";
 import { drawMysteryCards } from "@/lib/mystery-draw.mjs";
 import { saveReading } from "@/lib/journal";
@@ -50,12 +49,12 @@ export function MysteryReading({cards, decks}:{cards:ReadingCard[];decks:{slug:s
             <button type="button" className={`reading-card ${revealed ? "reading-card-open" : ""}`} aria-label={revealed ? `${card.name}, ${card.deckName}, revealed` : `Reveal ${labels[i].toLowerCase()}`} aria-expanded={revealed} disabled={revealed} onClick={()=>setOpen(current=>[...current,card.code])}>
               {revealed ? <img src={card.image} alt={`${card.name} — ${card.deckName}`} width={600} height={900}/> : <><img src="/images/mystery-universal-back.webp" alt="" width={600} height={900}/><span className="reading-tap">Reveal card ✧</span></>}
             </button>
-            {revealed ? <div className="reading-message"><p className="reading-deck-name">{card.deckName}</p><h2>{card.name}</h2><p>{card.reading}</p>{card.full && card.full!==card.reading ? <p>{card.full}</p> : null}{card.action ? <p className="reading-action"><strong>A small action</strong>{card.action}</p> : null}<Link className="text-link" href={`/pages/card/${card.slug}`}>Explore this card →</Link></div> : null}
+            {revealed ? <div className="reading-message"><p className="reading-deck-name">{card.deckName}</p><h2>{card.name}</h2><p>{card.reading}</p>{card.full && card.full!==card.reading ? <p>{card.full}</p> : null}{card.action ? <p className="reading-action"><strong>A small action</strong>{card.action}</p> : null}<a className="text-link" href={`/pages/card/${card.slug}`}>Explore this card →</a></div> : null}
           </article>;
         })}
       </div>
       {draw.length===3 && open.length===3 ? <div className="reading-reflection"><h2>Weave your story.</h2><p>Read the cards from left to right: where you have been, what is present, and what you might try next. Notice a shared feeling or an unexpected contrast. Which message feels most useful, and what small step could you take today?</p></div> : null}
-      {draw.length>0 && open.length===draw.length ? <div className="journal-save"><label htmlFor="reading-note">What would you like to remember?</label><textarea id="reading-note" value={note} onChange={e=>setNote(e.target.value)} maxLength={2000} rows={3} placeholder="A thought, a feeling, one small next step…" disabled={saved}/><div className="journal-toolbar"><button className="button button-gold" type="button" disabled={saved} onClick={()=>{try{saveReading(draw,intention,note);setSaved(true);setSaveMessage("Saved in this browser.");}catch{setSaveMessage("Could not save. Please allow browser storage and try again.");}}}>{saved?"Saved to my journal":"Save to my journal"}</button><Link href="/account" className="text-link">Open my journal →</Link></div><p role="status">{saveMessage}</p><p className="fine-print">Your intention and notes stay in this browser. Download your journal to keep a copy.</p></div> : null}
+      {draw.length>0 && open.length===draw.length ? <div className="journal-save"><label htmlFor="reading-note">What would you like to remember?</label><textarea id="reading-note" value={note} onChange={e=>setNote(e.target.value)} maxLength={2000} rows={3} placeholder="A thought, a feeling, one small next step…" disabled={saved}/><div className="journal-toolbar"><button className="button button-gold" type="button" disabled={saved} onClick={()=>{try{saveReading(draw,intention,note);setSaved(true);setSaveMessage("Saved in this browser.");}catch{setSaveMessage("Could not save. Please allow browser storage and try again.");}}}>{saved?"Saved to my journal":"Save to my journal"}</button><a href="/account" className="text-link">Open my journal →</a></div><p role="status">{saveMessage}</p><p className="fine-print">Your intention and notes stay in this browser. Download your journal to keep a copy.</p></div> : null}
     </section>
   </div>;
 }

@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export function ColoringDetails() {
@@ -18,7 +17,7 @@ export function ColoringDetails() {
         <span>THE COLLECTION PREVIEW</span>
         <h3>Three beginnings to color</h3>
         <p>The Fool, The Empress, and The Star show the first direction for Coloring Tarot. Each has open line art and its own reading page. The full printed deck and packaging are still being designed.</p>
-        <Link href="/pages/deck/coloring">Explore the sample cards <ArrowRight size={16}/></Link>
+        <a href="/pages/deck/coloring">Explore the sample cards <ArrowRight size={16}/></a>
       </div>
     </div>
   </section>;

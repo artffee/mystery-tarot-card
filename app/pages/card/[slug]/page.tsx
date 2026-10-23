@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
@@ -29,7 +28,7 @@ export default async function CardPage({ params, searchParams }: Props) {
         {card.image ? <a className="text-link cosmic-reading-download" href={card.image} download={`${card.slug}.webp`}>Keep this card ↓</a> : null}
         {card.deck === "coloring" ? <a className="coloring-download coloring-reading-download" href={`/images/coloring/${card.code}.webp`} download={`${card.slug}.webp`}>Download the line art to color</a> : null}
       </div>
-      <div className="reading-copy"><div className="breadcrumb"><Link href="/pages/decks">Decks</Link> / <Link href={`/pages/deck/${deck.slug}`}>{deck.name}</Link></div>
+      <div className="reading-copy"><div className="breadcrumb"><a href="/pages/decks">Decks</a> / <a href={`/pages/deck/${deck.slug}`}>{deck.name}</a></div>
         {event ? <div className="event-stamp">A card for your celebration · {event.replace(/[^a-zA-Z0-9 -]/g, "").slice(0, 60)}</div> : null}
         <h1>{card.name}</h1><div className="reading-deck">NO. {card.number} · {card.suit || card.arcana || deck.name}</div>
         {card.subtitle ? <p className="cosmic-reading-subtitle">{card.subtitle}</p> : null}
@@ -43,17 +42,17 @@ export default async function CardPage({ params, searchParams }: Props) {
         <CardActions card={{code:card.code,slug:card.slug,name:card.name,deckName:deck.name,image:cardImage(card.code,card.image)||"/images/mystery-universal-back.webp",reading:card.reading}}/>
         {!deck.complete && card.deck !== "office" ? <OraclePreview cardName={card.name} reading={card.reading}/> : null}
         {deck.complete ? <nav className="cosmic-card-navigation" aria-label="Cards in this deck">
-          {previous ? <Link href={`/pages/card/${previous.slug}`}>← {previous.name}</Link> : <span/>}
-          {next ? <Link href={`/pages/card/${next.slug}`}>{next.name} →</Link> : <span/>}
-          <Link href={`/pages/deck/${deck.slug}#deck-cards`}>All {deckCards.length} cards</Link>
+          {previous ? <a href={`/pages/card/${previous.slug}`}>← {previous.name}</a> : <span/>}
+          {next ? <a href={`/pages/card/${next.slug}`}>{next.name} →</a> : <span/>}
+          <a href={`/pages/deck/${deck.slug}#deck-cards`}>All {deckCards.length} cards</a>
         </nav> : null}
       </div>
     </section>
     <section className="related-section"><div className="wrap"><div className="section-heading"><div><div className="eyebrow">ANOTHER WAY TO SEE IT</div><h2>This card, other worlds.</h2></div></div><div className="related-grid">
-      {related.map(c => <Link href={`/pages/card/${c.slug}`} className="related-card" key={c.code}><CardArt cardCode={c.code} compact/><div><span>{getDeck(c.deck)?.name}</span><strong>{c.name}</strong><small>Read this card →</small></div></Link>)}
+      {related.map(c => <a href={`/pages/card/${c.slug}`} className="related-card" key={c.code}><CardArt cardCode={c.code} compact/><div><span>{getDeck(c.deck)?.name}</span><strong>{c.name}</strong><small>Read this card →</small></div></a>)}
       {card.number === "XVII" ? <a className="related-card" href="https://www.thecatpriestess.com/deck/17-the-stellar-path" target="_blank" rel="noopener noreferrer"><CardArt cardCode="cp17" compact/><div><span>The Cat Priestess</span><strong>The Stellar Path</strong><small>Visit sister site ↗</small></div></a> : null}
       {related.length === 0 && card.number !== "XVII" ? <p>More versions of this card are coming as the collection grows.</p> : null}
     </div></div></section>
-    {!deck.complete ? <><EmailPreview/><section className="offer-tail wrap"><div><div className="eyebrow">KEEP THE STORY GOING</div><h2>A mystery each month.</h2><p>Let another card find its way to you.</p></div><Link className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={16}/></Link></section></> : <section className="offer-tail wrap"><div><div className="eyebrow">THE COMPLETE COLLECTION</div><h2>Keep exploring this world.</h2><p>All {deckCards.length} cards and the full deck PDF are waiting inside.</p></div><Link className="button button-gold" href={`/pages/deck/${deck.slug}`}>Explore the deck <ArrowRight size={16}/></Link></section>}
+    {!deck.complete ? <><EmailPreview/><section className="offer-tail wrap"><div><div className="eyebrow">KEEP THE STORY GOING</div><h2>A mystery each month.</h2><p>Let another card find its way to you.</p></div><a className="button button-gold" href="/products/mystery-tarot-club">Explore the club <ArrowRight size={16}/></a></section></> : <section className="offer-tail wrap"><div><div className="eyebrow">THE COMPLETE COLLECTION</div><h2>Keep exploring this world.</h2><p>All {deckCards.length} cards and the full deck PDF are waiting inside.</p></div><a className="button button-gold" href={`/pages/deck/${deck.slug}`}>Explore the deck <ArrowRight size={16}/></a></section>}
   </SiteShell>;
 }

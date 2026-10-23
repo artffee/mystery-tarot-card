@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
@@ -31,9 +30,9 @@ export default async function DeckPage({ params }: Props) {
   const coffee = deck.slug === "coffee";
   return <SiteShell><div className={miami ? "miami-world" : hidden ? "hidden-laws-world" : (ritual || abundance) ? "moonlit-world" : coffee ? "coffee-world" : undefined}>
     <section className="page-intro wrap deck-detail-head">
-      <div><div className="breadcrumb"><Link href="/pages/decks">The decks</Link> / {deck.name}</div>{coffee ? <span className="coffee-edition">1950s POP ART EDITION</span> : null}<h1>{deck.name}</h1><p>{deck.story}</p>
+      <div><div className="breadcrumb"><a href="/pages/decks">The decks</a> / {deck.name}</div>{coffee ? <span className="coffee-edition">1950s POP ART EDITION</span> : null}<h1>{deck.name}</h1><p>{deck.story}</p>
         {deck.complete ? <><div className="cosmic-deck-stats"><span>{items.length} illustrated cards</span>{hidden ? <><span>31 daily actions</span><span>Celestial collage art</span></> : abundance ? <><span>31 daily actions</span><span>Luxury fairy-tale art</span></> : ritual ? <><span>22 English rituals</span><span>Reflection questions</span></> : <><span>22 Major Arcana</span><span>56 Minor Arcana</span></>}</div><a className="text-link" href="#deck-cards">Explore every card <ArrowRight size={16}/></a></> :
-          <Link className="text-link" href={office ? "/products/event-coffee-office" : coloring ? "/products/coloring-tarot" : birthday ? "/collections/birthday" : "/products/mystery-tarot-club"}>{office ? "Explore Coffee Office cards" : coloring ? "Explore Coloring Tarot" : birthday ? "Explore the birthday collection" : "Get cards in the club"} <ArrowRight size={16}/></Link>}
+          <a className="text-link" href={office ? "/products/event-coffee-office" : coloring ? "/products/coloring-tarot" : birthday ? "/collections/birthday" : "/products/mystery-tarot-club"}>{office ? "Explore Coffee Office cards" : coloring ? "Explore Coloring Tarot" : birthday ? "Explore the birthday collection" : "Get cards in the club"} <ArrowRight size={16}/></a>}
       </div>
       {deck.complete && deck.coverCard ? <div className="cosmic-deck-cover"><CardArt cardCode={deck.coverCard}/></div> : <div className="deck-symbol-big" aria-hidden="true">{deck.symbol}</div>}
     </section>

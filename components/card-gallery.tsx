@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { useId, useState } from "react";
 import { filterGalleryCards, type GalleryCard } from "@/lib/gallery-filters";
 
@@ -45,16 +44,16 @@ export function CardGallery({ items, showDeckFilter = false }: { items: GalleryC
     </p>
     {filtered.length ? <div className="card-list cosmic-card-list">
       {filtered.slice(0, limit).map(card => <article className="card-list-item" key={card.code}>
-        <Link className="cosmic-card-art-link" href={`/pages/card/${card.slug}`} aria-label={`Read ${card.name} from ${card.deckName}`}>
+        <a className="cosmic-card-art-link" href={`/pages/card/${card.slug}`} aria-label={`Read ${card.name} from ${card.deckName}`}>
           <div className={`tarot-art ${card.image ? "tarot-cosmic" : ""}`}>
             {card.image ? <img src={card.thumbnail || card.image} alt={`${card.name} — ${card.deckName}`} loading="lazy" decoding="async" width={280} height={480}/> :
               <div className="type-card"><div className="type-card-top">MYSTERY TAROT CARD</div><div className="type-card-symbol" aria-hidden="true">{card.code === "cf00" ? "☕" : "✦"}</div><span>{card.name}</span></div>}
           </div>
-        </Link>
+        </a>
         <p className="cosmic-card-suit">{showDeckFilter ? card.deckName : card.suit} · {card.number}</p>
-        <h3><Link href={`/pages/card/${card.slug}`}>{card.name}</Link></h3>
+        <h3><a href={`/pages/card/${card.slug}`}>{card.name}</a></h3>
         {card.subtitle ? <p className="cosmic-card-subtitle">{card.subtitle}</p> : null}
-        <Link className="cosmic-read-link" href={`/pages/card/${card.slug}`}>Read this card →</Link>
+        <a className="cosmic-read-link" href={`/pages/card/${card.slug}`}>Read this card →</a>
         {card.deck === "coloring" ? <a className="coloring-download" href={`/images/coloring/${card.code}.webp`} download={`${card.slug}.webp`}>Download line art</a> : null}
       </article>)}
     </div> : <div className="cosmic-empty"><h3>No cards found.</h3><p>Try another name, animal, or keyword.</p><button className="button button-outline" type="button" onClick={reset}>Show all cards</button></div>}

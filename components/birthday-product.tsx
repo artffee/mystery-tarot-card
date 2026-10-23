@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight, Radio } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { BirthdayPicker } from "@/components/birthday-picker";
@@ -11,11 +10,11 @@ export function BirthdayProduct(){
         <span>THE WISH · THE CELEBRATION · THE NEW YEAR</span>
       </div>
       <div className="product-detail">
-        <div className="breadcrumb"><Link href="/collections/birthday">Birthday collection</Link> / Party pack</div>
+        <div className="breadcrumb"><a href="/collections/birthday">Birthday collection</a> / Party pack</div>
         <div className="eyebrow" style={{marginTop:28}}>A SMALL SURPRISE FOR EVERY GUEST</div>
         <h1>Birthday Tarot Cards</h1>
         <p className="product-lede">Give the celebration its own little ritual. Pick one of three birthday card designs, choose a pack size, and imagine a name on every sealed keepsake.</p>
-        <Link className="text-link" href="/collections/birthday#birthday-cards">Explore all three readings <ArrowRight size={16}/></Link>
+        <a className="text-link" href="/collections/birthday#birthday-cards">Explore all three readings <ArrowRight size={16}/></a>
         <div className="nfc-product-note"><Radio size={22} aria-hidden="true"/><span><strong>Tap the seal to reveal</strong><br/>Planned NFC seal, with a printed QR code as a fallback. Each opens the chosen card’s reading.</span></div>
         <p className="price-line">From $45 / pack</p>
         <BirthdayPicker/>

@@ -1,5 +1,4 @@
 "use client";
-import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Radio, RotateCcw } from "lucide-react";
 import { CardArt } from "@/components/mystery";
@@ -23,7 +22,7 @@ export function RevealExperience(){
         <h2 id="reveal-heading">The moment before <em>you know.</em></h2>
         <p>The little seal can hold an NFC tag. Tap it with your phone to open the card’s story. Tap this one to try the reveal.</p>
         {stage==="revealed"
-          ? <div className="reveal-actions"><button className="button button-outline" type="button" onClick={reset}><RotateCcw size={16}/> Seal it again</button><Link className="text-link" href="/pages/card/balkan-the-emperor">Read the full card <ArrowRight size={16}/></Link></div>
+          ? <div className="reveal-actions"><button className="button button-outline" type="button" onClick={reset}><RotateCcw size={16}/> Seal it again</button><a className="text-link" href="/pages/card/balkan-the-emperor">Read the full card <ArrowRight size={16}/></a></div>
           : <button className="button button-gold" type="button" onClick={open} disabled={stage==="opening"}>{stage==="opening"?"Opening your card…":"Tap the seal to preview"} <ArrowRight size={16}/></button>}
         <p className="reveal-note">NFC seal concept · Sample card: The Emperor</p>
       </div>

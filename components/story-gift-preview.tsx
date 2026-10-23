@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight, RotateCcw } from "lucide-react";
 import { CardArt } from "@/components/mystery";
 
@@ -35,7 +34,7 @@ export function StoryGiftPreview(){
             {[["courage","Courage"],["connection","Connection"],["wonder","Wonder"]].map(([value,label])=><label className="story-option" key={value}><input className={`sr-only story-wish-${value}`} type="radio" name="story-wish" value={value}/><span>{label}</span></label>)}
           </div></fieldset>
           <a className="button button-gold" href="#story-chapter-2">Open chapter 2 <ArrowRight size={16}/></a>
-          <Link className="story-full-reading" href={`/pages/card/${chapters[0].slug}`}>Read the full card meaning →</Link>
+          <a className="story-full-reading" href={`/pages/card/${chapters[0].slug}`}>Read the full card meaning →</a>
         </div>
       </article>
       <article className="story-panel" id="story-chapter-2">
@@ -47,7 +46,7 @@ export function StoryGiftPreview(){
             {[["story","Tell a story"],["photo","Save a photo"],["toast","Make a toast"]].map(([value,label])=><label className="story-option" key={value}><input className={`sr-only story-ritual-choice-${value}`} type="radio" name="story-ritual" value={value}/><span>{label}</span></label>)}
           </div></fieldset>
           <a className="button button-gold" href="#story-chapter-3">Open chapter 3 <ArrowRight size={16}/></a>
-          <Link className="story-full-reading" href={`/pages/card/${chapters[1].slug}`}>Read the full card meaning →</Link>
+          <a className="story-full-reading" href={`/pages/card/${chapters[1].slug}`}>Read the full card meaning →</a>
         </div>
       </article>
       <article className="story-panel" id="story-chapter-3">
@@ -66,7 +65,7 @@ export function StoryGiftPreview(){
             <small className="story-ritual-message story-ritual-toast">Keep it close: make a toast.</small>
           </div>
           <a className="story-reset" href="#story-start"><RotateCcw size={16}/> Back to the start</a>
-          <Link className="story-full-reading" href={`/pages/card/${chapters[2].slug}`}>Read the full card meaning →</Link>
+          <a className="story-full-reading" href={`/pages/card/${chapters[2].slug}`}>Read the full card meaning →</a>
         </div>
       </article>
     </div>

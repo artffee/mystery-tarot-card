@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { CardArt } from "@/components/mystery";
 
@@ -9,7 +8,7 @@ export function CoffeeFeature() {
       <h2 id="coffee-feature-heading">A fresh cup.<br/><em>A whole new world.</em></h2>
       <p>Welcome to Coffee Tarot. A playful diner universe of bold color, familiar rituals, and 78 little revelations.</p>
       <div className="coffee-feature-stats"><span>78 illustrated cards</span><span>Readings & print PDFs</span></div>
-      <Link className="button coffee-button" href="/pages/deck/coffee">Meet Coffee Tarot <ArrowRight size={17}/></Link>
+      <a className="button coffee-button" href="/pages/deck/coffee">Meet Coffee Tarot <ArrowRight size={17}/></a>
     </div>
     <div className="coffee-feature-art" aria-hidden="true">
       <span className="coffee-star coffee-star-one">✦</span><span className="coffee-star coffee-star-two">✦</span>
