@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import {VisitorTracker} from "@/components/visitor-tracker";
 import "./globals.css";
 import "./extra.css";
 import "./friendly.css";
@@ -18,4 +19,4 @@ import "./silver-moon-logo.css";
 import "./hidden-laws.css";
 import "./functional.css";
 export const metadata: Metadata = {metadataBase:new URL("https://mysterytarotcard.com"),title:{default:"Mystery Tarot Card | A story in every sealed card",template:"%s | Mystery Tarot Card"},description:"Collect a card, send a wish, and open a story. Explore the Mystery Club, imaginative tarot decks, and birthday gifts.",icons:{icon:"/favicon.svg",shortcut:"/favicon.svg"}};
-export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body className="colani-theme">{children}</body></html>}
+export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body className="colani-theme"><VisitorTracker/>{children}</body></html>}
