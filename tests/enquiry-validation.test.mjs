@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {validateEnquiry} from '../lib/enquiry-validation.mjs';
+const base={requestId:'017ebaca-897a-4df2-a078-ff112a5b0001',kind:'contact',name:' Tester ',email:'TEST@example.com',message:'Please tell me about the cards.',consent:true,details:{}};
+const today=new Date('2026-10-23T23:59:00Z');
+test('valid contact is normalized without losing message',()=>{const actual=validateEnquiry(base,today);assert.equal(actual.name,'Tester');assert.equal(actual.email,'test@example.com');assert.equal(actual.message,base.message)});
+test('consent, valid email and sufficient message are mandatory',()=>{for(const change of [{consent:false},{consent:'true'},{email:'bad'},{message:'short'},{requestId:'invalid'},{name:'a'},{message:'x'.repeat(2001)},{details:{secret:'unsafe'}}])assert.throws(()=>validateEnquiry({...base,...change},today));});
+test('club captures selections and requires picked decks',()=>{const club={...base,kind:'club',details:{cards:'3',deckMode:'pick',decks:'Balkan'}};assert.equal(validateEnquiry(club,today).details.decks,'Balkan');for(const details of [{cards:'2',deckMode:'mix'},{cards:'1',deckMode:'pick',decks:''}])assert.throws(()=>validateEnquiry({...club,details},today));});
+test('event date validates exact calendar date and ten-day boundary',()=>{const event={...base,kind:'event',details:{cards:'25',eventDate:'2026-11-02'}};assert.equal(validateEnquiry(event,today).details.eventDate,'2026-11-02');for(const date of ['2026-11-01','2026-02-30','not-a-date',''])assert.throws(()=>validateEnquiry({...event,details:{...event.details,eventDate:date}},today));});
+test('unsupported or oversized selections are rejected',()=>{for(const details of [null,[],{cards:3},{tone:'x'.repeat(501)}])assert.throws(()=>validateEnquiry({...base,details},today));});

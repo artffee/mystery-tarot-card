@@ -21,7 +21,7 @@ export function OfficeDetails() {
           <li><strong>5 write-your-own cards</strong><span>Make your own legends from the everyday chaos of your office.</span></li>
           <li><strong>Simple group rules</strong><span>Draw, read, play, and get back to the day.</span></li>
         </ul>
-        <p>Artwork and rules are shown as a design preview. Final printed contents and event pack options will be set before Shopify checkout opens.</p>
+        <p>Artwork and rules are shown as a design preview. Ask the studio about final printed contents and event pack options.</p>
       </div>
     </div>
   </section>;

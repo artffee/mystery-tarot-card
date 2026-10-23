@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { drawMysteryCards } from "@/lib/mystery-draw.mjs";
+import { saveReading } from "@/lib/journal";
 
 export type ReadingCard = { code:string; slug:string; name:string; deck:string; deckName:string; image:string; back?:string; reading:string; full?:string; action?:string };
 export function MysteryReading({cards, decks}:{cards:ReadingCard[];decks:{slug:string;name:string;count:number}[]}) {
@@ -11,10 +12,12 @@ export function MysteryReading({cards, decks}:{cards:ReadingCard[];decks:{slug:s
   const [open,setOpen]=useState<string[]>([]);
   const [question,setQuestion]=useState("");
   const [intention,setIntention]=useState("");
+  const [note,setNote]=useState(""),[saved,setSaved]=useState(false),[saveMessage,setSaveMessage]=useState("");
   const available=deck==="all" ? cards.length : cards.filter(c=>c.deck===deck).length;
   const labels=count===1 ? ["Your message"] : ["What brought you here","What needs your attention","A possible next step"];
-  function reset(){setDraw([]);setOpen([]);setIntention("");}
+  function reset(){setDraw([]);setOpen([]);setIntention("");setNote("");setSaved(false);setSaveMessage("");}
   function choose(){
+    setNote("");setSaved(false);setSaveMessage("");
     const pool=deck==="all" ? cards : cards.filter(c=>c.deck===deck);
     setDraw(drawMysteryCards(pool,count,deck==="all"));setOpen([]);setIntention(question.trim());
   }
@@ -52,6 +55,7 @@ export function MysteryReading({cards, decks}:{cards:ReadingCard[];decks:{slug:s
         })}
       </div>
       {draw.length===3 && open.length===3 ? <div className="reading-reflection"><h2>Weave your story.</h2><p>Read the cards from left to right: where you have been, what is present, and what you might try next. Notice a shared feeling or an unexpected contrast. Which message feels most useful, and what small step could you take today?</p></div> : null}
+      {draw.length>0 && open.length===draw.length ? <div className="journal-save"><label htmlFor="reading-note">What would you like to remember?</label><textarea id="reading-note" value={note} onChange={e=>setNote(e.target.value)} maxLength={2000} rows={3} placeholder="A thought, a feeling, one small next step…" disabled={saved}/><div className="journal-toolbar"><button className="button button-gold" type="button" disabled={saved} onClick={()=>{try{saveReading(draw,intention,note);setSaved(true);setSaveMessage("Saved in this browser.");}catch{setSaveMessage("Could not save. Please allow browser storage and try again.");}}}>{saved?"Saved to my journal":"Save to my journal"}</button><Link href="/account" className="text-link">Open my journal →</Link></div><p role="status">{saveMessage}</p><p className="fine-print">Your intention and notes stay in this browser. Download your journal to keep a copy.</p></div> : null}
     </section>
   </div>;
 }

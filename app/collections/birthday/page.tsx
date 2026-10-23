@@ -65,7 +65,7 @@ export default function BirthdayCollection(){
             <li><strong>02</strong><div>Add a name, date, and message tone.</div></li>
             <li><strong>03</strong><div>Give guests a sealed card to open and read.</div></li>
           </ul>
-          <p>Pack options begin at 10 cards. Ordering opens after the Shopify connection.</p>
+          <p>Pack options begin at 10 cards. Send your choices to the studio for availability and delivery details.</p>
         </div>
       </div>
     </section>

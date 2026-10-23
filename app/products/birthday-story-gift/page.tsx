@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Radio } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
+import { EnquiryForm } from "@/components/enquiry-form";
 import { StoryGiftPreview } from "@/components/story-gift-preview";
 
 export const metadata:Metadata={
@@ -34,6 +35,7 @@ export default function BirthdayStoryGift(){
       <div><span>03</span><h2>Tap into the reading</h2><p>A planned NFC seal or QR back opens the card’s reading. In this preview, a simple choice gives the final note a personal direction.</p></div>
     </div></section>
     <section className="story-gift-preview-section" id="story-preview"><div className="wrap"><StoryGiftPreview/></div></section>
-    <section className="story-gift-includes"><div className="wrap story-gift-includes-layout"><div><div className="eyebrow">WHAT THE GIFT COULD INCLUDE</div><h2>Paper to hold. A story to revisit.</h2><p>Three illustrated birthday cards and individual readings are ready in the preview. The physical concept adds three sealed envelopes together, a name on the gift, and NFC seals with QR backup. Packaging and ordering will be finalized with Shopify.</p></div><div className="story-gift-includes-note"><Radio size={25} aria-hidden="true"/><strong>The tap is part of the plan</strong><p>The on-page story works now. Physical NFC tags, personalized fulfillment, and scheduled delivery have not been connected.</p><Link href="/collections/birthday">Explore the birthday cards <ArrowRight size={16}/></Link></div></div></section>
+    <section className="wrap enquiry-section"><h2>Make a birthday story.</h2><EnquiryForm kind="product" product="Birthday Story Gift"/></section>
+    <section className="story-gift-includes"><div className="wrap story-gift-includes-layout"><div><div className="eyebrow">WHAT THE GIFT COULD INCLUDE</div><h2>Paper to hold. A story to revisit.</h2><p>Three illustrated birthday cards and individual readings are ready in the preview. The physical concept adds three sealed envelopes together, a name on the gift, and NFC seals with QR backup. Ask the studio about availability, packaging and personalization.</p></div><div className="story-gift-includes-note"><Radio size={25} aria-hidden="true"/><strong>The tap is part of the plan</strong><p>The on-page story works now. Physical NFC tags, personalized fulfillment, and scheduled delivery have not been connected.</p><Link href="/collections/birthday">Explore the birthday cards <ArrowRight size={16}/></Link></div></div></section>
   </SiteShell>;
 }

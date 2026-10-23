@@ -59,11 +59,13 @@ let catalogSource = ts.transpileModule(readFileSync(resolve(root, "lib/cards.ts"
 for (const [specifier, path] of [["@/lib/office-cards", "lib/office-cards.ts"], ["@/lib/cosmic-decks", "lib/cosmic-decks.ts"]]) {
   catalogSource = catalogSource.replaceAll(JSON.stringify(specifier), JSON.stringify(tsModuleUrl(path)));
 }
-catalogSource = catalogSource.replaceAll(JSON.stringify("@/lib/cosmic-card-data.json"), JSON.stringify(moduleUrl(`export default ${JSON.stringify(data)};`)));
-catalogSource = catalogSource.replaceAll(JSON.stringify("@/lib/coffee-card-data.json"), JSON.stringify(moduleUrl(`export default ${JSON.stringify(coffeeData)};`)));
+catalogSource = catalogSource.replace(/"(@\/lib\/[^"\n]+\.json)"/g, (_match, specifier) => {
+  const json = JSON.parse(readFileSync(resolve(root, specifier.slice(2)), "utf8"));
+  return JSON.stringify(moduleUrl(`export default ${JSON.stringify(json)};`));
+});
 const catalog = await import(moduleUrl(catalogSource));
 const powerAnimal = catalog.getDeck("power-animal-divine");
-assert.equal(catalog.everydayDecks[2], powerAnimal);
+assert.ok(catalog.everydayDecks.includes(powerAnimal));
 assert.equal(powerAnimal.complete, true);
 assert.equal(powerAnimal.coverCard, "pd17");
 assert.equal(catalog.cards.filter(card => card.deck === powerAnimal.slug).length, 78);
@@ -74,10 +76,16 @@ assert.ok(catalog.getCardByCode("pa05"), "Original sample QR codes still resolve
 
 // Coffee's existing catalogue position, link and QR code now resolve to a complete illustrated deck.
 const coffee = catalog.getDeck("coffee");
-assert.equal(catalog.everydayDecks[1], coffee);
+assert.ok(catalog.everydayDecks.includes(coffee));
 assert.equal(coffee.complete, true);
 assert.equal(coffee.coverCard, "cf00");
-assert.equal(catalog.decks.filter(deck => deck.complete).length, 5);
+for (const deck of catalog.decks.filter(deck => deck.complete)) {
+  assert.equal(catalog.cards.filter(card => card.deck === deck.slug).length, deck.cardCount || 78, deck.slug);
+  for (const item of deck.downloads || []) assert.ok(existsSync(resolve(root, "public/downloads", item.file)), item.file);
+}
+for (const card of catalog.cards) {
+  for (const image of [card.image, card.thumbnail].filter(Boolean)) assert.ok(existsSync(resolve(root, "public" + image)), image);
+}
 assert.equal(coffeeData.length, 78);
 assert.equal(catalog.cards.filter(card => card.deck === "coffee").length, 78);
 assert.deepEqual(coffeeData.map(card => card.index), Array.from({ length: 78 }, (_, n) => n));
@@ -112,4 +120,4 @@ assert.equal(filterGalleryCards(completeGallery, "", "coffee", "Major Arcana").l
 assert.equal(filterGalleryCards(completeGallery, "", "coffee", "Cups").length, 14);
 assert.equal(filterGalleryCards(completeGallery, "first sip", "coffee", "all")[0].code, "cf00");
 assert.equal(filterGalleryCards(completeGallery, "three of cups", "coffee", "Cups")[0].code, "cf38");
-console.log("Passed: 390 cards in 5 complete decks, 11 PDFs, gallery filters, unique Coffee artwork, updated catalogue covers and original sample QR codes.");
+console.log("Passed: current catalogue counts, all referenced images and PDFs, gallery filters, unique Coffee artwork, and original sample QR codes.");

@@ -4,6 +4,8 @@ import { notFound } from "next/navigation";
 import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { EmailPreview, OraclePreview } from "@/components/experiences";
+import { CardActions } from "@/components/card-actions";
+import { cardImage } from "@/lib/card-art";
 import { cards, getCard, getDeck } from "@/lib/cards";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ e?: string }> };
@@ -38,6 +40,7 @@ export default async function CardPage({ params, searchParams }: Props) {
         <div className="keyword-row">{card.keywords.map(k => <span key={k}>{k}</span>)}</div>
         {card.shadow ? <div className="cosmic-shadow"><span className="cosmic-reading-label">Shadow / Reversed</span><p>{card.shadow}</p></div> : null}
         {card.action ? <div className={deck.complete ? "cosmic-reflect" : "office-action"}><span className={deck.complete ? "cosmic-reading-label" : ""}>{card.deck === "hidden-laws" ? "Your daily action" : card.deck === "motivation" ? "Your small action" : deck.complete ? "Reflect" : "COFFEE BREAK"}</span><p>{card.action}</p></div> : null}
+        <CardActions card={{code:card.code,slug:card.slug,name:card.name,deckName:deck.name,image:cardImage(card.code,card.image)||"/images/mystery-universal-back.webp",reading:card.reading}}/>
         {!deck.complete && card.deck !== "office" ? <OraclePreview cardName={card.name} reading={card.reading}/> : null}
         {deck.complete ? <nav className="cosmic-card-navigation" aria-label="Cards in this deck">
           {previous ? <Link href={`/pages/card/${previous.slug}`}>← {previous.name}</Link> : <span/>}

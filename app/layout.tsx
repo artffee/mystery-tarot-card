@@ -16,5 +16,6 @@ import "./coffee.css";
 import "./moonlit.css";
 import "./silver-moon-logo.css";
 import "./hidden-laws.css";
-export const metadata: Metadata = {title:{default:"Mystery Tarot Card | A story in every sealed card",template:"%s | Mystery Tarot Card"},description:"Collect a card, send a wish, and open a story. Explore the Mystery Club, imaginative tarot decks, and birthday gifts.",icons:{icon:"/favicon.svg",shortcut:"/favicon.svg"}};
+import "./functional.css";
+export const metadata: Metadata = {metadataBase:new URL("https://mysterytarotcard.com"),title:{default:"Mystery Tarot Card | A story in every sealed card",template:"%s | Mystery Tarot Card"},description:"Collect a card, send a wish, and open a story. Explore the Mystery Club, imaginative tarot decks, and birthday gifts.",icons:{icon:"/favicon.svg",shortcut:"/favicon.svg"}};
 export default function RootLayout({children}:{children:React.ReactNode}) {return <html lang="en"><body className="colani-theme">{children}</body></html>}
