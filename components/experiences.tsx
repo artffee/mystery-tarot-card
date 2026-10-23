@@ -33,7 +33,9 @@ export function ClubPicker() {
     },{signal:lifecycle.signal})).catch(()=>{});}catch{}
     return ()=>lifecycle.abort();
   },[]);
-  return <>
+  return <section id="club-waitlist" className="club-waitlist" aria-labelledby="club-waitlist-heading" tabIndex={-1}>
+    <h2 id="club-waitlist-heading">Join the Club waitlist.</h2>
+    <p>Choose your cards, leave your name and email, then submit below. Joining is free.</p>
     <div className="choice-label" id="cards-label">Cards in each envelope</div>
     <RadioGroup value={count} onValueChange={setCount} aria-labelledby="cards-label" className="choice-grid">
       {["1","3","5"].map(n=><label className="choice" data-selected={count===n} key={n}><RadioGroupItem value={n} className="sr-only"/><strong>{n} {n==="1"?"card":"cards"}</strong><small>{"$"+price[n]}/month</small></label>)}
@@ -47,7 +49,7 @@ export function ClubPicker() {
     <p className="plan-summary">{count} {count==="1"?"card":"cards"} each month · {"$"+price[count]}/month · {mode==="pick"&&chosen.length?chosen.join(", "):"surprise mix"}</p>
     <p className="fine-print">Planned pricing. Join the waitlist to hear when physical cards are available.</p>
     <EnquiryForm kind="club" product="Mystery Tarot Club" details={{cards:count,deckMode:mode,decks:mode==="pick"?chosen.join(", "):"Surprise mix"}} blocked={mode==="pick"&&!chosen.length?"Choose at least one deck above.":undefined}/>
-  </>;
+  </section>;
 }
 
 export function EventPicker({type}:{type:string}) {

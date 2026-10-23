@@ -10,8 +10,8 @@
 .reveal-envelope img{width:100%;height:auto}
 .reveal-tap-seal{position:absolute;left:52.4%;top:60.5%;width:64px;height:64px;transform:translate(-50%,-50%);border:1px solid #f9e7bfba;border-radius:50%;background:#fff8de0a;cursor:pointer;box-shadow:0 0 0 7px #fff8de18;transition:box-shadow .2s,background .2s}
 .reveal-tap-seal:hover,.reveal-tap-seal:focus-visible{background:#fff8de20;box-shadow:0 0 0 9px #f9e7bf75,0 0 0 17px #f9e7bf40;outline:2px solid #354c68;outline-offset:7px}
-.reveal-nfc-hint{position:absolute;top:420px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;padding:9px 15px;background:#fffaf1;border:1px solid #d9bb94;color:#6f5140;font:700 12px/1 Arial,sans-serif;letter-spacing:.12em;box-shadow:0 5px 15px #745f4b1c}
-.nfc-product-note{display:flex;align-items:flex-start;gap:14px;margin:20px 0;padding:15px 17px;border:1px solid #ddc7ab;background:#fff9f0;color:#586473;font-size:14px;line-height:1.5}.nfc-product-note svg{flex:none;color:#a37151;margin-top:3px}.nfc-product-note strong{color:#293448;font-weight:700}
+.reveal-open-hint{position:absolute;top:420px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;white-space:nowrap;padding:9px 15px;background:#fffaf1;border:1px solid #d9bb94;color:#6f5140;font:700 12px/1 Arial,sans-serif;letter-spacing:.12em;box-shadow:0 5px 15px #745f4b1c}
+.reading-product-note{display:flex;align-items:flex-start;gap:14px;margin:20px 0;padding:15px 17px;border:1px solid #ddc7ab;background:#fff9f0;color:#586473;font-size:14px;line-height:1.5}.reading-product-note svg{flex:none;color:#a37151;margin-top:3px}.reading-product-note strong{color:#293448;font-weight:700}
 .reveal-card{position:absolute;top:13px;width:250px;opacity:0;transform:rotateY(-90deg) translateY(52px) scale(.85);transition:transform .75s cubic-bezier(.2,.7,.2,1),opacity .45s;box-shadow:0 18px 37px #54483c4d}
 .reveal-card .tarot-art{display:block}
 .reveal-opening .reveal-envelope,.reveal-revealed .reveal-envelope{opacity:0;transform:translateY(80px) rotate(-7deg) scale(.9);animation:none}
@@ -32,7 +32,7 @@
 .qr-demo-label{font-size:9px;letter-spacing:.12em;color:#eed4ad;margin-top:-15px}
 @media(max-width:1050px){.gallery-frame{height:500px;min-height:500px}.gallery-art .tarot-art{max-height:450px}.reveal-layout{gap:3%}}
 @media(max-width:760px){.brand-logo-clip{width:48px;height:37px}.brand-logo-clip img{width:83px}.heading-seal{width:48px;height:48px}.reveal-section{scroll-margin-top:68px}.reveal-layout{display:block;padding-block:47px 35px}.reveal-copy{padding:0}.reveal-copy h2{font-size:clamp(40px,10vw,54px)}.reveal-stage{min-height:510px;margin-top:20px}.reveal-envelope{top:92px;width:min(100%,440px)}.reveal-card{width:230px}.gallery-frame{height:470px;min-height:470px}.gallery-tabs [data-slot="tabs-trigger"]{min-height:44px}.qr-card-back{width:230px}.qr-code{width:125px;height:125px}}
-@media(max-width:460px){.reveal-stage{min-height:465px}.reveal-envelope{top:105px}.reveal-card{width:205px}.reveal-reading{bottom:0}.reveal-reading p{font-size:18px}.reveal-nfc-hint{top:365px}.gallery-frame{height:420px;min-height:420px}.gallery-art .tarot-art{width:230px}.gallery-tabs{gap:6px}.gallery-tabs [data-slot="tabs-trigger"]{font-size:12px;padding:8px 9px}}
+@media(max-width:460px){.reveal-stage{min-height:465px}.reveal-envelope{top:105px}.reveal-card{width:205px}.reveal-reading{bottom:0}.reveal-reading p{font-size:18px}.reveal-open-hint{top:365px}.gallery-frame{height:420px;min-height:420px}.gallery-art .tarot-art{width:230px}.gallery-tabs{gap:6px}.gallery-tabs [data-slot="tabs-trigger"]{font-size:12px;padding:8px 9px}}
 @media(prefers-reduced-motion:reduce){.reveal-envelope,.reveal-card{animation:none!important;transition:none!important}.reveal-opening .reveal-envelope{opacity:0}}
 .product-gallery{border:0;padding:0;margin:0}
 .gallery-tabs{margin:0 0 13px;height:auto}

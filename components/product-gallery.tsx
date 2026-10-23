@@ -24,12 +24,12 @@ export function ProductGallery({kind,cardCode}:{kind:"club"|"box"|"event"|"offic
         <div className="qr-card-back">
           <span className="qr-card-top">MYSTERY TAROT CARD</span>
           <img className="qr-back-seal" src="/brand-seal.svg" alt=""/>
-          <img className="qr-code" src={office?"/images/demo-qr-of12.svg":"/images/demo-qr-bk04.svg"} alt={office?"Sample QR code opening The Meeting Hostage reading in this private preview":"Sample QR code opening The Emperor reading in this private preview"}/>
+          <img className="qr-code" src={office?"/images/demo-qr-of12.svg":"/images/demo-qr-bk04.svg"} alt={office?"Sample QR code opening The Meeting Hostage reading on this website":"Sample QR code opening The Emperor reading on this website"}/>
           <span className="qr-demo-label">PREVIEW QR · {office?"THE MEETING HOSTAGE":"THE EMPEROR"}</span>
           <span className="qr-card-bottom">SCAN FOR YOUR READING</span>
         </div>
       </div>
     </div>
-    <p className="gallery-caption">Packaging concept · NFC tag planned under the seal · Sample QR opens this preview</p>
+    <p className="gallery-caption">Packaging concept · Sample QR opens the card’s reading</p>
   </fieldset>;
 }
