@@ -6,9 +6,10 @@ const number=(value:number)=>value.toLocaleString("en-US");
 const timestamp=(value:number)=>new Intl.DateTimeFormat("en-US",{timeZone:VISITOR_TIMEZONE,month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}).format(new Date(value));
 export function VisitorDashboard({initial}:{initial:VisitorStats}){
   const [stats,setStats]=useState(initial),[busy,setBusy]=useState(false),[error,setError]=useState(""),[range,setRange]=useState(7);
+  const [needsSignIn,setNeedsSignIn]=useState(false);
   const refresh=useCallback(async(signal?:AbortSignal)=>{
     setBusy(true);
-    try{const response=await fetch("/api/studio/visitors",{cache:"no-store",signal});if(!response.ok)throw new Error(response.status===403?"Please sign in again to refresh your statistics.":"Could not refresh. The last successful counts are still shown.");const data=await response.json() as VisitorStats;setStats(data);setError("");}
+    try{const response=await fetch("/api/studio/visitors",{cache:"no-store",signal});setNeedsSignIn(response.status===403);if(!response.ok)throw new Error(response.status===403?"Your owner session has ended. Sign in to resume live updates.":"Could not refresh. The last successful counts are still shown.");const data=await response.json() as VisitorStats;setStats(data);setError("");}
     catch(failure){if(!signal?.aborted)setError((failure as Error).message);}
     finally{if(!signal?.aborted)setBusy(false);}
   },[]);
@@ -16,7 +17,7 @@ export function VisitorDashboard({initial}:{initial:VisitorStats}){
   const days=stats.daily.slice(-range),peak=Math.max(1,...days.map(day=>day.views));
   return <div className="visitor-dashboard">
     <div className="visitor-status"><p><span className="visitor-live-dot" aria-hidden="true"/>Updated {timestamp(stats.generatedAt)} · Eastern time</p><button type="button" className="button button-outline" disabled={busy} onClick={()=>void refresh()}>{busy?"Refreshing…":"Refresh counts"}</button></div>
-    {error&&<p className="request-error" role="alert">{error}</p>}
+    {error&&<div role="alert"><p className="request-error">{error}</p>{needsSignIn&&<a className="button button-outline" href="/signin-with-chatgpt?return_to=%2Fstudio%2Fvisitors" target="_top">Sign in again</a>}</div>}
     <div className="visitor-metrics">
       <article><span>Visitors today</span><strong>{number(stats.today.visitors)}</strong><small>Approximate unique visitors</small></article>
       <article><span>Page views today</span><strong>{number(stats.today.views)}</strong><small>Includes repeat page visits</small></article>

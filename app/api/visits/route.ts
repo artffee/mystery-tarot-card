@@ -27,7 +27,8 @@ export async function POST(request:Request){
     const digest=await crypto.subtle.sign("HMAC",key,new TextEncoder().encode(`${day}\n${address}\n${agent.slice(0,500)}`));
     const visitorKey=Array.from(new Uint8Array(digest),b=>b.toString(16).padStart(2,"0")).join("");
     const cf=(request as Request & {cf?:{country?:string}}).cf;
-    const country=typeof cf?.country==="string"&&/^[A-Z]{2}$/.test(cf.country)?cf.country:"";
+    const edgeCountry=cf?.country||request.headers.get("cf-ipcountry")||"";
+    const country=/^[A-Z]{2}$/.test(edgeCountry)&&edgeCountry!=="XX"?edgeCountry:"";
     await env.DB.batch([
       env.DB.prepare("DELETE FROM page_views WHERE created_at < ?").bind(now-VISITOR_RETENTION_DAYS*86400000),
       env.DB.prepare(`INSERT OR IGNORE INTO page_views (id, day, visitor_key, path, referrer, country, created_at)
