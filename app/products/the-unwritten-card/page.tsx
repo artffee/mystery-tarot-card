@@ -32,7 +32,7 @@ export default function NotebookPage() {
           <div><dt>Page size</dt><dd>6 × 9 inches</dd></div><div><dt>Your own pace</dt><dd>Undated</dd></div>
         </dl>
         <a className="button button-gold notebook-download" href={pdf} download="The_Unwritten_Card_Midnight_Edition.pdf"><Download size={18} aria-hidden="true"/>Download notebook PDF</a>
-        <p className="notebook-file-note">Complete PDF · 4.8 MB · Includes front and back covers</p>
+        <p className="notebook-file-note">Complete PDF · 3.9 MB · Includes front and back covers</p>
         <div className="notebook-secondary-links"><a href={pdf} target="_blank" rel="noopener noreferrer">Open PDF in a new tab <ArrowUpRight size={15} aria-hidden="true"/></a><a href="#printed-notebook">Ask about a printed copy <ArrowDown size={15} aria-hidden="true"/></a></div>
       </div>
     </section>
