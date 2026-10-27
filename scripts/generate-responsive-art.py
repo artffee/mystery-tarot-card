@@ -50,7 +50,16 @@ def generate(path):
                 tw, th = thumbnail.size
             if tw < width and thumb.stat().st_size < path.stat().st_size:
                 efficient.append([tw, '/' + thumb.relative_to(PUBLIC).as_posix()])
-        return url, {'width': width, 'height': height, 'variants': sorted(efficient)}
+        best = path.stat().st_size
+        selected = []
+        for target in sorted({w for w, _ in efficient}, reverse=True):
+            candidates = [u for w, u in efficient if w == target]
+            candidate = min(candidates, key=lambda u: (PUBLIC / u.lstrip('/')).stat().st_size)
+            size = (PUBLIC / candidate.lstrip('/')).stat().st_size
+            if size < best:
+                selected.append([target, candidate])
+                best = size
+        return url, {'width': width, 'height': height, 'variants': list(reversed(selected))}
 
 files = sorted(p for p in (PUBLIC / 'images').rglob('*')
                if p.is_file() and p.suffix.lower() in ('.webp', '.jpg', '.jpeg', '.png')
