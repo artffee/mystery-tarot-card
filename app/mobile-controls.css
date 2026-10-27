@@ -34,3 +34,15 @@
  .deck-tile-copy h3,.deck-tile-copy p{overflow-wrap:anywhere}
  .deck-tile-art .tarot-art{max-width:100%}
 }
+.home-paths{align-items:flex-start;flex-wrap:wrap;gap:12px}
+.home-paths .text-link{min-height:44px;display:inline-flex;align-items:center}
+.home-featured-decks{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}
+.featured-download{display:inline-flex;align-items:center;min-height:44px;padding-block:12px;font-size:13px}
+.printable-catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-block:30px 70px}
+.printable-catalog article{min-width:0}.printable-catalog .button{margin-top:12px;max-width:100%;white-space:normal}
+.printable-meta{font-size:13px;margin:10px 0}.download-instructions{padding:24px 0;max-width:760px}
+@media(max-width:760px){.home-paths{display:grid;justify-items:start}.home-paths a{white-space:normal;max-width:100%}.printable-catalog{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.home-featured-decks{grid-template-columns:1fr}.hero-footnote{white-space:normal}}
+@media(max-width:460px){.printable-catalog{grid-template-columns:1fr}.home-paths .text-link{font-size:11px;letter-spacing:.04em}}
+.pdf-download-button{flex-direction:column;align-items:flex-start;gap:4px;white-space:normal;text-align:left}
+.pdf-download-meta{font-weight:normal;letter-spacing:0;text-transform:none}
+@media(max-width:460px){.cosmic-downloads{grid-template-columns:1fr}.cosmic-downloads figure{max-width:140px}.cosmic-downloads .pdf-download-button{font-size:12px;overflow-wrap:anywhere}}

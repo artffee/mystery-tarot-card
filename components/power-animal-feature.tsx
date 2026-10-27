@@ -22,7 +22,7 @@ export function PowerAnimalFeature() {
         <div className="power-animal-facts"><span>{count} illustrated cards</span><span>22 Major · 56 Minor Arcana</span></div>
         <div className="power-animal-actions">
           <a className="button button-gold" href={`/pages/deck/${deck.slug}`}>Explore all {count} cards <ArrowRight size={17} aria-hidden="true"/></a>
-          {pdf ? <a className="text-link" href={`/downloads/${pdf.file}`} download={pdf.file}>Download the deck <Download size={16} aria-hidden="true"/></a> : null}
+          {pdf ? <a className="text-link" href={`/downloads/${pdf.file}`} download={pdf.file}>Free PDF · No account needed <Download size={16} aria-hidden="true"/></a> : null}
         </div>
       </div>
       <div className="power-animal-guides">
