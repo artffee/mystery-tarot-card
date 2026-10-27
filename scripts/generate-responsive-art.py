@@ -25,7 +25,7 @@ def generate(path):
         variants = []
         # Hash avoids collisions between equally named cards from different decks.
         key = hashlib.sha256(url.encode()).hexdigest()[:12]
-        for target in ((240, 480, 720) if path.name in FEATURED else WIDTHS if path.stem in PREVIEW_CODES else ()):
+        for target in ((240,) if path.name in FEATURED else WIDTHS if path.stem in PREVIEW_CODES else ()):
             if target >= width:
                 continue
             destination = OUT / f'{key}-{target}.webp'
