@@ -13,6 +13,8 @@ PUBLIC = ROOT / 'public'
 OUT = PUBLIC / 'images/responsive'
 OUT.mkdir(exist_ok=True)
 WIDTHS = (240,)
+# Keep new derivatives focused on displayed previews; reuse catalogue thumbnails.
+PREVIEW_CODES = {"pd00","pd08","pd17","kg01","aa02","hg01","mf02","mf17","mf19","hl01","hl02","hl04","mc18","ar18","mr01","mt17","cf00","cf17","cf38","of12","cl00","cl03","cl17"}
 FEATURED = {"the-emperor.jpg", "the-star.webp", "cat-stellar.webp", "alien-back.jpg", "bd01.webp", "bd02.webp", "bd03.webp", "sealed-envelope-logo.webp", "mystery-universal-back.webp"}
 
 def generate(path):
@@ -23,7 +25,7 @@ def generate(path):
         variants = []
         # Hash avoids collisions between equally named cards from different decks.
         key = hashlib.sha256(url.encode()).hexdigest()[:12]
-        for target in ((240, 480, 720) if path.name in FEATURED else WIDTHS):
+        for target in ((240, 480, 720) if path.name in FEATURED else WIDTHS if path.stem in PREVIEW_CODES else ()):
             if target >= width:
                 continue
             destination = OUT / f'{key}-{target}.webp'
@@ -42,7 +44,13 @@ def generate(path):
                 best_bytes = size
             else:
                 derivative.unlink()
-        return url, {'width': width, 'height': height, 'variants': list(reversed(efficient))}
+        thumb = path.with_name(path.stem + '-thumb.webp')
+        if thumb.exists():
+            with Image.open(thumb) as thumbnail:
+                tw, th = thumbnail.size
+            if tw < width and thumb.stat().st_size < path.stat().st_size:
+                efficient.append([tw, '/' + thumb.relative_to(PUBLIC).as_posix()])
+        return url, {'width': width, 'height': height, 'variants': sorted(efficient)}
 
 files = sorted(p for p in (PUBLIC / 'images').rglob('*')
                if p.is_file() and p.suffix.lower() in ('.webp', '.jpg', '.jpeg', '.png')

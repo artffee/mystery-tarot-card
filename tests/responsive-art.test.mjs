@@ -15,7 +15,7 @@ test('responsive artwork retains originals and only offers smaller, non-upscaled
     let previousBytes = 0;
     for (const [width, url] of art.variants) {
       assert.ok(width > previousWidth && width < art.width, url);
-      assert.match(url, /^\/images\/responsive\/[a-f0-9]+-\d+\.webp$/);
+      assert.match(url, /^\/images\/(?:responsive\/[a-f0-9]+-\d+|[a-z0-9-]+\/[a-z0-9-]+-thumb)\.webp$/);
       const bytes = statSync(resolve(root, 'public' + url)).size;
       assert.ok(bytes > previousBytes && bytes < originalBytes, url);
       previousWidth = width;
