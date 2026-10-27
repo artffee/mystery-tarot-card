@@ -1,0 +1,36 @@
+/* Touch and keyboard alternatives preserve the existing desktop composition. */
+.animated-fan-controls button,.guide-preview-controls button,.reveal-open-hint,
+.gallery-tabs label,.notebook-view-buttons button,.cosmic-suit-filters button,
+.cosmic-results button,.story-progress a,.story-option span {
+  min-width:44px;min-height:44px;touch-action:manipulation;
+}
+.animated-fan-controls{flex-wrap:wrap;gap:12px}
+.guide-preview-controls{display:none}
+.reveal-tap-seal{inset:0;transform:none;width:100%;height:100%;border:0;border-radius:8px;box-shadow:none;background:transparent}
+.reveal-tap-seal:hover{background:transparent;box-shadow:none}
+.reveal-tap-seal:focus-visible{outline:3px solid #354c68;outline-offset:4px;box-shadow:none}
+.reveal-open-hint{justify-content:center;line-height:1.4;cursor:pointer}
+.reveal-actions .text-link,.reading-results .text-link{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.guide-preview-controls button:focus-visible,.reveal-open-hint:focus-visible{outline:3px solid #354c68;outline-offset:4px}
+@media(max-width:760px){
+  .mobile-nav summary{min-width:44px;min-height:44px;justify-content:center}
+  .mobile-nav nav{top:48px;max-width:calc(100vw - 36px);max-height:calc(100dvh - 100px);overflow:auto}
+  .mobile-nav nav a{min-height:44px;display:flex;align-items:center}
+  .button,.text-link,.cosmic-read-link,.coloring-download,.story-full-reading,.story-reset{min-height:44px;min-width:44px;display:inline-flex;align-items:center}
+  .guide-preview-controls{display:flex;gap:12px;margin-top:12px}
+  .guide-preview-controls button{flex:1;padding:10px 14px;border:1px solid #8caaa0;border-radius:6px;background:#f5f7ee;color:#314d49}
+  .gallery-tabs,.notebook-view-buttons,.story-choice-buttons{gap:10px;flex-wrap:wrap}
+  .cosmic-suit-filters{gap:10px}
+  .cosmic-gallery input,.cosmic-gallery select{min-height:44px;font-size:16px}
+  .reveal-actions{gap:12px}
+  .animated-card-preview{min-width:0;max-width:100%}
+  .reading-spread,.reading-result{min-width:0}
+  .reading-card{touch-action:manipulation}
+}
+@media(max-width:380px){.animated-fan-controls{gap:8px}.animated-fan-controls button{padding:10px}.reveal-open-hint{font-size:10px;letter-spacing:.08em;max-width:100%}}
+@media(max-width:380px){
+ .deck-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .deck-tile,.deck-tile-art,.deck-tile-copy{min-width:0}
+ .deck-tile-copy h3,.deck-tile-copy p{overflow-wrap:anywhere}
+ .deck-tile-art .tarot-art{max-width:100%}
+}

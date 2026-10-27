@@ -26,8 +26,8 @@ export default function Home() {
           <div className="colani-plinth" aria-hidden="true"/>
           <span className="colani-pearl colani-pearl-one" aria-hidden="true"/>
           <span className="colani-pearl colani-pearl-two" aria-hidden="true"/>
-          <div className="colani-back-card"><CardArt cardCode="pd00"/></div>
-          <div className="colani-front-card"><CardArt cardCode="pd17"/></div>
+          <div className="colani-back-card"><CardArt cardCode="pd00" priority sizes="(max-width: 460px) 185px, (max-width: 760px) 230px, 300px"/></div>
+          <div className="colani-front-card"><CardArt cardCode="pd17" priority sizes="(max-width: 460px) 185px, (max-width: 760px) 230px, 300px"/></div>
           <a href="/pages/deck/power-animal-divine" className="colani-stage-caption"><span><span className="colani-caption-label">POWER ANIMAL DIVINE TAROT</span><strong>78 animal guides. One flowing world.</strong></span><span className="colani-caption-arrow" aria-hidden="true"><ArrowRight size={18}/></span></a>
         </div>
       </div>

@@ -1,4 +1,5 @@
 "use client";
+import { responsiveImageProps } from "@/lib/responsive-art";
 
 import { useId, useState } from "react";
 import { filterGalleryCards, type GalleryCard } from "@/lib/gallery-filters";
@@ -46,7 +47,7 @@ export function CardGallery({ items, showDeckFilter = false }: { items: GalleryC
       {filtered.slice(0, limit).map(card => <article className="card-list-item" key={card.code}>
         <a className="cosmic-card-art-link" href={`/pages/card/${card.slug}`} aria-label={`Read ${card.name} from ${card.deckName}`}>
           <div className={`tarot-art ${card.image ? "tarot-cosmic" : ""}`}>
-            {card.image ? <img src={card.thumbnail || card.image} alt={`${card.name} — ${card.deckName}`} loading="lazy" decoding="async" width={280} height={480}/> :
+            {card.image ? <img {...responsiveImageProps(card.image, "(max-width: 600px) 44vw, 200px")} alt={`${card.name} — ${card.deckName}`}/> :
               <div className="type-card"><div className="type-card-top">MYSTERY TAROT CARD</div><div className="type-card-symbol" aria-hidden="true">{card.code === "cf00" ? "☕" : "✦"}</div><span>{card.name}</span></div>}
           </div>
         </a>

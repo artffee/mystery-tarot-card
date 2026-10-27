@@ -10,7 +10,7 @@ export default function ColoringTarotProduct() {
   return <SiteShell>
     <section className="wrap product-layout">
       <div className="coloring-product-gallery" aria-label="Three black-and-white Coloring Tarot sample cards">
-        <CardArt cardCode="cl00"/><CardArt cardCode="cl03"/><CardArt cardCode="cl17"/>
+        <CardArt cardCode="cl00" priority/><CardArt cardCode="cl03" priority/><CardArt cardCode="cl17" priority/>
       </div>
       <div className="product-detail">
         <div className="breadcrumb"><a href="/">Home</a> / <a href="/pages/decks">The decks</a></div>

@@ -22,9 +22,9 @@ export default function BirthdayStoryGift(){
           <span className="story-gift-hero-note">Gift concept preview · No checkout yet</span>
         </div>
         <div className="story-gift-art" aria-label="Three Birthday Tarot cards forming a story">
-          <div className="story-gift-art-card"><CardArt cardCode="bd01"/><span>01 · WISH</span></div>
-          <div className="story-gift-art-card"><CardArt cardCode="bd02"/><span>02 · CELEBRATE</span></div>
-          <div className="story-gift-art-card"><CardArt cardCode="bd03"/><span>03 · BEGIN</span></div>
+          <div className="story-gift-art-card"><CardArt cardCode="bd01" priority/><span>01 · WISH</span></div>
+          <div className="story-gift-art-card"><CardArt cardCode="bd02" priority/><span>02 · CELEBRATE</span></div>
+          <div className="story-gift-art-card"><CardArt cardCode="bd03" priority/><span>03 · BEGIN</span></div>
         </div>
       </div>
     </section>

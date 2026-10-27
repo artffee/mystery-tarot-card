@@ -27,9 +27,9 @@ export default function BirthdayCollection(){
         </div>
         <div className="birthday-hero-art" aria-label="Birthday Tarot cards The Wish, The Celebration, and The New Year">
           <div className="birthday-orbit" aria-hidden="true"/>
-          <div className="birthday-stack birthday-stack-left"><CardArt cardCode="bd02"/></div>
-          <div className="birthday-stack birthday-stack-right"><CardArt cardCode="bd03"/></div>
-          <div className="birthday-stack birthday-stack-front"><CardArt cardCode="bd01"/></div>
+          <div className="birthday-stack birthday-stack-left"><CardArt cardCode="bd02" priority/></div>
+          <div className="birthday-stack birthday-stack-right"><CardArt cardCode="bd03" priority/></div>
+          <div className="birthday-stack birthday-stack-front"><CardArt cardCode="bd01" priority/></div>
         </div>
       </div>
     </section>

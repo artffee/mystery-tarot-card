@@ -1,4 +1,5 @@
 "use client";
+import { responsiveImageProps } from "@/lib/responsive-art";
 import { useState } from "react";
 import { drawMysteryCards } from "@/lib/mystery-draw.mjs";
 import { saveReading } from "@/lib/journal";
@@ -46,8 +47,8 @@ export function MysteryReading({cards, decks}:{cards:ReadingCard[];decks:{slug:s
           const revealed=open.includes(card.code);
           return <article className="reading-result" key={card.code}>
             <p className="reading-position">{count===3 ? `${i+1} · ` : ""}{labels[i]}</p>
-            <button type="button" className={`reading-card ${revealed ? "reading-card-open" : ""}`} aria-label={revealed ? `${card.name}, ${card.deckName}, revealed` : `Reveal ${labels[i].toLowerCase()}`} aria-expanded={revealed} disabled={revealed} onClick={()=>setOpen(current=>[...current,card.code])}>
-              {revealed ? <img src={card.image} alt={`${card.name} — ${card.deckName}`} width={600} height={900}/> : <><img src="/images/mystery-universal-back.webp" alt="" width={600} height={900}/><span className="reading-tap">Reveal card ✧</span></>}
+            <button type="button" className={`reading-card ${revealed ? "reading-card-open" : ""}`} aria-label={revealed ? `${card.name}, ${card.deckName}, revealed` : `Reveal ${labels[i].toLowerCase()}`} aria-expanded={revealed} disabled={revealed} onClick={()=>setOpen(current=>current.includes(card.code)?current:[...current,card.code])}>
+              {revealed ? <img {...responsiveImageProps(card.image, "(max-width: 760px) 280px, 360px", true)} alt={`${card.name} — ${card.deckName}`}/> : <><img {...responsiveImageProps("/images/mystery-universal-back.webp", "280px", true)} alt=""/><span className="reading-tap">Reveal card ✧</span></>}
             </button>
             {revealed ? <div className="reading-message"><p className="reading-deck-name">{card.deckName}</p><h2>{card.name}</h2><p>{card.reading}</p>{card.full && card.full!==card.reading ? <p>{card.full}</p> : null}{card.action ? <p className="reading-action"><strong>A small action</strong>{card.action}</p> : null}<a className="text-link" href={`/pages/card/${card.slug}`}>Explore this card →</a></div> : null}
           </article>;

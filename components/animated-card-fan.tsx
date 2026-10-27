@@ -1,4 +1,5 @@
 "use client";
+import { responsiveImageProps } from "@/lib/responsive-art";
 
 import { useEffect, useRef, useState } from "react";
 
@@ -28,17 +29,17 @@ export function AnimatedCardFan({ cards }: { cards: PreviewCard[] }) {
     return () => window.clearInterval(timer);
   }, [paused, interacting, reduceMotion, visible, documentVisible, cards.length]);
   if (!cards.length) return null;
-  const move = (direction: number) => setStep(value => (value + direction + cards.length) % cards.length);
+  const move = (direction: number) => { setPaused(true); setStep(value => (value + direction + cards.length) % cards.length); };
   return <div ref={root} className="animated-card-preview" onMouseEnter={() => setInteracting(true)} onMouseLeave={() => setInteracting(false)} onFocusCapture={() => setInteracting(true)} onBlurCapture={event => { if (!event.currentTarget.contains(event.relatedTarget)) setInteracting(false); }}>
     <div className="story-home-mini-cards" role="group" aria-label="Birthday card preview">
       {[0, 1, 2].map(slot => <div key={slot} className="tarot-art tarot-birthday tarot-compact animated-fan-slot">
-        {cards.map((card, index) => <img key={card.image} className={`animated-fan-face${index === (step + slot) % cards.length ? " is-visible" : ""}`} src={card.image} alt={index === (step + slot) % cards.length ? card.name : ""} aria-hidden={index !== (step + slot) % cards.length} loading="lazy" decoding="async"/>)}
+        {cards.map((card, index) => <img key={card.image} className={`animated-fan-face${index === (step + slot) % cards.length ? " is-visible" : ""}`} {...responsiveImageProps(card.image, "(max-width: 760px) 160px, 220px")} alt={index === (step + slot) % cards.length ? card.name : ""} aria-hidden={index !== (step + slot) % cards.length}/>)}
       </div>)}
     </div>
     <div className="animated-fan-controls">
-      <button type="button" onClick={() => move(-1)} aria-label="Show previous card">←</button>
+      <button type="button" onClick={() => move(-1)} aria-label="Show previous card">← Previous</button>
       {!reduceMotion && <button type="button" onClick={() => setPaused(value => !value)} aria-pressed={paused}>{paused ? "Play cards" : "Pause cards"}</button>}
-      <button type="button" onClick={() => move(1)} aria-label="Show next card">→</button>
+      <button type="button" onClick={() => move(1)} aria-label="Show next card">Next →</button>
     </div>
   </div>;
 }

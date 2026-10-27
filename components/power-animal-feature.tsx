@@ -2,6 +2,8 @@ import { ArrowRight, Download } from "lucide-react";
 import { CardArt } from "@/components/mystery";
 import { cards, getCardByCode, getDeck, type Card } from "@/lib/cards";
 
+import { GuidePreview } from "@/components/guide-preview";
+
 const previewCodes = ["pd00", "pd08", "pd17"];
 
 export function PowerAnimalFeature() {
@@ -24,13 +26,12 @@ export function PowerAnimalFeature() {
         </div>
       </div>
       <div className="power-animal-guides">
-        <div className="power-animal-preview" role="region" aria-label="Preview three animal guide cards" tabIndex={0}>
+        <GuidePreview>
           {previews.map(card => <a className="power-animal-guide" key={card.code} href={`/pages/card/${card.slug}`}>
             <div className="power-animal-guide-art" aria-hidden="true"><CardArt cardCode={card.code} compact/></div>
             <div className="power-animal-guide-caption"><span>{card.subtitle}</span><h3>{card.name}</h3><ArrowRight size={16} aria-hidden="true"/></div>
           </a>)}
-        </div>
-        <p className="power-animal-swipe">Swipe through the animal guides · Tap a card for its reading</p>
+        </GuidePreview>
       </div>
     </div>
   </section>;

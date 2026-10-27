@@ -24,7 +24,7 @@ export default async function CardPage({ params, searchParams }: Props) {
   const previous = deckCards[position - 1], next = deckCards[position + 1];
   return <SiteShell>
     <section className="wrap reading-layout">
-      <div className="reading-art"><CardArt cardCode={card.code}/>
+      <div className="reading-art"><CardArt cardCode={card.code} priority/>
         {card.image ? <a className="text-link cosmic-reading-download" href={card.image} download={`${card.slug}.webp`}>Keep this card ↓</a> : null}
         {card.deck === "coloring" ? <a className="coloring-download coloring-reading-download" href={`/images/coloring/${card.code}.webp`} download={`${card.slug}.webp`}>Download the line art to color</a> : null}
       </div>

@@ -34,7 +34,7 @@ export default async function DeckPage({ params }: Props) {
         {deck.complete ? <><div className="cosmic-deck-stats"><span>{items.length} illustrated cards</span>{hidden ? <><span>31 daily actions</span><span>Celestial collage art</span></> : abundance ? <><span>31 daily actions</span><span>Luxury fairy-tale art</span></> : ritual ? <><span>22 English rituals</span><span>Reflection questions</span></> : <><span>22 Major Arcana</span><span>56 Minor Arcana</span></>}</div><a className="text-link" href="#deck-cards">Explore every card <ArrowRight size={16}/></a></> :
           <a className="text-link" href={office ? "/products/event-coffee-office" : coloring ? "/products/coloring-tarot" : birthday ? "/collections/birthday" : "/products/mystery-tarot-club"}>{office ? "Explore Coffee Office cards" : coloring ? "Explore Coloring Tarot" : birthday ? "Explore the birthday collection" : "Get cards in the club"} <ArrowRight size={16}/></a>}
       </div>
-      {deck.complete && deck.coverCard ? <div className="cosmic-deck-cover"><CardArt cardCode={deck.coverCard}/></div> : <div className="deck-symbol-big" aria-hidden="true">{deck.symbol}</div>}
+      {deck.complete && deck.coverCard ? <div className="cosmic-deck-cover"><CardArt cardCode={deck.coverCard} priority/></div> : <div className="deck-symbol-big" aria-hidden="true">{deck.symbol}</div>}
     </section>
     {office ? <OfficeDetails/> : null}{coloring ? <ColoringDetails/> : null}
     {coffee ? <CoffeeSuitGuide/> : null}

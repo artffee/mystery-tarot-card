@@ -6,7 +6,7 @@ export function BirthdayProduct(){
   return <SiteShell>
     <section className="wrap product-layout birthday-product-layout">
       <div className="birthday-product-art" aria-label="Three Birthday Tarot card designs">
-        <CardArt cardCode="bd02"/><CardArt cardCode="bd01"/><CardArt cardCode="bd03"/>
+        <CardArt cardCode="bd02" priority/><CardArt cardCode="bd01" priority/><CardArt cardCode="bd03" priority/>
         <span>THE WISH · THE CELEBRATION · THE NEW YEAR</span>
       </div>
       <div className="product-detail">

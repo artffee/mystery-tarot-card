@@ -1,4 +1,5 @@
 "use client";
+import { responsiveImageProps } from "@/lib/responsive-art";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Sparkles, RotateCcw } from "lucide-react";
 import { CardArt } from "@/components/mystery";
@@ -11,6 +12,7 @@ export function RevealExperience(){
   useEffect(()=>()=>{if(timer.current)clearTimeout(timer.current)},[]);
   function open(){
     if(stage!=="sealed")return;
+    if(window.matchMedia("(prefers-reduced-motion: reduce)").matches){setStage("revealed");return;}
     setStage("opening");
     timer.current=setTimeout(()=>setStage("revealed"),650);
   }
@@ -29,10 +31,10 @@ export function RevealExperience(){
       <div className={"reveal-stage reveal-"+stage}>
         <div className="reveal-halo" aria-hidden="true"/>
         <div className="reveal-envelope" aria-hidden={stage!=="sealed"}>
-          <img src="/images/sealed-envelope-logo.webp" alt=""/>
+          <img {...responsiveImageProps("/images/sealed-envelope-logo.webp", "(max-width: 760px) 90vw, 490px")} alt=""/>
           {stage==="sealed"&&<button className="reveal-tap-seal" type="button" onClick={open} aria-label="Open the envelope to preview the card"/>}
         </div>
-        {stage==="sealed"&&<div className="reveal-open-hint"><Sparkles size={17} aria-hidden="true"/> OPEN THE ENVELOPE</div>}
+        {stage==="sealed"&&<button type="button" className="reveal-open-hint" onClick={open}><Sparkles size={17} aria-hidden="true"/> OPEN THE ENVELOPE</button>}
         <div className="reveal-card" aria-hidden={stage!=="revealed"}><CardArt cardCode="bk04"/></div>
         <div className="reveal-reading" aria-live="polite">
           {stage==="revealed"&&<><span>IV · THE EMPEROR</span><p>Stand where the mountains meet the sky. Your strength has a shape.</p></>}
