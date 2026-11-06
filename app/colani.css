@@ -290,3 +290,5 @@
 
 .colani-theme .deck-amber .deck-tile-art{background:linear-gradient(145deg,#f7f0dd,#dfc18a)}
 .colani-theme .deck-amber .deck-index{background:#f6edd9;color:#74582f}
+
+.home-discovery-faq details{border-bottom:1px solid currentColor;padding:16px 0}.home-discovery-faq summary{cursor:pointer;min-height:44px;font-weight:600}.home-discovery-faq p{max-width:65ch;line-height:1.7}

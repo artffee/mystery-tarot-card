@@ -4,6 +4,8 @@ import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
 import { RevealExperience } from "@/components/reveal-experience";
 import { PowerAnimalFeature } from "@/components/power-animal-feature";
 import { decks } from "@/lib/cards";
+export const metadata = {title:"Free Tarot Readings & Printable Cards",description:"Draw a free reading, download printable deck PDFs, or explore the physical card club waitlist. No account needed for readings and free downloads.",alternates:{canonical:"https://mysterytarotcard.com/"}};
+const homeFaqs = [["What is free today?", "Read one or three cards and download the available deck PDFs and card artwork. No account or payment is required."], ["Can I order physical cards now?", "The physical club is coming soon. The waitlist is free and does not start a paid subscription. Physical gifts and personalized cards are available for enquiries only."], ["Are readings predictions?", "Readings are creative prompts for reflection and fun, not predictions or professional advice."], ["Where is my reading journal saved?", "Your journal stays in the browser where you saved it. It does not sync across devices; you can download a text copy or remove saved readings."]];
 const featuredDecks = decks.filter(deck => ["miami-flamingo", "coffee"].includes(deck.slug));
 
 export default function Home() {
@@ -45,5 +47,7 @@ export default function Home() {
     </div></section>
 
     <section className="how-section wrap" aria-labelledby="physical-heading"><div className="how-intro"><span className="eyebrow">PHYSICAL CARDS · COMING SOON</span><h2 id="physical-heading">A little wonder,<br/><em>in your mailbox.</em></h2><p>The Mystery Club is a planned physical-card subscription. Join the free waitlist for launch news; no payment or subscription starts today.</p></div><div><p className="price-line">Coming soon · Planned from $7 / month</p><a className="button button-gold" href="/products/mystery-tarot-club#club-waitlist">Join the physical card waitlist <ArrowRight size={16}/></a><p className="fine-print">Pricing is indicative. Physical gifts and personalized cards are available for enquiries only.</p></div></section>
+    <section className="wrap how-section" aria-labelledby="home-faq-title"><div><span className="eyebrow">BEFORE YOU EXPLORE</span><h2 id="home-faq-title">A little clarity.</h2></div><div className="home-discovery-faq">{homeFaqs.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}<a className="text-link" href="/pages/info">All questions & contact →</a></div></section>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"FAQPage",inLanguage:"en",mainEntity:homeFaqs.map(([q,a])=>({"@type":"Question",name:q,acceptedAnswer:{"@type":"Answer",text:a}}))}).replace(/</g,"\\u003c")}}/>
   </SiteShell>;
 }
