@@ -32,3 +32,12 @@
 .colani-theme .reading-reflection h2{font-family:var(--colani-display);color:#233f43}
 .colani-theme .reading-world button:focus-visible,.colani-theme .reading-world a:focus-visible,.colani-theme .reading-world select:focus-visible,.colani-theme .reading-world input:focus-visible{outline-color:#527d80}
 @media(max-width:600px){.colani-theme .reading-controls{padding:20px}.colani-theme .reading-spread-3 .reading-message{background:#fbfcf9;border-color:#d4ded7;border-radius:22px 22px 22px 8px}.colani-theme .reading-world{padding-top:38px}.colani-theme .reading-modes button{font-size:18px}.colani-theme .reading-heading p{font-size:16px}}
+
+/* Clear next steps without changing the deck artwork or reading ritual. */
+.colani-theme .reading-heading .reading-promise{font-size:13px;color:#4f6969;margin:18px 0}
+.reading-steps{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 24px;list-style:none;padding:0;margin:24px 0 0;color:#3f5d60;font-size:13px;line-height:1.6}
+.reading-steps li{display:flex;align-items:center;gap:8px}
+.reading-steps span{display:grid;place-items:center;flex:none;width:24px;height:24px;border:1px solid #8da9a1;border-radius:50%;font-size:12px}
+.reading-status{scroll-margin-top:120px;border-radius:8px}
+.reading-status:focus-visible,.colani-theme .reading-world textarea:focus-visible{outline:3px solid #527d80;outline-offset:5px}
+@media(max-width:600px){.reading-steps{gap:9px 16px}.colani-theme .reading-controls select,.colani-theme .reading-controls input,.colani-theme .reading-world textarea{font-size:16px}}

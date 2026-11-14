@@ -15,12 +15,13 @@ export default function Home() {
         <div className="colani-hero-copy">
           <span className="eyebrow colani-hero-eyebrow"><span aria-hidden="true"/> MYSTERY TAROT CARD · OBJECTS OF WONDER</span>
           <h1 id="home-heading">A story in<br/><em>every</em><br/>sealed card<span>.</span></h1>
-          <p>Get a free reading, print your favorite cards, or join the waitlist for a little wonder in the mail.</p>
+          <p>Draw a free reading for a fresh perspective. Print a card that speaks to you. Or join the waitlist for a little wonder in the mail.</p>
           <div className="hero-actions home-paths" aria-label="Choose your next step">
             <a className="button button-gold" href="/pages/reading">Get a Reading <ArrowRight size={17}/></a>
             <a className="button button-outline" href="/pages/free-printable-cards">Free Printable Cards <ArrowRight size={16}/></a>
             <a className="text-link" href="/products/mystery-tarot-club#club-waitlist">Join the Physical Card Waitlist <ArrowRight size={16}/></a>
           </div>
+          <p className="fine-print">Free readings &amp; PDFs · No account needed · For reflection, not prediction</p>
           <span className="hero-footnote"><Sparkles size={16} aria-hidden="true"/> Physical club: coming soon · Planned from $7/month</span>
         </div>
         <div className="colani-stage">
