@@ -1,12 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { cards } from "@/lib/cards";
 
-export const metadata: Metadata = {
-  title:"Birthday Tarot Collection",
-  description:"Three birthday tarot cards to mark a wish, a celebration, and a new year. Explore a personalized party pack preview."
-};
+export const metadata = pageMetadata(
+  "/collections/birthday",
+  "Birthday Tarot Cards",
+  "Explore three illustrated birthday tarot cards for a wish, a celebration, and a new year. Preview personalized birthday party packs.",
+);
 
 const birthdayCards=cards.filter(card=>card.deck==="birthday");
 

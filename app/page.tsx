@@ -4,12 +4,25 @@ import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
 import { RevealExperience } from "@/components/reveal-experience";
 import { PowerAnimalFeature } from "@/components/power-animal-feature";
 import { decks } from "@/lib/cards";
-export const metadata = {title:"Free Tarot Readings & Printable Cards",description:"Draw a free reading, download printable deck PDFs, or explore the physical card club waitlist. No account needed for readings and free downloads.",alternates:{canonical:"https://mysterytarotcard.com/"}};
+import { pageMetadata, siteName, siteOrigin } from "@/lib/seo";
+
+export const metadata = pageMetadata(
+  "/",
+  "Free Tarot Readings & Printable Cards",
+  "Draw one or three tarot cards for free, explore original illustrated decks, and download printable tarot and oracle PDFs. No account needed.",
+);
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: siteName,
+  url: `${siteOrigin}/`,
+};
 const homeFaqs = [["What is free today?", "Read one or three cards and download the available deck PDFs and card artwork. No account or payment is required."], ["Can I order physical cards now?", "The physical club is coming soon. The waitlist is free and does not start a paid subscription. Physical gifts and personalized cards are available for enquiries only."], ["Are readings predictions?", "Readings are creative prompts for reflection and fun, not predictions or professional advice."], ["Where is my reading journal saved?", "Your journal stays in the browser where you saved it. It does not sync across devices; you can download a text copy or remove saved readings."]];
 const featuredDecks = decks.filter(deck => ["miami-flamingo", "coffee"].includes(deck.slug));
 
 export default function Home() {
   return <SiteShell>
+    <script type="application/ld+json">{JSON.stringify(websiteJsonLd)}</script>
     <section className="colani-hero" aria-labelledby="home-heading">
       <div className="wrap colani-hero-inner">
         <div className="colani-hero-copy">

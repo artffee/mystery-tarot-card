@@ -7,13 +7,23 @@ import { ColoringDetails } from "@/components/coloring-details";
 import { CardGallery } from "@/components/card-gallery";
 import { DeckDownloads } from "@/components/deck-downloads";
 import { CoffeeSuitGuide } from "@/components/coffee-feature";
-import { cards, getDeck } from "@/lib/cards";
+import { cardImage } from "@/lib/card-art";
+import { pageMetadata } from "@/lib/seo";
+import { cards, getCardByCode, getDeck } from "@/lib/cards";
 import { galleryCards } from "@/lib/gallery";
 
 type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const deck = getDeck((await params).slug);
-  return { title: deck?.name || "Deck", description: deck?.story };
+  const { slug } = await params;
+  const deck = getDeck(slug === "power-animals" ? "power-animal-divine" : slug);
+  if (!deck) return {};
+  const cover = deck.coverCard ? getCardByCode(deck.coverCard) : undefined;
+  const image = cover ? cardImage(cover.code, cover.image) : undefined;
+  const description = deck.complete ? `${deck.line} Browse the artwork and read each card’s meaning.` : deck.story;
+  return pageMetadata(
+    `/pages/deck/${deck.slug}`, deck.name, description,
+    image && cover ? { url: image, alt: `${cover.name} from ${deck.name}` } : undefined,
+  );
 }
 
 export default async function DeckPage({ params }: Props) {

@@ -1,10 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ArrowRight } from "lucide-react";
 import { DeckTile, SiteShell } from "@/components/mystery";
 import { decks } from "@/lib/cards";
 import pdfMetadata from "@/lib/pdf-metadata.json";
 
-export const metadata: Metadata = { title: "Free Printable Cards", description: "Free tarot and oracle PDFs. Preview the artwork, choose a deck, and download without an account. Physical cards are coming soon." };
+export const metadata = pageMetadata(
+  "/pages/free-printable-cards",
+  "Free Printable Tarot Cards & Deck PDFs",
+  "Download free printable tarot and oracle decks in PDF format. Browse the artwork and choose the print format that works for you.",
+);
 const files = pdfMetadata as Record<string, { pages: number; bytes: number }>;
 export default function FreePrintableCards() {
   return <SiteShell>

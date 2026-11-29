@@ -6,11 +6,19 @@ import { EmailPreview, OraclePreview } from "@/components/experiences";
 import { CardActions } from "@/components/card-actions";
 import { cardImage } from "@/lib/card-art";
 import { cards, getCard, getDeck } from "@/lib/cards";
+import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }>; searchParams: Promise<{ e?: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const card = getCard((await params).slug);
-  return { title: card ? `${card.name} — ${getDeck(card.deck)?.name}` : "Card reading", description: card?.reading };
+  if (!card) return {};
+  const deckName = getDeck(card.deck)?.name;
+  const title = deckName ? `${card.name} — ${deckName}` : card.name;
+  const image = cardImage(card.code, card.image);
+  return pageMetadata(
+    `/pages/card/${card.slug}`, title, card.reading,
+    image ? { url: image, alt: title } : undefined,
+  );
 }
 
 export default async function CardPage({ params, searchParams }: Props) {

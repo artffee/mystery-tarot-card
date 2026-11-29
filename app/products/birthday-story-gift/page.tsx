@@ -1,13 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ArrowRight, BookOpen } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { StoryGiftPreview } from "@/components/story-gift-preview";
 
-export const metadata:Metadata={
-  title:"Birthday Story Gift",
-  description:"A three-card birthday story to open at your own pace. Preview the illustrated cards, choices, and final reading."
-};
+export const metadata = pageMetadata(
+  "/products/birthday-story-gift",
+  "Birthday Story Gift",
+  "Preview an illustrated three-card birthday story with choices and a reading to open at your own pace.",
+);
 
 export default function BirthdayStoryGift(){
   return <SiteShell>

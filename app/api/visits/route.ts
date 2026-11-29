@@ -1,7 +1,20 @@
 import {env} from "cloudflare:workers";
 import {isStudioOwner} from "@/lib/studio-auth";
 import {isTrackedPath,referralHost,visitorDay,VISITOR_RETENTION_DAYS} from "@/lib/visitor-metrics";
+import { getDailyVisitorCount } from "@/lib/visitor-stats";
+
 export const dynamic="force-dynamic";
+
+export async function GET() {
+  if (!env.ANALYTICS_SALT) return empty(503);
+  try {
+    const visitorsToday = await getDailyVisitorCount();
+    return Response.json({ visitorsToday }, { headers: { "Cache-Control": "public, max-age=30" } });
+  } catch {
+    return empty(503);
+  }
+}
+
 const empty=(status=204)=>new Response(null,{status,headers:{"Cache-Control":"no-store"}});
 export async function POST(request:Request){
   if(request.headers.get("origin")!==new URL(request.url).origin)return empty(403);

@@ -4,9 +4,21 @@ import { SiteShell } from "@/components/mystery";
 import { CardGallery } from "@/components/card-gallery";
 import { cards } from "@/lib/cards";
 import { galleryCards } from "@/lib/gallery";
+import { pageMetadata } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
-export async function generateMetadata({ params }: Props): Promise<Metadata> { return { title: (await params).slug === "events" ? "Event Cards" : "Explore All Cards" }; }
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  if (slug === "events") return pageMetadata(
+    "/collections/events", "Tarot Cards for Events",
+    "Explore personalized sealed tarot keepsakes for birthdays, weddings, and gatherings, with a story each guest can open and read.",
+  );
+  if (slug === "singles") return pageMetadata(
+    "/collections/singles", "Browse Individual Tarot Cards",
+    "Search the illustrated tarot card gallery by name, deck, or keyword and open each card’s reading.",
+  );
+  return {};
+}
 const events = [["Birthday", "/collections/birthday", "Three special cards for a year worth celebrating.", "✦"], ["Wedding", "/products/event-wedding", "A keepsake for a day full of promises.", "∞"], ["Bachelorette & Bachelor", "/products/event-bachelorette", "A playful reveal for your favorite people.", "☽"], ["Coffee Office", "/products/event-coffee-office", "A curious break around the table.", "☕"]];
 
 export default async function CollectionPage({ params }: Props) {

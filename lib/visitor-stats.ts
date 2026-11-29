@@ -1,10 +1,21 @@
 import {env} from "cloudflare:workers";
 import {recentVisitorDays,visitorDay,type VisitorStats} from "@/lib/visitor-metrics";
+const dailyTotalsQuery = "SELECT count(*) views, count(DISTINCT visitor_key) visitors FROM page_views WHERE day = ?";
+
+export async function getDailyVisitorCount(): Promise<number> {
+  if (!env.DB) throw new Error("Visitor database unavailable");
+  const totals = await env.DB.prepare(dailyTotalsQuery)
+    .bind(visitorDay(Date.now()))
+    .first<{ visitors: number }>();
+  if (!totals) throw new Error("Visitor count unavailable");
+  return totals.visitors;
+}
+
 export async function getVisitorStats():Promise<VisitorStats>{
   if(!env.DB)throw new Error("Visitor database unavailable");
   const now=Date.now(),today=visitorDay(now),firstDay=recentVisitorDays(today,30)[0];
   const results=await env.DB.batch<Record<string,unknown>>([
-    env.DB.prepare("SELECT count(*) views, count(DISTINCT visitor_key) visitors FROM page_views WHERE day = ?").bind(today),
+    env.DB.prepare(dailyTotalsQuery).bind(today),
     env.DB.prepare("SELECT count(*) views FROM page_views WHERE day >= ?").bind(firstDay),
     env.DB.prepare("SELECT count(DISTINCT visitor_key) visitors FROM page_views WHERE created_at >= ?").bind(now-300000),
     env.DB.prepare("SELECT min(created_at) first_view, max(created_at) last_view FROM page_views"),

@@ -1,10 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { ArrowRight } from "lucide-react";
 import { CardArt, SiteShell } from "@/components/mystery";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { ColoringDetails } from "@/components/coloring-details";
 
-export const metadata: Metadata = {title:"Coloring Tarot",description:"Color a tarot card in your own way, then discover its reading. Preview The Fool, The Empress, and The Star."};
+export const metadata = pageMetadata(
+  "/products/coloring-tarot",
+  "Coloring Tarot",
+  "Download tarot line art to color and discover each card’s reading. Preview The Fool, The Empress, and The Star.",
+);
 
 export default function ColoringTarotProduct() {
   return <SiteShell>

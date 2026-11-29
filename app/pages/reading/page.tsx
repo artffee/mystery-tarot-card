@@ -1,10 +1,14 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { SiteShell } from "@/components/mystery";
 import { MysteryReading, type ReadingCard } from "@/components/mystery-reading";
 import { cards, decks } from "@/lib/cards";
 import { cardImage } from "@/lib/card-art";
 import "./reading.css";
-export const metadata:Metadata={title:"Your Mystery Tarot Reading",description:"Draw one card or explore a three-card story. Choose a favorite deck or mix the entire Mystery Tarot universe."};
+export const metadata = pageMetadata(
+  "/pages/reading",
+  "Free Online Tarot Reading",
+  "Draw one tarot card or reveal a three-card reading online. Pick an illustrated deck or mix several decks for a free moment of reflection.",
+);
 export default function ReadingPage(){
   const pool:ReadingCard[]=cards.flatMap(c=>{
     const image=cardImage(c.code,c.image), deck=decks.find(d=>d.slug===c.deck);

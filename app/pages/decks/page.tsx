@@ -1,9 +1,13 @@
-import type { Metadata } from "next";
+import { pageMetadata } from "@/lib/seo";
 import { CardArt, DeckTile, SiteShell } from "@/components/mystery";
 import { everydayDecks } from "@/lib/cards";
 import { cosmicDecks } from "@/lib/cosmic-decks";
 
-export const metadata: Metadata = { title: "The Decks", description: "Explore five complete 78-card tarot decks: 1950s Coffee Tarot, Power Animal, Kukeri, Angels and Hawaiian Goddess, plus Moonlit Rituals, a complete 22-card gothic fairy-tale ritual deck." };
+export const metadata = pageMetadata(
+  "/pages/decks",
+  "Explore Tarot & Oracle Decks",
+  "Browse illustrated tarot and oracle decks, including Coffee Tarot, Kukeri Cosmic Guardians, Miami Flamingo, and The Midnight Cathedral.",
+);
 
 export default function Decks() {
   return <SiteShell>
