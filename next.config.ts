@@ -1,7 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Keep canonical and social preview tags in the initial HTML head.
+  htmlLimitedBots: /.*/,
 };
 
 export default nextConfig;
